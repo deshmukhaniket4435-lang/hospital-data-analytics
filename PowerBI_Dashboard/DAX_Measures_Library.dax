@@ -1,0 +1,582 @@
+// ============================================================================
+// MEDCARE BI ENTERPRISE - COMPREHENSIVE DAX MEASURES LIBRARY (8 PAGES)
+// ============================================================================
+// Star Schema Model:
+//   Fact_Admissions  <-- Dim_Patient (Patient_ID)
+//                    <-- Dim_Doctor (Doctor_ID)
+//                    <-- Dim_Department (Department_ID)
+//                    <-- Dim_Disease (Disease_ID)
+//                    <-- Dim_Date (Admission_Date [Active], Discharge_Date [Inactive])
+//   Hospital_Capacity (Disconnected Parameter / Snapshot Reference)
+// ============================================================================
+
+
+// ----------------------------------------------------------------------------
+// 01. CORE EXECUTIVE KPIs (Page 1 & Cross-Page Benchmarks)
+// ----------------------------------------------------------------------------
+
+Total Patients =
+COALESCE( DISTINCTCOUNT( Fact_Admissions[Patient_ID] ), 0 )
+
+Total Doctors =
+COALESCE( DISTINCTCOUNT( Fact_Admissions[Doctor_ID] ), 0 )
+
+Total Departments =
+COALESCE( DISTINCTCOUNT( Fact_Admissions[Department_ID] ), 0 )
+
+Total Admissions =
+COALESCE( COUNTROWS( Fact_Admissions ), 0 )
+
+Total Discharges =
+COALESCE(
+    CALCULATE(
+        COUNTROWS( Fact_Admissions ),
+        Fact_Admissions[Admission_Status] = "Discharged"
+    ),
+    0
+)
+
+Active Inpatients =
+COALESCE(
+    CALCULATE(
+        COUNTROWS( Fact_Admissions ),
+        Fact_Admissions[Admission_Status] = "Admitted"
+    ),
+    0
+)
+
+Hospital Revenue =
+COALESCE( SUM( Fact_Admissions[Billing_Amount] ), 0 )
+
+Hospital Revenue (Cr/L) =
+VAR Rev = [Hospital Revenue]
+RETURN
+    SWITCH(
+        TRUE(),
+        Rev >= 10000000, "₹" & FORMAT( Rev / 10000000, "0.00" ) & " Cr",
+        Rev >= 100000,   "₹" & FORMAT( Rev / 100000, "0.00" ) & " L",
+        "₹" & FORMAT( Rev, "#,##,##0" )
+    )
+
+Avg Patient Age =
+COALESCE(
+    AVERAGEX(
+        Fact_Admissions,
+        RELATED( Dim_Patient[Age] )
+    ),
+    0
+)
+
+Avg Patient Age Label =
+FORMAT( [Avg Patient Age], "0.0" ) & " yrs"
+
+Avg Length of Stay =
+COALESCE( AVERAGE( Fact_Admissions[Length_of_Stay] ), 0 )
+
+Avg LOS Label =
+FORMAT( [Avg Length of Stay], "0.0" ) & " days"
+
+Discharge Completion Rate % =
+DIVIDE( [Total Discharges], [Total Admissions], 0 )
+
+Avg Revenue per Admission =
+COALESCE( AVERAGE( Fact_Admissions[Billing_Amount] ), 0 )
+
+Avg Revenue per Patient =
+DIVIDE( [Hospital Revenue], [Total Patients], 0 )
+
+Avg Cases per Doctor =
+DIVIDE( [Total Admissions], [Total Doctors], 0 )
+
+
+// ----------------------------------------------------------------------------
+// 02. TIME INTELLIGENCE & MoM TREND INDICATORS (Pages 1, 5, 6)
+// ----------------------------------------------------------------------------
+
+Previous Month Revenue =
+CALCULATE(
+    [Hospital Revenue],
+    DATEADD( Dim_Date[Date], -1, MONTH )
+)
+
+MoM Revenue Growth % =
+VAR PrevRev = [Previous Month Revenue]
+RETURN
+    IF(
+        ISBLANK( PrevRev ) || PrevRev = 0,
+        BLANK(),
+        DIVIDE( [Hospital Revenue] - PrevRev, PrevRev )
+    )
+
+MoM Revenue Trend Label =
+VAR Growth = [MoM Revenue Growth %]
+RETURN
+    IF(
+        ISBLANK( Growth ),
+        "Baseline Period",
+        IF( Growth >= 0, "▲ +" & FORMAT( Growth, "0.0%" ) & " MoM", "▼ " & FORMAT( Growth, "0.0%" ) & " MoM" )
+    )
+
+Previous Month Admissions =
+CALCULATE(
+    [Total Admissions],
+    DATEADD( Dim_Date[Date], -1, MONTH )
+)
+
+MoM Admissions Growth % =
+VAR PrevAdm = [Previous Month Admissions]
+RETURN
+    IF(
+        ISBLANK( PrevAdm ) || PrevAdm = 0,
+        BLANK(),
+        DIVIDE( [Total Admissions] - PrevAdm, PrevAdm )
+    )
+
+MoM Admissions Trend Label =
+VAR Growth = [MoM Admissions Growth %]
+RETURN
+    IF(
+        ISBLANK( Growth ),
+        "12-Mo Active Span",
+        IF( Growth >= 0, "▲ +" & FORMAT( Growth, "0.0%" ) & " MoM", "▼ " & FORMAT( Growth, "0.0%" ) & " MoM" )
+    )
+
+Previous Month Patients =
+CALCULATE(
+    [Total Patients],
+    DATEADD( Dim_Date[Date], -1, MONTH )
+)
+
+MoM Patients Growth % =
+VAR PrevPat = [Previous Month Patients]
+RETURN
+    IF(
+        ISBLANK( PrevPat ) || PrevPat = 0,
+        BLANK(),
+        DIVIDE( [Total Patients] - PrevPat, PrevPat )
+    )
+
+MoM Patients Trend Label =
+VAR Growth = [MoM Patients Growth %]
+RETURN
+    IF(
+        ISBLANK( Growth ),
+        "651 Unique Registry",
+        IF( Growth >= 0, "▲ +" & FORMAT( Growth, "0.0%" ) & " MoM", "▼ " & FORMAT( Growth, "0.0%" ) & " MoM" )
+    )
+
+Cumulative Revenue =
+CALCULATE(
+    [Hospital Revenue],
+    FILTER(
+        ALLSELECTED( Dim_Date[Date] ),
+        Dim_Date[Date] <= MAX( Dim_Date[Date] )
+    )
+)
+
+Revenue 3M Moving Avg =
+AVERAGEX(
+    DATESINPERIOD(
+        Dim_Date[Date],
+        LASTDATE( Dim_Date[Date] ),
+        -3,
+        MONTH
+    ),
+    [Hospital Revenue]
+)
+
+Monthly Discharges (By Discharge Date) =
+CALCULATE(
+    COUNTROWS( Fact_Admissions ),
+    Fact_Admissions[Admission_Status] = "Discharged",
+    USERELATIONSHIP( Fact_Admissions[Discharge_Date], Dim_Date[Date] )
+)
+
+Net Inpatient Variance =
+[Total Admissions] - [Monthly Discharges (By Discharge Date)]
+
+Peak Revenue Month =
+VAR MonthTbl =
+    SUMMARIZE(
+        ALLSELECTED( Dim_Date ),
+        Dim_Date[Month_Year],
+        "Rev", [Hospital Revenue]
+    )
+RETURN
+    COALESCE( MAXX( TOPN( 1, MonthTbl, [Rev], DESC ), Dim_Date[Month_Year] ), "N/A" )
+
+Peak Admission Weekday =
+VAR DayTbl =
+    SUMMARIZE(
+        ALLSELECTED( Dim_Date ),
+        Dim_Date[Weekday],
+        "Cases", [Total Admissions]
+    )
+RETURN
+    COALESCE( MAXX( TOPN( 1, DayTbl, [Cases], DESC ), Dim_Date[Weekday] ), "N/A" )
+
+Weekend vs Weekday Admission % =
+VAR WkndAdm =
+    CALCULATE( [Total Admissions], Dim_Date[Is_Weekend] = "Weekend" )
+VAR WkdyAdm =
+    CALCULATE( [Total Admissions], Dim_Date[Is_Weekend] = "Weekday" )
+RETURN
+    FORMAT( DIVIDE( WkdyAdm, [Total Admissions], 0 ), "0%" ) & " Wkdy / " & FORMAT( DIVIDE( WkndAdm, [Total Admissions], 0 ), "0%" ) & " Wknd"
+
+Avg Daily Admissions =
+VAR ActiveDays =
+    CALCULATE( DISTINCTCOUNT( Fact_Admissions[Admission_Date] ) )
+RETURN
+    DIVIDE( [Total Admissions], ActiveDays, 0 )
+
+
+// ----------------------------------------------------------------------------
+// 03. PATIENT ANALYTICS MEASURES (Page 2)
+// ----------------------------------------------------------------------------
+
+Returning Patients =
+CALCULATE(
+    DISTINCTCOUNT( Fact_Admissions[Patient_ID] ),
+    Dim_Patient[Patient_Loyalty] = "Returning"
+)
+
+Single-Visit Patients =
+CALCULATE(
+    DISTINCTCOUNT( Fact_Admissions[Patient_ID] ),
+    Dim_Patient[Patient_Loyalty] = "Single-Visit"
+)
+
+Returning Patient Ratio % =
+DIVIDE( [Returning Patients], [Total Patients], 0 )
+
+New vs Returning Ratio Label =
+VAR RetPct = [Returning Patient Ratio %]
+VAR NewPct = 1 - RetPct
+RETURN
+    FORMAT( NewPct, "0%" ) & " New / " & FORMAT( RetPct, "0%" ) & " Repeat"
+
+Top 10 Patient Revenue =
+VAR CurPat = SELECTEDVALUE( Dim_Patient[Patient_Name] )
+VAR Top10Tbl = TOPN( 10, ALLSELECTED( Dim_Patient[Patient_Name] ), [Hospital Revenue], DESC )
+RETURN
+    IF(
+        CurPat IN Top10Tbl,
+        [Hospital Revenue],
+        BLANK()
+    )
+
+
+// ----------------------------------------------------------------------------
+// 04. DEPARTMENT & DOCTOR ANALYTICS MEASURES (Pages 3 & 4)
+// ----------------------------------------------------------------------------
+
+Department Revenue Share % =
+DIVIDE(
+    [Hospital Revenue],
+    CALCULATE( [Hospital Revenue], ALLSELECTED( Dim_Department ) ),
+    0
+)
+
+Highest Revenue Department =
+VAR DeptTbl =
+    SUMMARIZE(
+        ALLSELECTED( Dim_Department ),
+        Dim_Department[Department_Name],
+        "Rev", [Hospital Revenue]
+    )
+RETURN
+    MAXX( TOPN( 1, DeptTbl, [Rev], DESC ), Dim_Department[Department_Name] )
+
+Highest Occupancy Department =
+VAR DeptOccTbl =
+    SUMMARIZE(
+        ALLSELECTED( Dim_Department ),
+        Dim_Department[Department_Name],
+        "Occ", [Bed Occupancy Rate]
+    )
+RETURN
+    MAXX( TOPN( 1, DeptOccTbl, [Occ], DESC ), Dim_Department[Department_Name] )
+
+Top Revenue Doctor =
+VAR DocTbl =
+    SUMMARIZE(
+        ALLSELECTED( Dim_Doctor ),
+        Dim_Doctor[Doctor_Name],
+        "Rev", [Hospital Revenue]
+    )
+RETURN
+    MAXX( TOPN( 1, DocTbl, [Rev], DESC ), Dim_Doctor[Doctor_Name] )
+
+Doctor Revenue Rank =
+RANKX(
+    ALLSELECTED( Dim_Doctor[Doctor_Name] ),
+    [Hospital Revenue],
+    ,
+    DESC,
+    DENSE
+)
+
+Doctor Utilization Status =
+VAR Cases = [Total Admissions]
+VAR TotalAdmAllDocs = CALCULATE( [Total Admissions], ALLSELECTED( Dim_Doctor[Doctor_Name] ) )
+VAR TotalDocsAll = CALCULATE( [Total Doctors], ALLSELECTED( Dim_Doctor[Doctor_Name] ) )
+VAR AvgCases = DIVIDE( TotalAdmAllDocs, TotalDocsAll, 0 )
+RETURN
+    SWITCH(
+        TRUE(),
+        Cases = 0, "Available",
+        Cases >= AvgCases * 1.15, "High Load",
+        Cases >= AvgCases * 0.85, "Optimal",
+        "Available"
+    )
+
+
+// ----------------------------------------------------------------------------
+// 05. REVENUE & BILLING AUDIT MEASURES (Page 5)
+// ----------------------------------------------------------------------------
+
+Active Inpatient Billing Estimate =
+CALCULATE(
+    SUM( Fact_Admissions[Billing_Amount] ),
+    Fact_Admissions[Admission_Status] = "Admitted"
+)
+
+Discharged Realized Revenue =
+CALCULATE(
+    SUM( Fact_Admissions[Billing_Amount] ),
+    Fact_Admissions[Admission_Status] = "Discharged"
+)
+
+
+// ----------------------------------------------------------------------------
+// 06. DISEASE & CLINICAL ANALYTICS MEASURES (Page 7)
+// ----------------------------------------------------------------------------
+
+Total Distinct Diseases =
+DISTINCTCOUNT( Fact_Admissions[Disease_ID] )
+
+Most Prevalent Disease =
+VAR DisTbl =
+    SUMMARIZE(
+        ALLSELECTED( Dim_Disease ),
+        Dim_Disease[Disease_Name],
+        "Cases", [Total Admissions]
+    )
+RETURN
+    MAXX( TOPN( 1, DisTbl, [Cases], DESC ), Dim_Disease[Disease_Name] )
+
+Highest Treatment Cost Disease =
+VAR DisCostTbl =
+    SUMMARIZE(
+        ALLSELECTED( Dim_Disease ),
+        Dim_Disease[Disease_Name],
+        "AvgCost", [Avg Revenue per Admission]
+    )
+RETURN
+    MAXX( TOPN( 1, DisCostTbl, [AvgCost], DESC ), Dim_Disease[Disease_Name] )
+
+Longest Avg Stay Condition =
+VAR DisLosTbl =
+    SUMMARIZE(
+        ALLSELECTED( Dim_Disease ),
+        Dim_Disease[Disease_Name],
+        "AvgStay", [Avg Length of Stay]
+    )
+RETURN
+    MAXX( TOPN( 1, DisLosTbl, [AvgStay], DESC ), Dim_Disease[Disease_Name] )
+
+Disease Admission Share % =
+DIVIDE(
+    [Total Admissions],
+    CALCULATE( [Total Admissions], ALLSELECTED( Dim_Disease ) ),
+    0
+)
+
+Top 5 Disease Share % =
+VAR CurrentDisease = SELECTEDVALUE( Dim_Disease[Disease_Name] )
+VAR Top5Tbl = TOPN( 5, ALLSELECTED( Dim_Disease[Disease_Name] ), [Total Admissions], DESC )
+RETURN
+    IF(
+        CurrentDisease IN Top5Tbl,
+        [Disease Admission Share %],
+        BLANK()
+    )
+
+
+// ----------------------------------------------------------------------------
+// 07. BED OCCUPANCY & CAPACITY PLANNING MEASURES (Pages 1, 3, 8)
+// ----------------------------------------------------------------------------
+
+Total Beds =
+COALESCE(
+    SUM( Dim_Department[Bed_Capacity] ),
+    MAX( Hospital_Capacity[Total_Beds] )
+)
+
+Occupied Beds =
+VAR ActiveBedCount =
+    CALCULATE(
+        DISTINCTCOUNT( Fact_Admissions[Bed_Number] ),
+        Fact_Admissions[Admission_Status] = "Admitted"
+    )
+RETURN
+    MIN( ActiveBedCount, [Total Beds] )
+
+Available Beds =
+MAX( 0, [Total Beds] - [Occupied Beds] )
+
+Occupied vs Total Beds Label =
+FORMAT( [Occupied Beds], "#,0" ) & " / " & FORMAT( [Total Beds], "#,0" )
+
+Bed Occupancy Rate =
+DIVIDE( [Occupied Beds], [Total Beds], 0 )
+
+Target Occupancy Rate =
+0.80
+
+Bed Turnover Rate =
+DIVIDE( [Total Discharges], [Total Beds], 0 )
+
+Capacity Status =
+VAR Occ = [Bed Occupancy Rate]
+RETURN
+    SWITCH(
+        TRUE(),
+        Occ >= 0.80, "Near Capacity",
+        Occ >= 0.45, "Optimal",
+        "Underutilized"
+    )
+
+Avg Daily Occupied Beds =
+AVERAGEX(
+    VALUES( Dim_Date[Date] ),
+    VAR CurDate = Dim_Date[Date]
+    RETURN
+        MIN(
+            [Total Beds],
+            CALCULATE(
+                DISTINCTCOUNT( Fact_Admissions[Bed_Number] ),
+                REMOVEFILTERS( Dim_Date ),
+                Fact_Admissions[Admission_Date] <= CurDate,
+                Fact_Admissions[Discharge_Date] > CurDate
+            )
+        )
+)
+
+Avg Daily Available Beds =
+MAX( 0, [Total Beds] - [Avg Daily Occupied Beds] )
+
+
+// ----------------------------------------------------------------------------
+// 08. CONDITIONAL FORMATTING COLOR MEASURES (ERP Status Badges)
+// ----------------------------------------------------------------------------
+
+CF Occupancy Color =
+VAR Occ = [Bed Occupancy Rate]
+RETURN
+    SWITCH(
+        TRUE(),
+        Occ >= 0.80, "#E11D48",
+        Occ >= 0.45, "#0D9488",
+        "#F59E0B"
+    )
+
+CF MoM Growth Color =
+VAR G = [MoM Revenue Growth %]
+RETURN
+    IF(
+        ISBLANK( G ),
+        "#64748B",
+        IF( G >= 0, "#10B981", "#E11D48" )
+    )
+
+CF Capacity Badge Color =
+SWITCH(
+    [Capacity Status],
+    "Near Capacity", "#E11D48",
+    "Optimal", "#10B981",
+    "#F59E0B"
+)
+
+CF Utilization Status Color =
+SWITCH(
+    [Doctor Utilization Status],
+    "High Load", "#F59E0B",
+    "Optimal", "#10B981",
+    "#0284C7"
+)
+
+
+// ----------------------------------------------------------------------------
+// 09. WHAT-IF SIMULATION PARAMETERS (Pages 5 & 8)
+// ----------------------------------------------------------------------------
+
+Additional Beds =
+SELECTEDVALUE( Param_Additional_Beds[Value], 0 )
+
+Simulated Total Beds =
+MAX( 1, [Total Beds] + [Additional Beds] )
+
+Simulated Occupancy Rate =
+DIVIDE( [Occupied Beds], [Simulated Total Beds], 0 )
+
+Cost Sensitivity % =
+DIVIDE( SELECTEDVALUE( Param_Cost_Sensitivity[Value], 0 ), 100, 0 )
+
+Projected Revenue =
+[Hospital Revenue] * ( 1 + [Cost Sensitivity %] )
+
+Projected Revenue (Cr/L) =
+VAR Rev = [Projected Revenue]
+RETURN
+    SWITCH(
+        TRUE(),
+        Rev >= 10000000, "₹" & FORMAT( Rev / 10000000, "0.00" ) & " Cr",
+        Rev >= 100000,   "₹" & FORMAT( Rev / 100000, "0.00" ) & " L",
+        "₹" & FORMAT( Rev, "#,##,##0" )
+    )
+
+
+// ----------------------------------------------------------------------------
+// 10. DYNAMIC SMART NARRATIVES & DRILL-THROUGH CONTEXT (Pages 1, 2, 5, 6, 7, 8)
+// ----------------------------------------------------------------------------
+
+Executive Smart Narrative =
+VAR TopDept = [Highest Revenue Department]
+VAR TopDeptRev = CALCULATE( [Hospital Revenue (Cr/L)], FILTER( ALLSELECTED( Dim_Department ), Dim_Department[Department_Name] = TopDept ) )
+VAR TopDis = [Most Prevalent Disease]
+VAR HighOccDept = [Highest Occupancy Department]
+VAR HighOccVal = CALCULATE( [Bed Occupancy Rate], FILTER( ALLSELECTED( Dim_Department ), Dim_Department[Department_Name] = HighOccDept ) )
+RETURN
+    "AI Insight: " & TopDept & " leads revenue at " & TopDeptRev & " | Most prevalent diagnosis: " & TopDis & " | Highest ward load: " & HighOccDept & " (" & FORMAT( HighOccVal, "0.0%" ) & " occupancy)."
+
+Patient Smart Narrative =
+VAR RetPct = FORMAT( [Returning Patient Ratio %], "0.0%" )
+RETURN
+    "Patient Cohort Insight: " & FORMAT( [Total Patients], "#,##,##0" ) & " unique patients generated " & FORMAT( [Total Admissions], "#,##,##0" ) & " admissions (" & RetPct & " repeat-visit loyalty) with avg age " & [Avg Patient Age Label] & "."
+
+Revenue Smart Narrative =
+VAR PeakM = [Peak Revenue Month]
+VAR DeltaPct = FORMAT( [Cost Sensitivity %], "+0%;-0%;0%" )
+RETURN
+    "Financial Insight: Peak billing month is " & PeakM & " | Avg bill per case: ₹" & FORMAT( [Avg Revenue per Admission], "#,##,##0" ) & " | What-If adjustment (" & DeltaPct & ") projects " & [Projected Revenue (Cr/L)] & "."
+
+Operations Peak Summary =
+"Flow Insight: Peak intake day is " & [Peak Admission Weekday] & " | Split: " & [Weekend vs Weekday Admission %] & " | Avg daily intake: " & FORMAT( [Avg Daily Admissions], "0.0" ) & " cases/day | Completion: " & FORMAT( [Discharge Completion Rate %], "0.0%" ) & "."
+
+Disease Smart Narrative =
+"Clinical Insight: " & [Most Prevalent Disease] & " drives highest volume, while " & [Highest Treatment Cost Disease] & " carries highest avg treatment cost and " & [Longest Avg Stay Condition] & " requires the longest avg stay."
+
+Capacity Smart Narrative =
+VAR DeltaBeds = [Additional Beds]
+VAR BedSign = IF( DeltaBeds >= 0, "+" & FORMAT( DeltaBeds, "0" ), FORMAT( DeltaBeds, "0" ) )
+RETURN
+    "Capacity Insight: " & [Highest Occupancy Department] & " has peak ward pressure | Simulating " & BedSign & " beds adjusts hospital occupancy from " & FORMAT( [Bed Occupancy Rate], "0.0%" ) & " to " & FORMAT( [Simulated Occupancy Rate], "0.0%" ) & "."
+
+DrillThrough Context Title =
+VAR DeptSel = SELECTEDVALUE( Dim_Department[Department_Name] )
+VAR DocSel = SELECTEDVALUE( Dim_Doctor[Doctor_Name] )
+VAR DisSel = SELECTEDVALUE( Dim_Disease[Disease_Name] )
+VAR ContextText = COALESCE( DeptSel, COALESCE( DocSel, COALESCE( DisSel, "All Clinical Cases" ) ) )
+RETURN
+    "Clinical Case Audit — " & ContextText

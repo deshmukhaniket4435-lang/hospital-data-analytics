@@ -1,0 +1,48 @@
+table Dim_Department
+	lineageTag: 8a5c87b7-139e-52f6-a6cd-5930583be940
+
+	column Department_ID
+		dataType: string
+		lineageTag: c119b55b-3fca-5820-a662-c32a72cf84b9
+		summarizeBy: none
+		sourceColumn: Department_ID
+
+	column Department_Name
+		dataType: string
+		lineageTag: 97a5f91d-9495-5c93-894f-54db9c59ddff
+		summarizeBy: none
+		sourceColumn: Department_Name
+
+	column Bed_Capacity
+		dataType: int64
+		formatString: #,0
+		lineageTag: f7a40e4b-c0f2-547b-8de9-a737fc4e76b2
+		summarizeBy: sum
+		sourceColumn: Bed_Capacity
+
+	column Target_Occupancy_Pct
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 671951d3-dad3-533c-9ffc-b4bdce3d4059
+		summarizeBy: none
+		sourceColumn: Target_Occupancy_Pct
+
+	partition Dim_Department = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents("D:\Field project 4\hospital-data-analytics\hospital_dataset.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(PromotedHeaders, {"Department"}),
+			    Typed = Table.TransformColumnTypes(Selected, {{"Department", type text}}),
+			    Trimmed = Table.TransformColumns(Typed, {{"Department", each Text.Trim(_), type text}}),
+			    Valid = Table.SelectRows(Trimmed, each [Department] <> null and [Department] <> ""),
+			    DistinctDepts = Table.Distinct(Valid),
+			    Renamed = Table.RenameColumns(DistinctDepts, {{"Department", "Department_Name"}}),
+			    AddDeptID = Table.DuplicateColumn(Renamed, "Department_Name", "Department_ID"),
+			    AddBeds = Table.AddColumn(AddDeptID, "Bed_Capacity", each if [Department_Name] = "General Medicine" then 24 else if [Department_Name] = "Cardiology" then 18 else if [Department_Name] = "Orthopedics" then 14 else if [Department_Name] = "Oncology" then 14 else if [Department_Name] = "Gynecology" then 14 else if [Department_Name] = "Pediatrics" then 14 else if [Department_Name] = "Neurology" then 14 else if [Department_Name] = "Dermatology" then 8 else 15, Int64.Type),
+			    AddTarget = Table.AddColumn(AddBeds, "Target_Occupancy_Pct", each 0.80, type number),
+			    Reordered = Table.SelectColumns(AddTarget, {"Department_ID", "Department_Name", "Bed_Capacity", "Target_Occupancy_Pct"}),
+			    Sorted = Table.Sort(Reordered, {{"Department_Name", Order.Ascending}})
+			in
+			    Sorted

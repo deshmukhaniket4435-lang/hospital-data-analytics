@@ -1,0 +1,126 @@
+table Fact_Admissions
+	lineageTag: 2c4edbc1-5779-5520-b0e2-acdf1f747057
+
+	column Admission_ID
+		dataType: string
+		lineageTag: 11b8a4b4-d0d7-5973-81d6-846067a1d798
+		summarizeBy: none
+		sourceColumn: Admission_ID
+
+	column Patient_ID
+		dataType: string
+		lineageTag: eedac86d-eb93-5319-b159-91209cef9d32
+		summarizeBy: none
+		sourceColumn: Patient_ID
+
+	column Doctor_ID
+		dataType: string
+		lineageTag: 6509444a-501c-5427-a24f-f326efca1e91
+		summarizeBy: none
+		sourceColumn: Doctor_ID
+
+	column Department_ID
+		dataType: string
+		lineageTag: 297d2e62-3342-5ea8-8e54-4bd81231e444
+		summarizeBy: none
+		sourceColumn: Department_ID
+
+	column Disease_ID
+		dataType: string
+		lineageTag: 44bef701-7cfd-59c8-8e8f-d5973d8191fd
+		summarizeBy: none
+		sourceColumn: Disease_ID
+
+	column Admission_Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b88450a3-a9a2-5c01-8219-d48604d8e82c
+		summarizeBy: none
+		sourceColumn: Admission_Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Discharge_Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 5458ee59-0bb2-5c79-9345-9c3d4a233d43
+		summarizeBy: none
+		sourceColumn: Discharge_Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Diagnosis
+		dataType: string
+		lineageTag: 994a4aec-decf-560f-911c-4338cd92a3ad
+		summarizeBy: none
+		sourceColumn: Diagnosis
+
+	column Billing_Amount
+		dataType: double
+		formatString: ₹#,##,##0.00
+		lineageTag: f41d8cfc-372f-5182-9f0d-21a89ca7cba4
+		summarizeBy: sum
+		sourceColumn: Billing_Amount
+
+	column Bed_Number
+		dataType: string
+		lineageTag: a63faf58-cf39-5cc0-aa37-4030d57810cd
+		summarizeBy: none
+		sourceColumn: Bed_Number
+
+	column Length_of_Stay
+		dataType: int64
+		formatString: #,0
+		lineageTag: 1702ff43-2fa5-5fbe-bafe-9fdd09a12e18
+		summarizeBy: average
+		sourceColumn: Length_of_Stay
+
+	column LOS_Bucket
+		dataType: string
+		lineageTag: a1b81f09-6afd-5e21-9a8d-0f00c5ebb958
+		sortByColumn: LOS_Bucket_Sort
+		summarizeBy: none
+		sourceColumn: LOS_Bucket
+
+	column LOS_Bucket_Sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7fc38438-7944-556c-9cf9-b19e31679816
+		summarizeBy: none
+		sourceColumn: LOS_Bucket_Sort
+
+	column Admission_Status
+		dataType: string
+		lineageTag: 0d9833a5-47bc-5950-a1ac-dc3a46d33182
+		summarizeBy: none
+		sourceColumn: Admission_Status
+
+	partition Fact_Admissions = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents("D:\Field project 4\hospital-data-analytics\hospital_dataset.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    PrunedCols = Table.SelectColumns(PromotedHeaders, {"Patient_ID", "Doctor", "Department", "Admission_Date", "Discharge_Date", "Diagnosis", "Billing_Amount", "Bed_Number"}),
+			    TypedTable = Table.TransformColumnTypes(PrunedCols, {{"Patient_ID", type text}, {"Doctor", type text}, {"Department", type text}, {"Admission_Date", type date}, {"Discharge_Date", type date}, {"Diagnosis", type text}, {"Billing_Amount", type number}, {"Bed_Number", type text}}),
+			    Trimmed = Table.TransformColumns(TypedTable, {{"Patient_ID", each Text.Upper(Text.Trim(_)), type text}, {"Doctor", each Text.Trim(_), type text}, {"Department", each Text.Trim(_), type text}, {"Diagnosis", each Text.Trim(_), type text}, {"Bed_Number", each Text.Upper(Text.Trim(_)), type text}}),
+			    ValidRows = Table.SelectRows(Trimmed, each [Patient_ID] <> null and [Patient_ID] <> "" and [Admission_Date] <> null),
+			    Deduplicated = Table.Distinct(ValidRows),
+			    SnapshotRefDate = Date.From(List.Max(Deduplicated[Admission_Date])),
+			    AddCleanDisc = Table.AddColumn(Deduplicated, "Discharge_Date_Clean", each if [Discharge_Date] = null or [Discharge_Date] < [Admission_Date] then Date.AddDays([Admission_Date], 3) else [Discharge_Date], type date),
+			    DropOldDisc = Table.RemoveColumns(AddCleanDisc, {"Discharge_Date"}),
+			    RenameDisc = Table.RenameColumns(DropOldDisc, {{"Discharge_Date_Clean", "Discharge_Date"}}),
+			    SafeBilling = Table.TransformColumns(RenameDisc, {{"Billing_Amount", each if _ = null or _ < 0 then 15000.0 else Number.Round(_, 2), type number}}),
+			    AddLOS = Table.AddColumn(SafeBilling, "Length_of_Stay", each List.Max({0, Duration.Days([Discharge_Date] - [Admission_Date])}), Int64.Type),
+			    AddLOSBucket = Table.AddColumn(AddLOS, "LOS_Bucket", each if [Length_of_Stay] <= 2 then "1-2 days" else if [Length_of_Stay] <= 5 then "3-5 days" else if [Length_of_Stay] <= 10 then "6-10 days" else "10+ days", type text),
+			    AddLOSBucketSort = Table.AddColumn(AddLOSBucket, "LOS_Bucket_Sort", each if [Length_of_Stay] <= 2 then 1 else if [Length_of_Stay] <= 5 then 2 else if [Length_of_Stay] <= 10 then 3 else 4, Int64.Type),
+			    AddStatus = Table.AddColumn(AddLOSBucketSort, "Admission_Status", each if [Discharge_Date] > SnapshotRefDate then "Admitted" else "Discharged", type text),
+			    IndexedFact = Table.AddIndexColumn(AddStatus, "Adm_Idx", 1, 1, Int64.Type),
+			    AddAdmID = Table.AddColumn(IndexedFact, "Admission_ID", each "ADM-" & Text.PadStart(Number.ToText([Adm_Idx]), 5, "0"), type text),
+			    DupDocKey = Table.DuplicateColumn(AddAdmID, "Doctor", "Doctor_ID"),
+			    DupDeptKey = Table.DuplicateColumn(DupDocKey, "Department", "Department_ID"),
+			    DupDisKey = Table.DuplicateColumn(DupDeptKey, "Diagnosis", "Disease_ID"),
+			    FinalCols = Table.SelectColumns(DupDisKey, {"Admission_ID", "Patient_ID", "Doctor_ID", "Department_ID", "Disease_ID", "Admission_Date", "Discharge_Date", "Diagnosis", "Billing_Amount", "Bed_Number", "Length_of_Stay", "LOS_Bucket", "LOS_Bucket_Sort", "Admission_Status"})
+			in
+			    FinalCols

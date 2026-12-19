@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+{% block filter_bar %}{% endblock %}
+{% block content %}
+<div class="row g-3">
+  <div class="col-lg-6">
+    <div class="card-analytics p-4">
+      <h5 class="fw-bold mb-1"><i class="fa-solid fa-sliders text-primary me-2"></i>Hospital &amp; Dashboard Settings</h5>
+      <p class="text-muted small mb-4">Configure hospital capacity and display settings stored in SQLite.</p>
+
+      <form id="settingsForm">
+        <div class="mb-3">
+          <label class="form-label fw-semibold small">Hospital Name</label>
+          <input type="text" class="form-control" name="hospital_name" value="{{ app_settings.hospital_name }}" required />
+        </div>
+        <div class="row g-3 mb-3">
+          <div class="col-md-6">
+            <label class="form-label fw-semibold small">Total Hospital Beds</label>
+            <input type="number" class="form-control" name="total_beds" min="1" max="10000" value="{{ app_settings.total_beds }}" required />
+            <div class="form-text">Used for dynamic Bed Occupancy Rate calculation.</div>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label fw-semibold small">Currency Symbol</label>
+            <select class="form-select" name="currency_symbol">
+              <option value="₹" {% if app_settings.currency_symbol == '₹' %}selected{% endif %}>₹ (INR)</option>
+              <option value="$" {% if app_settings.currency_symbol == '$' %}selected{% endif %}>$ (USD)</option>
+              <option value="€" {% if app_settings.currency_symbol == '€' %}selected{% endif %}>€ (EUR)</option>
+              <option value="£" {% if app_settings.currency_symbol == '£' %}selected{% endif %}>£ (GBP)</option>
+            </select>
+          </div>
+        </div>
+        <div class="mb-4">
+          <label class="form-label fw-semibold small">Change Admin Password (Optional)</label>
+          <input type="password" class="form-control" name="new_password" placeholder="Leave blank to keep current password" />
+        </div>
+        <button type="submit" class="btn btn-medical">
+          <i class="fa-solid fa-floppy-disk me-1"></i>Save Settings
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="col-lg-6">
+    <div class="card-analytics p-4 h-100">
+      <h5 class="fw-bold mb-1"><i class="fa-solid fa-database text-teal me-2"></i>SQLite Relational Database Status</h5>
+      <p class="text-muted small mb-3">Live row counts across normalized tables in <code>database/hospital.db</code>.</p>
+      <div class="row g-2 mb-4">
+        <div class="col-6">
+          <div class="p-3 rounded bg-light">
+            <div class="small text-muted">Patients Table</div>
+            <div class="fs-4 fw-bold text-primary">{{ table_counts.patients }}</div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="p-3 rounded bg-light">
+            <div class="small text-muted">Doctors Table</div>
+            <div class="fs-4 fw-bold text-teal">{{ table_counts.doctors }}</div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="p-3 rounded bg-light">
+            <div class="small text-muted">Departments Table</div>
+            <div class="fs-4 fw-bold text-primary">{{ table_counts.departments }}</div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="p-3 rounded bg-light">
+            <div class="small text-muted">Admissions Table</div>
+            <div class="fs-4 fw-bold text-teal">{{ table_counts.admissions }}</div>
+          </div>
+        </div>
+      </div>
+      <div class="alert alert-light border small mb-0">
+        <strong>Tech Stack:</strong> Python, Flask, SQLAlchemy, SQLite, Pandas, NumPy, Matplotlib, Seaborn, Bootstrap 5, Chart.js, ReportLab.
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.getElementById("settingsForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  const payload = Object.fromEntries(fd.entries());
+  const res = await fetch("/api/settings", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  const data = await res.json();
+  if (!res.ok) {
+    showToast(data.message || "Failed to save settings.", "danger");
+    return;
+  }
+  showToast(data.message, "success");
+  setTimeout(() => window.location.reload(), 900);
+});
+</script>
+{% endblock %}

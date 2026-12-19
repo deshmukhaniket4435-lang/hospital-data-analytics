@@ -1,0 +1,31 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database & generated exports
+database/hospital.db
+*.db
+*.sqlite
+*.sqlite3
+exports/*
+!exports/.gitkeep
+
+# Power BI local cache & machine settings
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Logs, OS & IDE
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

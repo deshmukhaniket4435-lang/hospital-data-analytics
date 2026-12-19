@@ -1,0 +1,46 @@
+table Dim_Disease
+	lineageTag: 55a6c386-a05f-57f6-9adb-8a8a67ff85d3
+
+	column Disease_ID
+		dataType: string
+		lineageTag: a4e2d832-03ef-5a4a-a510-13dc4dd65096
+		summarizeBy: none
+		sourceColumn: Disease_ID
+
+	column Disease_Name
+		dataType: string
+		lineageTag: f004699f-a48f-54ab-b9ad-b7453a667c25
+		summarizeBy: none
+		sourceColumn: Disease_Name
+
+	column Primary_Department
+		dataType: string
+		lineageTag: 31e0b512-3efc-5799-9e74-25231864acf9
+		summarizeBy: none
+		sourceColumn: Primary_Department
+
+	column Clinical_Category
+		dataType: string
+		lineageTag: 31b726b8-bb21-5ced-b911-b618ad6ed21c
+		summarizeBy: none
+		sourceColumn: Clinical_Category
+
+	partition Dim_Disease = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents("D:\Field project 4\hospital-data-analytics\hospital_dataset.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(PromotedHeaders, {"Diagnosis"}),
+			    Typed = Table.TransformColumnTypes(Selected, {{"Diagnosis", type text}}),
+			    Trimmed = Table.TransformColumns(Typed, {{"Diagnosis", each Text.Trim(_), type text}}),
+			    Valid = Table.SelectRows(Trimmed, each [Diagnosis] <> null and [Diagnosis] <> ""),
+			    DistinctDis = Table.Distinct(Valid, {"Diagnosis"}),
+			    Renamed = Table.RenameColumns(DistinctDis, {{"Diagnosis", "Disease_Name"}}),
+			    AddDisID = Table.DuplicateColumn(Renamed, "Disease_Name", "Disease_ID"),
+			    AddPrimDept = Table.AddColumn(AddDisID, "Primary_Department", each if [Disease_Name] = "Heart Disease" then "Cardiology" else if [Disease_Name] = "Hypertension" then "Cardiology" else if [Disease_Name] = "Diabetes" then "General Medicine" else if [Disease_Name] = "Pneumonia" then "General Medicine" else if [Disease_Name] = "Asthma" then "Pediatrics" else if [Disease_Name] = "Cancer" then "Oncology" else if [Disease_Name] = "Arthritis" or [Disease_Name] = "Fracture Care" then "Orthopedics" else if [Disease_Name] = "Migraine" then "Neurology" else if [Disease_Name] = "Eczema" then "Dermatology" else if [Disease_Name] = "Anemia Care" then "Gynecology" else "General Medicine", type text),
+			    AddCat = Table.AddColumn(AddPrimDept, "Clinical_Category", each if [Disease_Name] = "Heart Disease" or [Disease_Name] = "Hypertension" then "Cardiovascular" else if [Disease_Name] = "Diabetes" then "Metabolic & Endocrine" else if [Disease_Name] = "Pneumonia" or [Disease_Name] = "Asthma" then "Respiratory" else if [Disease_Name] = "Cancer" then "Oncology" else if [Disease_Name] = "Arthritis" or [Disease_Name] = "Fracture Care" then "Musculoskeletal" else if [Disease_Name] = "Migraine" then "Neurological" else if [Disease_Name] = "Eczema" then "Dermatological" else if [Disease_Name] = "Anemia Care" then "Hematological" else "General Clinical", type text),
+			    Reordered = Table.SelectColumns(AddCat, {"Disease_ID", "Disease_Name", "Primary_Department", "Clinical_Category"}),
+			    Sorted = Table.Sort(Reordered, {{"Disease_Name", Order.Ascending}})
+			in
+			    Sorted

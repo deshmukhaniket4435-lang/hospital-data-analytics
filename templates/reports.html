@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-3 mb-4">
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Filtered Patients</div>
+      <div class="kpi-value" id="repTotalPatients">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Filtered Admissions</div>
+      <div class="kpi-value" id="repTotalAdmissions">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Filtered Revenue</div>
+      <div class="kpi-value" id="repTotalRevenue">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Avg Length of Stay</div>
+      <div class="kpi-value" id="repAvgLos">--</div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3 mb-4 no-print">
+  <div class="col-md-6 col-lg-3">
+    <div class="card-analytics p-4 h-100 text-center">
+      <i class="fa-solid fa-file-pdf fa-3x text-danger mb-3"></i>
+      <h6 class="fw-bold">Executive PDF Report</h6>
+      <p class="small text-muted">Includes Project Name, KPIs, Department, Disease &amp; Admission analysis, Matplotlib/Seaborn charts, and AI insights.</p>
+      <a id="btnExportPdf" href="/api/reports/pdf" class="btn btn-danger w-100 mt-auto">
+        <i class="fa-solid fa-download me-1"></i>Download PDF
+      </a>
+    </div>
+  </div>
+  <div class="col-md-6 col-lg-3">
+    <div class="card-analytics p-4 h-100 text-center">
+      <i class="fa-solid fa-file-excel fa-3x text-success mb-3"></i>
+      <h6 class="fw-bold">Excel Analytics Workbook</h6>
+      <p class="small text-muted">Multi-sheet <code>.xlsx</code> workbook containing Executive Summary, Department, Doctor, Disease, and Filtered Records.</p>
+      <a id="btnExportExcel" href="/api/reports/excel" class="btn btn-success w-100 mt-auto">
+        <i class="fa-solid fa-download me-1"></i>Export Excel
+      </a>
+    </div>
+  </div>
+  <div class="col-md-6 col-lg-3">
+    <div class="card-analytics p-4 h-100 text-center">
+      <i class="fa-solid fa-file-csv fa-3x text-primary mb-3"></i>
+      <h6 class="fw-bold">Filtered Dataset CSV</h6>
+      <p class="small text-muted">Download the exact subset of hospital records matching your active filters as a clean CSV file.</p>
+      <a id="btnExportCsv" href="/api/reports/csv" class="btn btn-medical w-100 mt-auto">
+        <i class="fa-solid fa-download me-1"></i>Download CSV
+      </a>
+    </div>
+  </div>
+  <div class="col-md-6 col-lg-3">
+    <div class="card-analytics p-4 h-100 text-center">
+      <i class="fa-solid fa-print fa-3x text-info mb-3"></i>
+      <h6 class="fw-bold">Print Report Summary</h6>
+      <p class="small text-muted">Print a clean, formatted summary of KPIs and automated insights directly from your browser.</p>
+      <button onclick="window.print()" class="btn btn-teal w-100 mt-auto">
+        <i class="fa-solid fa-print me-1"></i>Print Dashboard
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="card-analytics p-3 mb-4">
+  <h6 class="fw-bold mb-3"><i class="fa-solid fa-wand-magic-sparkles text-primary me-2"></i>Insights Included in Report</h6>
+  <div class="row g-3" id="repInsightsContainer"></div>
+</div>
+
+<!-- MedCare BI Enterprise Power BI Suite Showcase -->
+<div class="card-analytics p-4 no-print">
+  <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+    <div>
+      <h5 class="fw-bold mb-1" style="color:#0F3D3E;">
+        <i class="fa-solid fa-chart-pie text-primary me-2"></i>MedCare BI — 8-Page Power BI Executive Suite
+      </h5>
+      <p class="small text-muted mb-0">
+        Live-synced Star Schema BI project reading directly from <code>hospital_dataset.csv</code> (651 patients, 1,200 admissions, ₹6.34 Cr total billing, 67.5% bed occupancy).
+      </p>
+    </div>
+    <span class="badge rounded-pill text-bg-success px-3 py-2">PBIP + TMDL Star Schema</span>
+  </div>
+
+  <div class="row g-2 mb-3">
+    <div class="col-md-6 col-lg-3"><div class="p-2 border rounded bg-light small"><strong>01. Executive Overview</strong><div class="text-muted">8 KPIs, Revenue Trend, Occupancy Gauge &amp; Smart Narrative</div></div></div>
+    <div class="col-md-6 col-lg-3"><div class="p-2 border rounded bg-light small"><strong>02. Patient Analytics</strong><div class="text-muted">Age/Gender Cohorts, Loyalty Split &amp; Registry Matrix</div></div></div>
+    <div class="col-md-6 col-lg-3"><div class="p-2 border rounded bg-light small"><strong>03. Department Analytics</strong><div class="text-muted">ERP Scorecard, RAG Occupancy &amp; Hover Tooltips</div></div></div>
+    <div class="col-md-6 col-lg-3"><div class="p-2 border rounded bg-light small"><strong>04. Doctor Analytics</strong><div class="text-muted">Caseload Leaderboard, Efficiency Matrix &amp; Utilization</div></div></div>
+    <div class="col-md-6 col-lg-3"><div class="p-2 border rounded bg-light small"><strong>05. Revenue Analytics</strong><div class="text-muted">3M Moving Avg, Cost Sensitivity What-If &amp; Billing Audit</div></div></div>
+    <div class="col-md-6 col-lg-3"><div class="p-2 border rounded bg-light small"><strong>06. Admissions &amp; Discharges</strong><div class="text-muted">Inpatient Flow, LOS Buckets &amp; Seasonality Matrix</div></div></div>
+    <div class="col-md-6 col-lg-3"><div class="p-2 border rounded bg-light small"><strong>07. Disease &amp; Clinical</strong><div class="text-muted">Prevalence Combo, Decomposition Tree &amp; Risk Mix</div></div></div>
+    <div class="col-md-6 col-lg-3"><div class="p-2 border rounded bg-light small"><strong>08. Bed Occupancy &amp; Capacity</strong><div class="text-muted">80% Threshold Monitor &amp; Bed Simulation What-If Slider</div></div></div>
+  </div>
+
+  <div class="d-flex flex-wrap justify-content-between align-items-center pt-2 border-top gap-2 small">
+    <div class="text-muted">
+      <strong>Interactive Features:</strong> Custom Tooltip Pages (<code>Tooltip_Department</code>, <code>Tooltip_Doctor</code>) &bull;
+      <code>DrillThrough_Clinical_Cases</code> &bull; What-If Parameters &bull; Bookmarked Filter Reset &bull;
+      Deliverables in <code>PowerBI_Dashboard/</code>
+    </div>
+    <div class="d-flex gap-2">
+      <span class="badge bg-secondary">MedCare_BI_Enterprise.pbip</span>
+      <span class="badge bg-secondary">DAX_Measures_Library.dax</span>
+      <span class="badge bg-secondary">PORTFOLIO_AND_VIVA_PACK.md</span>
+    </div>
+  </div>
+</div>
+{% endblock %}

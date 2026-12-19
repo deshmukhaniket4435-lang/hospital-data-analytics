@@ -1,0 +1,70 @@
+table Dim_Patient
+	lineageTag: d73f7762-9753-559b-bdf1-ed40a94c813c
+
+	column Patient_ID
+		dataType: string
+		lineageTag: b1af930a-4caa-56d0-aff6-b721c9946343
+		summarizeBy: none
+		sourceColumn: Patient_ID
+
+	column Patient_Name
+		dataType: string
+		lineageTag: be891678-e260-5bfe-b5af-cc73d551a0ed
+		summarizeBy: none
+		sourceColumn: Patient_Name
+
+	column Age
+		dataType: int64
+		formatString: 0
+		lineageTag: a8998117-b490-5977-b6d6-27eeaa915bc9
+		summarizeBy: none
+		sourceColumn: Age
+
+	column Gender
+		dataType: string
+		lineageTag: 1fd06a6e-5020-5567-87ba-dea7933316bf
+		summarizeBy: none
+		sourceColumn: Gender
+
+	column Age_Group
+		dataType: string
+		lineageTag: a65404a2-79e6-5a01-8ea0-7187b95b40e2
+		sortByColumn: Age_Group_Sort
+		summarizeBy: none
+		sourceColumn: Age_Group
+
+	column Age_Group_Sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 14b8f959-d8b1-5605-af0c-56efb6358ac6
+		summarizeBy: none
+		sourceColumn: Age_Group_Sort
+
+	column Admission_Count = CALCULATE( COUNTROWS( Fact_Admissions ) )
+		dataType: int64
+		formatString: #,0
+		lineageTag: 722e5433-9998-5b28-8014-e1f0668dffc5
+		summarizeBy: none
+
+	column Patient_Loyalty = IF( Dim_Patient[Admission_Count] > 1, "Returning", "Single-Visit" )
+		dataType: string
+		lineageTag: fd1664a2-f839-57d9-b286-0ffcff2e69df
+		summarizeBy: none
+
+	partition Dim_Patient = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents("D:\Field project 4\hospital-data-analytics\hospital_dataset.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(PromotedHeaders, {"Patient_ID", "Patient_Name", "Age", "Gender"}),
+			    Typed = Table.TransformColumnTypes(Selected, {{"Patient_ID", type text}, {"Patient_Name", type text}, {"Age", Int64.Type}, {"Gender", type text}}),
+			    Trimmed = Table.TransformColumns(Typed, {{"Patient_ID", each Text.Upper(Text.Trim(_)), type text}, {"Patient_Name", each Text.Trim(_), type text}, {"Gender", each Text.Proper(Text.Trim(_)), type text}}),
+			    Valid = Table.SelectRows(Trimmed, each [Patient_ID] <> null and [Patient_ID] <> ""),
+			    DistinctPatients = Table.Distinct(Valid, {"Patient_ID"}),
+			    AddAgeGroup = Table.AddColumn(DistinctPatients, "Age_Group", each if [Age] <= 18 then "0-18 Pediatric" else if [Age] <= 35 then "19-35 Young Adult" else if [Age] <= 55 then "36-55 Middle-Aged" else "56+ Senior", type text),
+			    AddAgeGroupSort = Table.AddColumn(AddAgeGroup, "Age_Group_Sort", each if [Age] <= 18 then 1 else if [Age] <= 35 then 2 else if [Age] <= 55 then 3 else 4, Int64.Type),
+			    Sorted = Table.Sort(AddAgeGroupSort, {{"Patient_ID", Order.Ascending}})
+			in
+			    Sorted

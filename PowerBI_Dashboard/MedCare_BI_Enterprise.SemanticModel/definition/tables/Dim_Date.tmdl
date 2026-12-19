@@ -1,0 +1,132 @@
+table Dim_Date
+	lineageTag: 28005a1a-9b78-5524-aa13-96eb5b65d2f6
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b43f220a-fd02-534d-bfe2-008b69a67194
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		dataCategory: Years
+		lineageTag: 1dc090cc-fe00-5c43-87a3-cf76af9d9fbe
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Quarter
+		dataType: string
+		lineageTag: ddff1662-62ac-544c-bfef-356fa24a1b22
+		sortByColumn: Quarter_Sort
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column Quarter_Sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f8c5f055-30ec-564a-9f05-7bed62424874
+		summarizeBy: none
+		sourceColumn: Quarter_Sort
+
+	column Month_Number
+		dataType: int64
+		formatString: 0
+		lineageTag: 3dc44655-3171-55ab-b7ac-136f5cb72300
+		summarizeBy: none
+		sourceColumn: Month_Number
+
+	column Month_Name
+		dataType: string
+		lineageTag: fed76ffe-5987-524a-97a4-186ca12bf85a
+		sortByColumn: Month_Number
+		summarizeBy: none
+		sourceColumn: Month_Name
+
+	column Month_Short
+		dataType: string
+		lineageTag: 2b444cfd-f595-5a78-b21f-7d91d93c5d48
+		sortByColumn: Month_Number
+		summarizeBy: none
+		sourceColumn: Month_Short
+
+	column Month_Year
+		dataType: string
+		lineageTag: 351a030a-509b-5299-86db-8fcf330edd81
+		sortByColumn: Month_Year_Sort
+		summarizeBy: none
+		sourceColumn: Month_Year
+
+	column Month_Year_Sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5f02432b-6d09-5312-af00-f655623c7827
+		summarizeBy: none
+		sourceColumn: Month_Year_Sort
+
+	column Day_of_Month
+		dataType: int64
+		formatString: 0
+		lineageTag: 1ccefbc4-8a4c-52e9-94cc-7bad1de5eeee
+		summarizeBy: none
+		sourceColumn: Day_of_Month
+
+	column Weekday
+		dataType: string
+		lineageTag: f565ca26-6a01-50d0-8e73-7f82cdae5108
+		sortByColumn: Weekday_Num
+		summarizeBy: none
+		sourceColumn: Weekday
+
+	column Weekday_Short
+		dataType: string
+		lineageTag: 9370c0bd-5a2d-54b6-ac03-acd943c9f461
+		sortByColumn: Weekday_Num
+		summarizeBy: none
+		sourceColumn: Weekday_Short
+
+	column Weekday_Num
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1dae9b60-4599-5fc0-ac86-1298450ac765
+		summarizeBy: none
+		sourceColumn: Weekday_Num
+
+	column Is_Weekend
+		dataType: string
+		lineageTag: 4fc947c4-5194-5c51-aab8-79565ca46697
+		summarizeBy: none
+		sourceColumn: Is_Weekend
+
+	partition Dim_Date = m
+		mode: import
+		source =
+			let
+			    StartDate = #date(2025, 12, 9),
+			    EndDate = #date(2026, 12, 20),
+			    DayCount = Duration.Days(EndDate - StartDate) + 1,
+			    DateList = List.Dates(StartDate, DayCount, #duration(1, 0, 0, 0)),
+			    DateTable = Table.FromList(DateList, Splitter.SplitByNothing(), {"Date"}, null, ExtraValues.Error),
+			    TypedDate = Table.TransformColumnTypes(DateTable, {{"Date", type date}}),
+			    AddYear = Table.AddColumn(TypedDate, "Year", each Date.Year([Date]), Int64.Type),
+			    AddQuarter = Table.AddColumn(AddYear, "Quarter", each "Q" & Number.ToText(Date.QuarterOfYear([Date])) & " " & Number.ToText([Year]), type text),
+			    AddQuarterSort = Table.AddColumn(AddQuarter, "Quarter_Sort", each [Year] * 10 + Date.QuarterOfYear([Date]), Int64.Type),
+			    AddMonthNum = Table.AddColumn(AddQuarterSort, "Month_Number", each Date.Month([Date]), Int64.Type),
+			    AddMonthName = Table.AddColumn(AddMonthNum, "Month_Name", each Date.MonthName([Date]), type text),
+			    AddMonthShort = Table.AddColumn(AddMonthName, "Month_Short", each Date.ToText([Date], "MMM"), type text),
+			    AddMonthYear = Table.AddColumn(AddMonthShort, "Month_Year", each Date.ToText([Date], "MMM yyyy"), type text),
+			    AddMonthYearSort = Table.AddColumn(AddMonthYear, "Month_Year_Sort", each [Year] * 100 + [Month_Number], Int64.Type),
+			    AddDayOfMonth = Table.AddColumn(AddMonthYearSort, "Day_of_Month", each Date.Day([Date]), Int64.Type),
+			    AddWeekday = Table.AddColumn(AddDayOfMonth, "Weekday", each Date.DayOfWeekName([Date]), type text),
+			    AddWeekdayShort = Table.AddColumn(AddWeekday, "Weekday_Short", each Date.ToText([Date], "ddd"), type text),
+			    AddWeekdayNum = Table.AddColumn(AddWeekdayShort, "Weekday_Num", each Date.DayOfWeek([Date], Day.Monday) + 1, Int64.Type),
+			    AddWeekend = Table.AddColumn(AddWeekdayNum, "Is_Weekend", each if [Weekday_Num] >= 6 then "Weekend" else "Weekday", type text)
+			in
+			    AddWeekend

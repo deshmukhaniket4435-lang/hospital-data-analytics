@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-3 mb-4">
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Total Beds</div>
+      <div class="kpi-value" id="bedTotal">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Occupied Beds</div>
+      <div class="kpi-value text-primary" id="bedOccupied">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Available Beds</div>
+      <div class="kpi-value text-success" id="bedAvailable">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Bed Occupancy Rate</div>
+      <div class="kpi-value text-info" id="bedRate">--%</div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-5">
+    <div class="card-analytics p-3 h-100">
+      <h6 class="fw-bold mb-3"><i class="fa-solid fa-bed text-primary me-2"></i>Bed Occupancy Rate (Doughnut)</h6>
+      <div class="chart-container"><canvas id="bedOccupancyDoughnutChart"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-7">
+    <div class="card-analytics p-3 h-100">
+      <h6 class="fw-bold mb-3"><i class="fa-solid fa-hospital text-teal me-2"></i>Currently Occupied Beds by Department</h6>
+      <div class="chart-container"><canvas id="bedDeptBarChart"></canvas></div>
+    </div>
+  </div>
+</div>
+
+<div class="card-analytics p-3">
+  <h6 class="fw-bold mb-3"><i class="fa-solid fa-bed-pulse text-primary me-2"></i>Active Inpatient Bed Allocation</h6>
+  <div class="table-responsive" style="max-height:380px;">
+    <table class="table table-hover table-analytics mb-0">
+      <thead>
+        <tr>
+          <th>Bed No.</th>
+          <th>Patient ID</th>
+          <th>Patient Name</th>
+          <th>Department</th>
+          <th>Attending Doctor</th>
+          <th>Diagnosis</th>
+          <th>Stay Window</th>
+        </tr>
+      </thead>
+      <tbody id="activeBedsTableBody"></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

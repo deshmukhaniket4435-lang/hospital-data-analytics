@@ -1,0 +1,9 @@
+Department_ID,Department_Name,Bed_Capacity,Target_Occupancy_Pct
+DEPT-01,Cardiology,18,0.8
+DEPT-02,Dermatology,8,0.8
+DEPT-03,General Medicine,24,0.8
+DEPT-04,Gynecology,14,0.8
+DEPT-05,Neurology,14,0.8
+DEPT-06,Oncology,14,0.8
+DEPT-07,Orthopedics,14,0.8
+DEPT-08,Pediatrics,14,0.8

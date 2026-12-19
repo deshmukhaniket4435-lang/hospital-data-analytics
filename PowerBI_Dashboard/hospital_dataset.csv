@@ -1,0 +1,1201 @@
+Patient_ID,Patient_Name,Age,Gender,Doctor,Department,Admission_Date,Discharge_Date,Diagnosis,Billing_Amount,Bed_Number,Length_of_Stay,Age_Group,Age_Group_Sort,LOS_Bucket,LOS_Bucket_Sort,Admission_Status
+PAT-1023,Pari Joshi,18,Female,Dr. Karan Bhat,Dermatology,2025-12-09,2025-12-12,Eczema,9531.9,B-220,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1676,Ayaan Nair,59,Male,Dr. Sunita Verma,Oncology,2025-12-09,2025-12-16,Pneumonia,67413.47,B-163,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1701,Aditya Mishra,40,Male,Dr. Vikram Deshmukh,Neurology,2025-12-09,2025-12-13,Migraine,18031.29,B-142,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1730,Divya Reddy,82,Female,Dr. Rajesh Kulkarni,Cardiology,2025-12-10,2025-12-13,Hypertension,18760.33,B-156,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1144,Tanvi Patel,42,Female,Dr. Karan Bhat,Dermatology,2025-12-11,2025-12-14,Eczema,12798.35,B-159,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1245,Sunita Joshi,41,Female,Dr. Pooja Deshpande,Gynecology,2025-12-11,2025-12-13,Hypertension,35967.51,B-140,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1383,Saanvi Kapoor,23,Female,Dr. Meenakshi Iyer,Cardiology,2025-12-11,2025-12-23,Heart Disease,106267.96,B-121,12,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1624,Pari Menon,23,Female,Dr. Sandeep Malhotra,Orthopedics,2025-12-11,2025-12-18,Arthritis,30216.27,B-203,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1019,Nikhil Deshmukh,85,Male,Dr. Sandeep Malhotra,Orthopedics,2025-12-12,2025-12-19,Fracture Care,94675.3,B-139,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1370,Myra Jain,28,Female,Dr. Karan Bhat,Dermatology,2025-12-12,2025-12-13,Eczema,6429.64,B-147,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1389,Suresh Singh,17,Male,Dr. Sneha Chatterjee,Pediatrics,2025-12-12,2025-12-14,Asthma,13109.37,B-196,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1391,Meera Joshi,51,Female,Dr. Ritu Agarwal,Gynecology,2025-12-12,2025-12-17,Hypertension,36543.43,B-148,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1617,Vikram Deshmukh,25,Male,Dr. Kavita Joshi,Orthopedics,2025-12-12,2025-12-14,Arthritis,50840.15,B-174,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1245,Sunita Joshi,41,Female,Dr. Suresh Gupta,General Medicine,2025-12-13,2025-12-18,Hypertension,29219.3,B-175,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1310,Manoj Yadav,57,Male,Dr. Vikram Deshmukh,Neurology,2025-12-13,2025-12-15,Migraine,21993.49,B-106,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1399,Navya Verma,49,Female,Dr. Sunita Verma,Oncology,2025-12-13,2025-12-29,Cancer,179743.14,B-116,16,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1656,Shaurya Jain,31,Male,Dr. Sandeep Malhotra,Orthopedics,2025-12-13,2025-12-20,Arthritis,77969.01,B-164,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1099,Aadhya Reddy,69,Female,Dr. Suresh Gupta,General Medicine,2025-12-14,2025-12-19,Diabetes,39484.02,B-155,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1156,Amit Das,64,Male,Dr. Aditi Kapoor,Dermatology,2025-12-14,2025-12-16,Eczema,12432.92,B-141,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1242,Nisha Pillai,48,Female,Dr. Pooja Deshpande,Gynecology,2025-12-14,2025-12-19,Diabetes,35552.11,B-181,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1798,Sai Malhotra,86,Male,Dr. Nandini Rao,Neurology,2025-12-14,2025-12-18,Migraine,28639.22,B-172,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1140,Aditya Menon,44,Male,Dr. Nandini Rao,Neurology,2025-12-15,2025-12-16,Migraine,13406.95,B-187,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1188,Nisha Rao,4,Female,Dr. Sneha Chatterjee,Pediatrics,2025-12-15,2025-12-18,Pneumonia,35467.44,B-211,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1786,Meera Yadav,88,Female,Dr. Arvind Menon,Cardiology,2025-12-15,2025-12-25,Heart Disease,86138.39,B-121,10,56+ Senior,4,6-10 days,3,Discharged
+PAT-1070,Pooja Deshmukh,63,Female,Dr. Pooja Deshpande,Gynecology,2025-12-16,2025-12-18,Anemia Care,24520.96,B-123,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1189,Deepak Gupta,20,Male,Dr. Anil Sharma,General Medicine,2025-12-16,2025-12-21,Diabetes,24447.35,B-219,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1410,Nikhil Menon,39,Male,Dr. Rajesh Kulkarni,Cardiology,2025-12-16,2025-12-18,Hypertension,31540.54,B-192,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1702,Rahul Singh,56,Male,Dr. Nandini Rao,Neurology,2025-12-16,2025-12-19,Migraine,13141.27,B-195,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1103,Siddharth Das,18,Male,Dr. Vikram Deshmukh,Neurology,2025-12-17,2025-12-19,Migraine,22332.06,B-147,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1544,Rohan Kulkarni,27,Male,Dr. Priya Nair,General Medicine,2025-12-17,2025-12-21,Hypertension,23292.75,B-101,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1804,Manoj Deshmukh,80,Male,Dr. Suresh Gupta,General Medicine,2025-12-17,2025-12-21,Hypertension,34261.98,B-164,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1329,Kavya Reddy,36,Female,Dr. Ritu Agarwal,Gynecology,2025-12-18,2025-12-21,Hypertension,30631.75,B-145,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1550,Aditi Verma,37,Female,Dr. Anil Sharma,General Medicine,2025-12-18,2025-12-21,Diabetes,30376.03,B-135,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1605,Aditya Singh,40,Male,Dr. Sunita Verma,Oncology,2025-12-18,2026-01-03,Cancer,170851.93,B-171,16,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1464,Riya Verma,5,Female,Dr. Rohit Tiwari,Pediatrics,2025-12-19,2025-12-22,Asthma,15700.95,B-220,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1659,Sneha Iyer,1,Female,Dr. Rohit Tiwari,Pediatrics,2025-12-19,2025-12-21,Asthma,19989.79,B-203,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1804,Manoj Deshmukh,80,Male,Dr. Meenakshi Iyer,Cardiology,2025-12-19,2025-12-24,Hypertension,31183.9,B-211,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1502,Aarohi Bhat,6,Female,Dr. Sneha Chatterjee,Pediatrics,2025-12-20,2025-12-26,Pneumonia,25911.62,B-132,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1669,Ishita Agarwal,52,Female,Dr. Kavita Joshi,Orthopedics,2025-12-20,2025-12-23,Arthritis,64663.52,B-117,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1776,Ananya Patel,21,Female,Dr. Kavita Joshi,Orthopedics,2025-12-20,2025-12-27,Arthritis,34419.49,B-118,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1835,Vihaan Kapoor,33,Male,Dr. Sunita Verma,Oncology,2025-12-20,2026-01-04,Cancer,208507.12,B-189,15,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1482,Rekha Gupta,53,Female,Dr. Kavita Joshi,Orthopedics,2025-12-21,2025-12-29,Arthritis,42916.71,B-170,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1718,Krishna Patel,27,Male,Dr. Sandeep Malhotra,Orthopedics,2025-12-21,2025-12-26,Arthritis,73987.02,B-176,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1754,Navya Mehta,7,Female,Dr. Sneha Chatterjee,Pediatrics,2025-12-21,2025-12-24,Asthma,31332.93,B-193,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1759,Sai Bhat,59,Male,Dr. Nandini Rao,Neurology,2025-12-21,2025-12-24,Migraine,19701.08,B-142,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1818,Manoj Chauhan,31,Male,Dr. Aditi Kapoor,Dermatology,2025-12-21,2025-12-24,Eczema,19303.43,B-151,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1849,Aadhya Deshmukh,70,Female,Dr. Suresh Gupta,General Medicine,2025-12-21,2025-12-24,Diabetes,36693.14,B-176,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1340,Ishita Menon,26,Female,Dr. Rajesh Kulkarni,Cardiology,2025-12-22,2025-12-31,Heart Disease,120415.26,B-217,9,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1409,Navya Menon,62,Female,Dr. Meenakshi Iyer,Cardiology,2025-12-22,2025-12-28,Hypertension,46406.84,B-198,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1501,Sakshi Nair,75,Female,Dr. Rajesh Kulkarni,Cardiology,2025-12-22,2025-12-27,Hypertension,48005.3,B-157,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1881,Aditi Pillai,35,Female,Dr. Meenakshi Iyer,Cardiology,2025-12-22,2025-12-26,Hypertension,39450.95,B-137,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1454,Sneha Sharma,13,Female,Dr. Sneha Chatterjee,Pediatrics,2025-12-23,2025-12-26,Asthma,30935.47,B-138,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1672,Swati Tiwari,30,Female,Dr. Sandeep Malhotra,Orthopedics,2025-12-23,2025-12-28,Fracture Care,61329.34,B-111,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1757,Rajesh Singh,67,Male,Dr. Aditi Kapoor,Dermatology,2025-12-23,2025-12-26,Eczema,20848.35,B-121,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1861,Atharva Banerjee,48,Male,Dr. Sunita Verma,Oncology,2025-12-25,2026-01-04,Cancer,152385.94,B-135,10,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1086,Rohan Nair,12,Male,Dr. Rohit Tiwari,Pediatrics,2025-12-26,2025-12-29,Pneumonia,22568.06,B-110,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1317,Arjun Iyer,46,Male,Dr. Meenakshi Iyer,Cardiology,2025-12-26,2026-01-02,Heart Disease,131058.05,B-135,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1901,Kabir Mishra,48,Male,Dr. Sandeep Malhotra,Orthopedics,2025-12-26,2025-12-31,Arthritis,78100.65,B-195,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1377,Kabir Patel,31,Male,Dr. Nandini Rao,Neurology,2025-12-27,2026-01-05,Heart Disease,46253.38,B-183,9,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1564,Krishna Tiwari,79,Male,Dr. Sandeep Malhotra,Orthopedics,2025-12-27,2026-01-01,Arthritis,59079.99,B-172,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1141,Myra Verma,24,Female,Dr. Anil Sharma,General Medicine,2025-12-28,2025-12-30,Diabetes,23955.12,B-214,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1229,Priya Pillai,56,Female,Dr. Anil Sharma,General Medicine,2025-12-28,2026-01-04,Diabetes,47316.59,B-131,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1259,Geeta Das,21,Female,Dr. Sandeep Malhotra,Orthopedics,2025-12-28,2026-01-01,Arthritis,33718.7,B-170,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1517,Suresh Chatterjee,36,Male,Dr. Sandeep Malhotra,Orthopedics,2025-12-28,2026-01-05,Fracture Care,42926.12,B-156,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1129,Arjun Nair,30,Male,Dr. Sunita Verma,Oncology,2025-12-29,2026-01-12,Cancer,153029.96,B-147,14,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1161,Ira Sinha,20,Female,Dr. Anil Sharma,General Medicine,2025-12-29,2026-01-04,Pneumonia,60528.02,B-147,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1190,Ayaan Iyer,33,Male,Dr. Kavita Joshi,Orthopedics,2025-12-29,2026-01-04,Arthritis,35616.05,B-118,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1485,Sakshi Kumar,85,Female,Dr. Ritu Agarwal,Gynecology,2025-12-29,2026-01-03,Hypertension,31412.32,B-118,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1812,Shruti Kumar,16,Female,Dr. Sandeep Malhotra,Orthopedics,2025-12-29,2026-01-02,Arthritis,47855.1,B-118,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1076,Aditi Pillai,5,Female,Dr. Rohit Tiwari,Pediatrics,2025-12-30,2026-01-04,Pneumonia,23621.23,B-114,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1097,Navya Sinha,9,Female,Dr. Sneha Chatterjee,Pediatrics,2025-12-31,2026-01-02,Asthma,28918.38,B-207,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1171,Sneha Tiwari,37,Female,Dr. Suresh Gupta,General Medicine,2025-12-31,2026-01-06,Pneumonia,68612.14,B-106,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1372,Shruti Yadav,17,Female,Dr. Rajesh Kulkarni,Cardiology,2025-12-31,2026-01-05,Heart Disease,58621.73,B-178,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1540,Pranav Sinha,48,Male,Dr. Sandeep Malhotra,Orthopedics,2025-12-31,2026-01-03,Arthritis,33639.37,B-117,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1637,Diya Kulkarni,4,Female,Dr. Sneha Chatterjee,Pediatrics,2025-12-31,2026-01-04,Asthma,17988.8,B-109,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1705,Meera Das,21,Female,Dr. Pooja Deshpande,Gynecology,2025-12-31,2026-01-05,Hypertension,21276.71,B-199,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1712,Pari Kumar,79,Female,Dr. Ritu Agarwal,Gynecology,2025-12-31,2026-01-05,Hypertension,35215.75,B-219,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1527,Ananya Kulkarni,43,Female,Dr. Rajesh Kulkarni,Cardiology,2026-01-03,2026-01-09,Heart Disease,112823.74,B-152,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1867,Vikram Yadav,6,Male,Dr. Rohit Tiwari,Pediatrics,2026-01-03,2026-01-05,Asthma,19021.28,B-114,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1086,Rohan Nair,12,Male,Dr. Rohit Tiwari,Pediatrics,2026-01-04,2026-01-10,Pneumonia,26428.21,B-177,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1172,Meera Agarwal,35,Female,Dr. Siddharth Banerjee,Oncology,2026-01-04,2026-01-08,Pneumonia,42995.27,B-154,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1276,Navya Verma,49,Female,Dr. Ritu Agarwal,Gynecology,2026-01-04,2026-01-09,Diabetes,41370.29,B-203,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1738,Rakesh Chatterjee,85,Male,Dr. Kavita Joshi,Orthopedics,2026-01-04,2026-01-08,Fracture Care,58491.88,B-122,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1115,Anika Bhat,19,Female,Dr. Anil Sharma,General Medicine,2026-01-05,2026-01-11,Diabetes,43522.33,B-209,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1221,Amit Patel,25,Male,Dr. Siddharth Banerjee,Oncology,2026-01-05,2026-01-19,Cancer,227037.82,B-209,14,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1279,Kabir Joshi,20,Male,Dr. Siddharth Banerjee,Oncology,2026-01-05,2026-01-15,Cancer,142495.54,B-206,10,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1403,Myra Banerjee,51,Female,Dr. Meenakshi Iyer,Cardiology,2026-01-05,2026-01-08,Hypertension,44441.73,B-128,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1440,Aditya Verma,85,Male,Dr. Kavita Joshi,Orthopedics,2026-01-05,2026-01-09,Arthritis,50099.92,B-135,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1236,Sunita Agarwal,76,Female,Dr. Suresh Gupta,General Medicine,2026-01-06,2026-01-10,Diabetes,43447.08,B-166,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1400,Meera Sinha,59,Female,Dr. Priya Nair,General Medicine,2026-01-06,2026-01-10,Hypertension,38754.98,B-181,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1467,Swati Malhotra,79,Female,Dr. Pooja Deshpande,Gynecology,2026-01-06,2026-01-09,Diabetes,21747.85,B-196,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1562,Aditi Gupta,37,Female,Dr. Pooja Deshpande,Gynecology,2026-01-06,2026-01-08,Diabetes,27895.17,B-158,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1608,Anil Mishra,25,Male,Dr. Priya Nair,General Medicine,2026-01-06,2026-01-10,Hypertension,27348.36,B-207,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1722,Rahul Rao,50,Male,Dr. Vikram Deshmukh,Neurology,2026-01-06,2026-01-10,Heart Disease,49511.61,B-122,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1296,Priya Rao,38,Female,Dr. Suresh Gupta,General Medicine,2026-01-07,2026-01-14,Diabetes,44594.04,B-195,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1751,Diya Pandey,37,Female,Dr. Pooja Deshpande,Gynecology,2026-01-07,2026-01-11,Anemia Care,14884.02,B-146,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1433,Gaurav Reddy,35,Male,Dr. Kavita Joshi,Orthopedics,2026-01-08,2026-01-12,Fracture Care,83751.94,B-136,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1502,Aarohi Bhat,6,Female,Dr. Sneha Chatterjee,Pediatrics,2026-01-08,2026-01-13,Asthma,25124.94,B-204,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1743,Arjun Sharma,61,Male,Dr. Aditi Kapoor,Dermatology,2026-01-08,2026-01-11,Eczema,21430.5,B-138,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1842,Saanvi Das,28,Female,Dr. Ritu Agarwal,Gynecology,2026-01-08,2026-01-13,Diabetes,19745.59,B-113,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1349,Rekha Patel,33,Female,Dr. Arvind Menon,Cardiology,2026-01-09,2026-01-15,Heart Disease,128522.81,B-218,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1426,Atharva Tiwari,53,Male,Dr. Karan Bhat,Dermatology,2026-01-09,2026-01-12,Eczema,10812.4,B-112,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1574,Anita Banerjee,18,Female,Dr. Sandeep Malhotra,Orthopedics,2026-01-09,2026-01-18,Fracture Care,83434.94,B-172,9,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1115,Anika Bhat,19,Female,Dr. Sunita Verma,Oncology,2026-01-10,2026-01-24,Cancer,221495.24,B-205,14,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1255,Deepak Gupta,56,Male,Dr. Rajesh Kulkarni,Cardiology,2026-01-10,2026-01-13,Hypertension,26025.48,B-179,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1297,Saanvi Bhat,59,Female,Dr. Ritu Agarwal,Gynecology,2026-01-10,2026-01-13,Diabetes,38269.95,B-216,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1440,Aditya Verma,85,Male,Dr. Priya Nair,General Medicine,2026-01-10,2026-01-15,Diabetes,28143.59,B-169,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1131,Shruti Chatterjee,34,Female,Dr. Ritu Agarwal,Gynecology,2026-01-11,2026-01-15,Hypertension,39607.84,B-156,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1816,Rajesh Chauhan,71,Male,Dr. Vikram Deshmukh,Neurology,2026-01-11,2026-01-14,Migraine,13381.95,B-215,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1008,Pranav Deshmukh,13,Male,Dr. Sneha Chatterjee,Pediatrics,2026-01-12,2026-01-17,Pneumonia,31858.48,B-140,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1104,Atharva Das,11,Male,Dr. Sneha Chatterjee,Pediatrics,2026-01-12,2026-01-14,Asthma,26205.84,B-164,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1180,Saanvi Sinha,10,Female,Dr. Rohit Tiwari,Pediatrics,2026-01-12,2026-01-14,Asthma,19884.47,B-102,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1293,Rekha Yadav,45,Female,Dr. Karan Bhat,Dermatology,2026-01-12,2026-01-14,Asthma,22594.54,B-212,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1324,Vikram Malhotra,33,Male,Dr. Meenakshi Iyer,Cardiology,2026-01-12,2026-01-21,Heart Disease,150260.31,B-212,9,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1343,Pooja Chatterjee,12,Female,Dr. Sneha Chatterjee,Pediatrics,2026-01-12,2026-01-14,Asthma,25003.43,B-150,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1551,Kabir Mehta,24,Male,Dr. Arvind Menon,Cardiology,2026-01-12,2026-01-14,Hypertension,20654.38,B-101,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1741,Rahul Singh,53,Male,Dr. Suresh Gupta,General Medicine,2026-01-12,2026-01-19,Diabetes,25460.44,B-133,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1054,Rohan Iyer,22,Male,Dr. Anil Sharma,General Medicine,2026-01-13,2026-01-20,Pneumonia,34033.21,B-139,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1508,Krishna Kumar,23,Male,Dr. Anil Sharma,General Medicine,2026-01-13,2026-01-18,Diabetes,22743.32,B-177,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1597,Sneha Mehta,37,Female,Dr. Anil Sharma,General Medicine,2026-01-13,2026-01-15,Diabetes,16510.39,B-161,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1668,Pranav Bhat,30,Male,Dr. Sandeep Malhotra,Orthopedics,2026-01-13,2026-01-20,Arthritis,31527.49,B-218,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1205,Meera Das,41,Female,Dr. Ritu Agarwal,Gynecology,2026-01-14,2026-01-19,Hypertension,20323.51,B-111,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1375,Harsh Mehta,72,Male,Dr. Siddharth Banerjee,Oncology,2026-01-15,2026-01-18,Pneumonia,65377.16,B-195,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1498,Gaurav Kumar,48,Male,Dr. Priya Nair,General Medicine,2026-01-15,2026-01-18,Diabetes,42837.29,B-142,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1533,Pranav Sharma,75,Male,Dr. Suresh Gupta,General Medicine,2026-01-15,2026-01-17,Hypertension,28620.64,B-199,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1030,Nikhil Chauhan,35,Male,Dr. Siddharth Banerjee,Oncology,2026-01-16,2026-01-22,Pneumonia,39681.04,B-218,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1221,Amit Patel,25,Male,Dr. Karan Bhat,Dermatology,2026-01-16,2026-01-19,Eczema,22999.51,B-124,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1230,Vikram Verma,11,Male,Dr. Rohit Tiwari,Pediatrics,2026-01-16,2026-01-21,Asthma,20516.86,B-171,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1027,Deepak Iyer,52,Male,Dr. Priya Nair,General Medicine,2026-01-17,2026-01-24,Diabetes,38522.91,B-127,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1287,Aadhya Iyer,21,Female,Dr. Suresh Gupta,General Medicine,2026-01-17,2026-01-19,Hypertension,16151.54,B-176,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1305,Ishita Yadav,50,Female,Dr. Sunita Verma,Oncology,2026-01-17,2026-01-26,Cancer,84338.28,B-201,9,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1600,Aditya Joshi,30,Male,Dr. Priya Nair,General Medicine,2026-01-17,2026-01-20,Hypertension,32465.48,B-184,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1840,Ishita Joshi,45,Female,Dr. Siddharth Banerjee,Oncology,2026-01-17,2026-01-23,Pneumonia,33751.18,B-149,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1885,Atharva Mehta,50,Male,Dr. Kavita Joshi,Orthopedics,2026-01-17,2026-01-21,Fracture Care,41566.77,B-194,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1039,Arjun Pillai,39,Male,Dr. Siddharth Banerjee,Oncology,2026-01-18,2026-02-02,Cancer,265598.11,B-110,15,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1168,Siddharth Banerjee,53,Male,Dr. Sandeep Malhotra,Orthopedics,2026-01-18,2026-01-25,Arthritis,83806.93,B-144,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1241,Meera Das,27,Female,Dr. Ritu Agarwal,Gynecology,2026-01-18,2026-01-22,Anemia Care,20307.89,B-147,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1309,Nisha Mehta,88,Female,Dr. Karan Bhat,Dermatology,2026-01-18,2026-01-22,Asthma,24809.97,B-172,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1772,Sneha Sharma,37,Female,Dr. Kavita Joshi,Orthopedics,2026-01-18,2026-01-28,Fracture Care,76994.34,B-149,10,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1116,Ayaan Banerjee,58,Male,Dr. Sandeep Malhotra,Orthopedics,2026-01-19,2026-01-28,Fracture Care,44500.0,B-112,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1806,Shaurya Malhotra,12,Male,Dr. Sneha Chatterjee,Pediatrics,2026-01-19,2026-01-24,Asthma,19620.21,B-101,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1247,Aditya Chatterjee,79,Male,Dr. Rajesh Kulkarni,Cardiology,2026-01-20,2026-01-27,Heart Disease,117916.68,B-194,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1874,Sunita Agarwal,81,Female,Dr. Arvind Menon,Cardiology,2026-01-20,2026-01-28,Heart Disease,93259.76,B-123,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1012,Nisha Gupta,46,Female,Dr. Aditi Kapoor,Dermatology,2026-01-21,2026-01-23,Eczema,10537.07,B-126,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1109,Priya Tiwari,70,Female,Dr. Aditi Kapoor,Dermatology,2026-01-21,2026-01-24,Asthma,23354.78,B-168,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1280,Diya Pillai,29,Female,Dr. Priya Nair,General Medicine,2026-01-21,2026-01-25,Hypertension,27864.36,B-102,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1453,Vikram Mishra,45,Male,Dr. Sandeep Malhotra,Orthopedics,2026-01-21,2026-01-28,Fracture Care,39553.46,B-110,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1540,Pranav Sinha,48,Male,Dr. Sunita Verma,Oncology,2026-01-21,2026-01-28,Cancer,143173.85,B-135,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1683,Ishita Patel,52,Female,Dr. Pooja Deshpande,Gynecology,2026-01-21,2026-01-24,Anemia Care,23655.32,B-128,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1787,Sai Mehta,58,Male,Dr. Nandini Rao,Neurology,2026-01-21,2026-01-24,Hypertension,27610.26,B-154,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1904,Sakshi Pillai,71,Female,Dr. Rajesh Kulkarni,Cardiology,2026-01-21,2026-02-01,Heart Disease,107424.47,B-204,11,56+ Senior,4,10+ days,4,Discharged
+PAT-1264,Ishita Bhat,32,Female,Dr. Anil Sharma,General Medicine,2026-01-22,2026-01-26,Diabetes,19843.16,B-115,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1416,Anika Reddy,6,Female,Dr. Sneha Chatterjee,Pediatrics,2026-01-22,2026-01-26,Pneumonia,43567.7,B-136,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1128,Anika Joshi,45,Female,Dr. Pooja Deshpande,Gynecology,2026-01-23,2026-01-24,Anemia Care,11401.17,B-184,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1173,Anika Reddy,51,Female,Dr. Sunita Verma,Oncology,2026-01-23,2026-02-05,Cancer,128738.41,B-157,13,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1577,Komal Yadav,20,Female,Dr. Ritu Agarwal,Gynecology,2026-01-23,2026-01-28,Diabetes,32227.93,B-101,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1798,Sai Malhotra,86,Male,Dr. Anil Sharma,General Medicine,2026-01-23,2026-01-27,Hypertension,34336.26,B-115,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1129,Arjun Nair,30,Male,Dr. Arvind Menon,Cardiology,2026-01-24,2026-01-27,Hypertension,32790.13,B-200,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1236,Sunita Agarwal,76,Female,Dr. Karan Bhat,Dermatology,2026-01-24,2026-01-27,Asthma,22312.22,B-166,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1281,Vivaan Bhat,33,Male,Dr. Karan Bhat,Dermatology,2026-01-24,2026-01-26,Asthma,18273.57,B-103,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1543,Anika Kulkarni,82,Female,Dr. Ritu Agarwal,Gynecology,2026-01-24,2026-01-26,Hypertension,30037.79,B-137,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1820,Anita Kulkarni,20,Female,Dr. Pooja Deshpande,Gynecology,2026-01-24,2026-01-29,Hypertension,27773.53,B-193,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1297,Saanvi Bhat,59,Female,Dr. Nandini Rao,Neurology,2026-01-25,2026-01-29,Migraine,31745.53,B-129,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1411,Aarav Nair,82,Male,Dr. Aditi Kapoor,Dermatology,2026-01-25,2026-01-27,Eczema,15998.6,B-106,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1664,Pranav Malhotra,34,Male,Dr. Vikram Deshmukh,Neurology,2026-01-25,2026-01-28,Migraine,21451.47,B-174,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1908,Atharva Agarwal,46,Male,Dr. Meenakshi Iyer,Cardiology,2026-01-25,2026-02-03,Heart Disease,47626.44,B-140,9,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1886,Komal Chauhan,35,Female,Dr. Kavita Joshi,Orthopedics,2026-01-26,2026-01-31,Fracture Care,57477.16,B-105,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1372,Shruti Yadav,17,Female,Dr. Rohit Tiwari,Pediatrics,2026-01-27,2026-02-01,Pneumonia,42164.6,B-169,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1499,Sakshi Verma,4,Female,Dr. Rohit Tiwari,Pediatrics,2026-01-27,2026-01-31,Pneumonia,26328.12,B-150,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1558,Kabir Yadav,24,Male,Dr. Nandini Rao,Neurology,2026-01-27,2026-01-28,Migraine,9818.38,B-186,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1748,Diya Verma,88,Female,Dr. Sandeep Malhotra,Orthopedics,2026-01-27,2026-01-29,Arthritis,77148.13,B-122,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1861,Atharva Banerjee,48,Male,Dr. Rajesh Kulkarni,Cardiology,2026-01-27,2026-01-29,Hypertension,29290.37,B-128,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1372,Shruti Yadav,17,Female,Dr. Anil Sharma,General Medicine,2026-01-28,2026-01-31,Hypertension,29392.71,B-107,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1482,Rekha Gupta,53,Female,Dr. Suresh Gupta,General Medicine,2026-01-28,2026-02-04,Diabetes,30282.28,B-158,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1592,Anita Chauhan,37,Female,Dr. Karan Bhat,Dermatology,2026-01-28,2026-01-30,Asthma,24797.04,B-206,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1649,Atharva Singh,80,Male,Dr. Kavita Joshi,Orthopedics,2026-01-28,2026-02-03,Arthritis,28205.08,B-215,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1751,Diya Pandey,37,Female,Dr. Anil Sharma,General Medicine,2026-01-28,2026-02-02,Diabetes,44703.98,B-110,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1091,Sai Malhotra,86,Male,Dr. Siddharth Banerjee,Oncology,2026-01-29,2026-02-01,Pneumonia,36797.07,B-193,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1103,Siddharth Das,18,Male,Dr. Sneha Chatterjee,Pediatrics,2026-01-29,2026-02-03,Asthma,27860.07,B-202,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1542,Nisha Rao,59,Female,Dr. Priya Nair,General Medicine,2026-01-29,2026-02-05,Diabetes,35946.45,B-176,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1888,Vikram Chauhan,20,Male,Dr. Rajesh Kulkarni,Cardiology,2026-01-29,2026-02-04,Heart Disease,106410.18,B-104,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1025,Meera Mehta,65,Female,Dr. Anil Sharma,General Medicine,2026-01-30,2026-02-03,Diabetes,40346.39,B-166,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1103,Siddharth Das,18,Male,Dr. Priya Nair,General Medicine,2026-01-30,2026-01-31,Hypertension,28465.92,B-167,1,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1466,Shaurya Yadav,48,Male,Dr. Sunita Verma,Oncology,2026-01-30,2026-02-11,Cancer,185072.69,B-192,12,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1829,Pooja Joshi,23,Female,Dr. Pooja Deshpande,Gynecology,2026-01-30,2026-02-04,Diabetes,23681.85,B-113,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1842,Saanvi Das,28,Female,Dr. Aditi Kapoor,Dermatology,2026-01-30,2026-02-02,Eczema,21216.9,B-187,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1031,Saanvi Kulkarni,38,Female,Dr. Priya Nair,General Medicine,2026-01-31,2026-02-01,Hypertension,24134.39,B-134,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1216,Diya Mehta,64,Female,Dr. Pooja Deshpande,Gynecology,2026-01-31,2026-02-02,Anemia Care,24132.64,B-150,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1387,Ishaan Das,12,Male,Dr. Sneha Chatterjee,Pediatrics,2026-01-31,2026-02-04,Pneumonia,48700.38,B-216,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1655,Rajesh Iyer,33,Male,Dr. Karan Bhat,Dermatology,2026-01-31,2026-02-04,Asthma,25374.27,B-122,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1712,Pari Kumar,79,Female,Dr. Ritu Agarwal,Gynecology,2026-01-31,2026-02-03,Hypertension,37374.71,B-159,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1756,Sai Chatterjee,37,Male,Dr. Suresh Gupta,General Medicine,2026-01-31,2026-02-05,Pneumonia,42662.53,B-181,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1006,Rahul Pandey,19,Male,Dr. Priya Nair,General Medicine,2026-02-01,2026-02-07,Diabetes,19298.52,B-172,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1652,Saanvi Iyer,33,Female,Dr. Sandeep Malhotra,Orthopedics,2026-02-01,2026-02-06,Arthritis,54197.01,B-142,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1427,Manoj Chauhan,10,Male,Dr. Rohit Tiwari,Pediatrics,2026-02-02,2026-02-05,Pneumonia,37927.99,B-182,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1538,Swati Pillai,46,Female,Dr. Ritu Agarwal,Gynecology,2026-02-02,2026-02-07,Diabetes,25497.47,B-116,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1689,Pooja Sharma,74,Female,Dr. Aditi Kapoor,Dermatology,2026-02-02,2026-02-05,Asthma,17252.64,B-190,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1700,Divya Jain,48,Female,Dr. Ritu Agarwal,Gynecology,2026-02-02,2026-02-07,Diabetes,31993.95,B-119,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1075,Swati Bhat,46,Female,Dr. Ritu Agarwal,Gynecology,2026-02-03,2026-02-04,Anemia Care,26953.67,B-107,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1165,Navya Chauhan,60,Female,Dr. Arvind Menon,Cardiology,2026-02-03,2026-02-08,Heart Disease,141850.68,B-159,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1720,Ishaan Agarwal,44,Male,Dr. Priya Nair,General Medicine,2026-02-03,2026-02-05,Diabetes,20586.88,B-121,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1103,Siddharth Das,18,Male,Dr. Siddharth Banerjee,Oncology,2026-02-04,2026-02-12,Cancer,85049.75,B-205,8,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1398,Shaurya Yadav,25,Male,Dr. Kavita Joshi,Orthopedics,2026-02-04,2026-02-07,Arthritis,74727.18,B-213,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1402,Geeta Chatterjee,73,Female,Dr. Sandeep Malhotra,Orthopedics,2026-02-04,2026-02-10,Fracture Care,71297.91,B-131,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1434,Sai Deshmukh,68,Male,Dr. Kavita Joshi,Orthopedics,2026-02-04,2026-02-09,Fracture Care,72357.74,B-117,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1266,Anita Malhotra,55,Female,Dr. Arvind Menon,Cardiology,2026-02-05,2026-02-16,Heart Disease,99199.67,B-103,11,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1477,Suresh Gupta,41,Male,Dr. Sandeep Malhotra,Orthopedics,2026-02-05,2026-02-09,Arthritis,69875.84,B-105,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1679,Pooja Patel,60,Female,Dr. Vikram Deshmukh,Neurology,2026-02-05,2026-02-09,Migraine,14894.39,B-135,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1145,Atharva Mehta,58,Male,Dr. Kavita Joshi,Orthopedics,2026-02-06,2026-02-11,Fracture Care,38097.08,B-157,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1510,Sunita Singh,46,Female,Dr. Priya Nair,General Medicine,2026-02-06,2026-02-11,Diabetes,29244.95,B-123,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1770,Saanvi Verma,62,Female,Dr. Pooja Deshpande,Gynecology,2026-02-06,2026-02-10,Hypertension,24991.54,B-198,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1814,Aadhya Deshmukh,20,Female,Dr. Arvind Menon,Cardiology,2026-02-06,2026-02-14,Heart Disease,47690.0,B-141,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1816,Rajesh Chauhan,71,Male,Dr. Siddharth Banerjee,Oncology,2026-02-06,2026-02-12,Cancer,92911.61,B-205,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1907,Karan Sharma,48,Male,Dr. Arvind Menon,Cardiology,2026-02-06,2026-02-17,Heart Disease,56012.39,B-157,11,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1198,Navya Mishra,38,Female,Dr. Pooja Deshpande,Gynecology,2026-02-07,2026-02-10,Anemia Care,22284.6,B-154,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1250,Kabir Pandey,35,Male,Dr. Nandini Rao,Neurology,2026-02-07,2026-02-13,Hypertension,29104.12,B-122,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1576,Aadhya Mishra,82,Female,Dr. Pooja Deshpande,Gynecology,2026-02-08,2026-02-09,Anemia Care,26902.91,B-185,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1706,Krishna Menon,18,Male,Dr. Sunita Verma,Oncology,2026-02-08,2026-02-14,Cancer,91563.87,B-218,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1202,Pranav Kapoor,27,Male,Dr. Arvind Menon,Cardiology,2026-02-09,2026-02-15,Hypertension,40509.2,B-121,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1247,Aditya Chatterjee,79,Male,Dr. Karan Bhat,Dermatology,2026-02-09,2026-02-12,Eczema,8836.88,B-148,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1863,Geeta Jain,50,Female,Dr. Sunita Verma,Oncology,2026-02-09,2026-02-24,Cancer,181463.64,B-167,15,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1280,Diya Pillai,29,Female,Dr. Aditi Kapoor,Dermatology,2026-02-11,2026-02-12,Eczema,8371.21,B-194,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1792,Aadhya Deshmukh,67,Female,Dr. Pooja Deshpande,Gynecology,2026-02-11,2026-02-14,Hypertension,28621.76,B-129,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1845,Priya Menon,40,Female,Dr. Sandeep Malhotra,Orthopedics,2026-02-11,2026-02-13,Arthritis,26175.68,B-165,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1075,Swati Bhat,46,Female,Dr. Suresh Gupta,General Medicine,2026-02-12,2026-02-14,Diabetes,40135.12,B-134,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1329,Kavya Reddy,36,Female,Dr. Anil Sharma,General Medicine,2026-02-12,2026-02-20,Pneumonia,58320.43,B-119,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1049,Anika Bhat,37,Female,Dr. Meenakshi Iyer,Cardiology,2026-02-13,2026-02-21,Heart Disease,108494.65,B-121,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1603,Saanvi Nair,14,Female,Dr. Sneha Chatterjee,Pediatrics,2026-02-13,2026-02-16,Pneumonia,39699.77,B-159,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1666,Ishaan Sinha,75,Male,Dr. Kavita Joshi,Orthopedics,2026-02-13,2026-02-15,Arthritis,62264.48,B-181,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1489,Pari Reddy,55,Female,Dr. Meenakshi Iyer,Cardiology,2026-02-14,2026-02-17,Hypertension,19276.4,B-144,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1654,Myra Banerjee,57,Female,Dr. Aditi Kapoor,Dermatology,2026-02-14,2026-02-17,Asthma,24091.38,B-208,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1734,Anika Deshmukh,30,Female,Dr. Sandeep Malhotra,Orthopedics,2026-02-15,2026-02-22,Fracture Care,85748.16,B-135,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1037,Ayaan Chauhan,32,Male,Dr. Sunita Verma,Oncology,2026-02-16,2026-02-24,Cancer,148755.53,B-196,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1350,Ayaan Agarwal,38,Male,Dr. Aditi Kapoor,Dermatology,2026-02-16,2026-02-19,Eczema,20269.43,B-164,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1337,Manoj Nair,56,Male,Dr. Kavita Joshi,Orthopedics,2026-02-17,2026-02-23,Arthritis,71900.35,B-210,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1681,Pooja Banerjee,31,Female,Dr. Meenakshi Iyer,Cardiology,2026-02-17,2026-02-20,Hypertension,20926.29,B-164,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1699,Shaurya Singh,65,Male,Dr. Kavita Joshi,Orthopedics,2026-02-17,2026-02-20,Arthritis,47189.96,B-175,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1830,Arjun Kapoor,47,Male,Dr. Suresh Gupta,General Medicine,2026-02-17,2026-02-19,Hypertension,11971.13,B-203,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1023,Pari Joshi,18,Female,Dr. Sneha Chatterjee,Pediatrics,2026-02-18,2026-02-20,Asthma,31889.16,B-114,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1335,Rakesh Kapoor,42,Male,Dr. Vikram Deshmukh,Neurology,2026-02-18,2026-02-25,Heart Disease,85776.21,B-117,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1473,Pari Jain,46,Female,Dr. Siddharth Banerjee,Oncology,2026-02-18,2026-03-02,Cancer,182843.02,B-196,12,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1742,Karan Chauhan,43,Male,Dr. Arvind Menon,Cardiology,2026-02-18,2026-02-26,Heart Disease,103596.21,B-215,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1752,Ayaan Kulkarni,24,Male,Dr. Arvind Menon,Cardiology,2026-02-18,2026-02-23,Hypertension,44157.94,B-136,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1171,Sneha Tiwari,37,Female,Dr. Siddharth Banerjee,Oncology,2026-02-19,2026-02-22,Pneumonia,53224.72,B-163,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1329,Kavya Reddy,36,Female,Dr. Kavita Joshi,Orthopedics,2026-02-19,2026-02-22,Arthritis,54212.92,B-201,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1343,Pooja Chatterjee,12,Female,Dr. Rohit Tiwari,Pediatrics,2026-02-19,2026-02-22,Pneumonia,25960.34,B-109,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1411,Aarav Nair,82,Male,Dr. Anil Sharma,General Medicine,2026-02-19,2026-02-20,Hypertension,27996.75,B-194,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1676,Ayaan Nair,59,Male,Dr. Rajesh Kulkarni,Cardiology,2026-02-19,2026-02-28,Heart Disease,69312.26,B-111,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1134,Aadhya Singh,25,Female,Dr. Vikram Deshmukh,Neurology,2026-02-20,2026-02-23,Migraine,15376.42,B-124,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1196,Sai Bhat,30,Male,Dr. Siddharth Banerjee,Oncology,2026-02-20,2026-03-06,Cancer,193205.88,B-202,14,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1244,Vikram Yadav,49,Male,Dr. Siddharth Banerjee,Oncology,2026-02-20,2026-02-25,Pneumonia,47706.77,B-208,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1318,Krishna Chatterjee,53,Male,Dr. Sandeep Malhotra,Orthopedics,2026-02-20,2026-02-27,Fracture Care,46319.21,B-194,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1085,Rajesh Verma,79,Male,Dr. Sandeep Malhotra,Orthopedics,2026-02-21,2026-02-25,Arthritis,39177.76,B-200,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1132,Priya Chauhan,57,Female,Dr. Sunita Verma,Oncology,2026-02-21,2026-02-26,Pneumonia,41168.78,B-112,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1480,Swati Banerjee,22,Female,Dr. Kavita Joshi,Orthopedics,2026-02-21,2026-02-25,Arthritis,50346.98,B-147,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1602,Aarav Kulkarni,43,Male,Dr. Arvind Menon,Cardiology,2026-02-21,2026-03-02,Heart Disease,49458.63,B-194,9,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1667,Meera Sinha,75,Female,Dr. Meenakshi Iyer,Cardiology,2026-02-21,2026-03-03,Heart Disease,151437.46,B-128,10,56+ Senior,4,6-10 days,3,Discharged
+PAT-1254,Divya Bhat,24,Female,Dr. Rajesh Kulkarni,Cardiology,2026-02-22,2026-03-04,Heart Disease,118252.49,B-146,10,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1263,Diya Nair,49,Female,Dr. Arvind Menon,Cardiology,2026-02-22,2026-02-26,Hypertension,32347.59,B-216,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1354,Navya Malhotra,80,Female,Dr. Aditi Kapoor,Dermatology,2026-02-22,2026-02-24,Eczema,18154.02,B-164,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1865,Amit Mehta,56,Male,Dr. Suresh Gupta,General Medicine,2026-02-22,2026-03-03,Pneumonia,37862.48,B-185,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1378,Aditi Reddy,81,Female,Dr. Priya Nair,General Medicine,2026-02-24,2026-02-28,Hypertension,23136.65,B-137,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1458,Pari Chauhan,24,Female,Dr. Ritu Agarwal,Gynecology,2026-02-24,2026-02-28,Hypertension,19259.13,B-200,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1496,Rajesh Malhotra,60,Male,Dr. Anil Sharma,General Medicine,2026-02-24,2026-03-01,Diabetes,42486.88,B-172,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1122,Pari Bhat,39,Female,Dr. Aditi Kapoor,Dermatology,2026-02-25,2026-02-28,Eczema,20628.39,B-191,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1128,Anika Joshi,45,Female,Dr. Sandeep Malhotra,Orthopedics,2026-02-26,2026-03-03,Fracture Care,64371.76,B-145,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1234,Swati Agarwal,32,Female,Dr. Kavita Joshi,Orthopedics,2026-02-26,2026-02-28,Arthritis,57450.0,B-155,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1572,Aditya Agarwal,22,Male,Dr. Suresh Gupta,General Medicine,2026-02-26,2026-03-07,Pneumonia,69423.51,B-205,9,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1912,Saanvi Tiwari,30,Female,Dr. Pooja Deshpande,Gynecology,2026-02-26,2026-03-01,Anemia Care,31156.51,B-101,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1130,Siddharth Gupta,14,Male,Dr. Rohit Tiwari,Pediatrics,2026-02-27,2026-03-03,Pneumonia,24406.46,B-164,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1424,Varun Singh,32,Male,Dr. Arvind Menon,Cardiology,2026-02-27,2026-03-02,Hypertension,18616.35,B-113,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1848,Vivaan Malhotra,35,Male,Dr. Rajesh Kulkarni,Cardiology,2026-02-27,2026-03-02,Hypertension,17434.55,B-201,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1866,Krishna Menon,31,Male,Dr. Priya Nair,General Medicine,2026-02-27,2026-03-04,Diabetes,41253.95,B-219,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1110,Aarohi Das,55,Female,Dr. Arvind Menon,Cardiology,2026-02-28,2026-03-06,Hypertension,39357.49,B-203,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1817,Rekha Sharma,41,Female,Dr. Priya Nair,General Medicine,2026-02-28,2026-03-07,Diabetes,38006.84,B-173,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1031,Saanvi Kulkarni,38,Female,Dr. Ritu Agarwal,Gynecology,2026-03-01,2026-03-04,Hypertension,25562.01,B-159,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1127,Sunita Mehta,20,Female,Dr. Sunita Verma,Oncology,2026-03-01,2026-03-13,Cancer,143794.64,B-118,12,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1159,Swati Bhat,85,Female,Dr. Sandeep Malhotra,Orthopedics,2026-03-01,2026-03-11,Fracture Care,49762.09,B-113,10,56+ Senior,4,6-10 days,3,Discharged
+PAT-1498,Gaurav Kumar,48,Male,Dr. Vikram Deshmukh,Neurology,2026-03-01,2026-03-04,Migraine,28042.28,B-122,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1899,Aarav Pillai,8,Male,Dr. Sneha Chatterjee,Pediatrics,2026-03-01,2026-03-05,Pneumonia,37769.86,B-165,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1769,Aditya Chauhan,86,Male,Dr. Meenakshi Iyer,Cardiology,2026-03-03,2026-03-05,Hypertension,16108.43,B-191,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1463,Shruti Singh,49,Female,Dr. Anil Sharma,General Medicine,2026-03-04,2026-03-07,Diabetes,32788.19,B-173,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1295,Swati Menon,57,Female,Dr. Arvind Menon,Cardiology,2026-03-05,2026-03-07,Hypertension,26938.33,B-147,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1355,Shaurya Patel,48,Male,Dr. Arvind Menon,Cardiology,2026-03-05,2026-03-07,Hypertension,15699.41,B-201,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1116,Ayaan Banerjee,58,Male,Dr. Kavita Joshi,Orthopedics,2026-03-07,2026-03-14,Fracture Care,64948.01,B-173,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1263,Diya Nair,49,Female,Dr. Anil Sharma,General Medicine,2026-03-07,2026-03-11,Diabetes,26230.85,B-102,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1292,Ishita Kumar,32,Female,Dr. Karan Bhat,Dermatology,2026-03-08,2026-03-11,Eczema,21481.22,B-119,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1446,Swati Nair,30,Female,Dr. Ritu Agarwal,Gynecology,2026-03-08,2026-03-09,Anemia Care,18713.63,B-182,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1515,Neha Agarwal,38,Female,Dr. Nandini Rao,Neurology,2026-03-08,2026-03-11,Migraine,17292.94,B-115,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1603,Saanvi Nair,14,Female,Dr. Rohit Tiwari,Pediatrics,2026-03-08,2026-03-15,Pneumonia,51328.5,B-134,7,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1815,Shaurya Iyer,66,Male,Dr. Kavita Joshi,Orthopedics,2026-03-08,2026-03-16,Arthritis,48680.29,B-154,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1167,Ayaan Malhotra,39,Male,Dr. Sandeep Malhotra,Orthopedics,2026-03-09,2026-03-11,Arthritis,50864.65,B-154,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1387,Ishaan Das,12,Male,Dr. Sneha Chatterjee,Pediatrics,2026-03-09,2026-03-12,Asthma,13754.42,B-173,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1397,Ananya Kulkarni,22,Female,Dr. Siddharth Banerjee,Oncology,2026-03-09,2026-03-18,Cancer,249001.92,B-133,9,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1423,Sakshi Kulkarni,83,Female,Dr. Kavita Joshi,Orthopedics,2026-03-09,2026-03-11,Arthritis,59368.7,B-172,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1784,Vihaan Mehta,50,Male,Dr. Suresh Gupta,General Medicine,2026-03-09,2026-03-11,Hypertension,22416.18,B-160,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1346,Rahul Yadav,81,Male,Dr. Aditi Kapoor,Dermatology,2026-03-10,2026-03-12,Eczema,9309.05,B-136,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1514,Pari Chatterjee,55,Female,Dr. Sandeep Malhotra,Orthopedics,2026-03-10,2026-03-12,Arthritis,53634.38,B-185,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1684,Rohan Jain,23,Male,Dr. Meenakshi Iyer,Cardiology,2026-03-10,2026-03-18,Heart Disease,157249.2,B-131,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1840,Ishita Joshi,45,Female,Dr. Vikram Deshmukh,Neurology,2026-03-10,2026-03-12,Hypertension,29372.18,B-210,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1462,Arjun Reddy,43,Male,Dr. Sandeep Malhotra,Orthopedics,2026-03-11,2026-03-15,Arthritis,63527.07,B-104,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1600,Aditya Joshi,30,Male,Dr. Sunita Verma,Oncology,2026-03-11,2026-03-17,Cancer,132912.73,B-204,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1795,Pranav Reddy,88,Male,Dr. Suresh Gupta,General Medicine,2026-03-11,2026-03-17,Diabetes,33771.97,B-150,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1863,Geeta Jain,50,Female,Dr. Rajesh Kulkarni,Cardiology,2026-03-11,2026-03-13,Hypertension,32076.9,B-211,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1891,Pari Deshmukh,66,Female,Dr. Meenakshi Iyer,Cardiology,2026-03-11,2026-03-22,Heart Disease,146178.11,B-125,11,56+ Senior,4,10+ days,4,Discharged
+PAT-1062,Pari Gupta,19,Female,Dr. Aditi Kapoor,Dermatology,2026-03-12,2026-03-13,Eczema,12142.19,B-105,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1242,Nisha Pillai,48,Female,Dr. Anil Sharma,General Medicine,2026-03-12,2026-03-19,Diabetes,39398.26,B-204,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1840,Ishita Joshi,45,Female,Dr. Vikram Deshmukh,Neurology,2026-03-12,2026-03-15,Migraine,21655.7,B-115,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1846,Ananya Iyer,21,Female,Dr. Anil Sharma,General Medicine,2026-03-12,2026-03-13,Hypertension,23665.81,B-183,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1143,Navya Kapoor,74,Female,Dr. Arvind Menon,Cardiology,2026-03-13,2026-03-20,Heart Disease,80158.34,B-186,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1188,Nisha Rao,4,Female,Dr. Sneha Chatterjee,Pediatrics,2026-03-13,2026-03-15,Asthma,28119.82,B-131,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1402,Geeta Chatterjee,73,Female,Dr. Kavita Joshi,Orthopedics,2026-03-13,2026-03-19,Fracture Care,61580.29,B-142,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1023,Pari Joshi,18,Female,Dr. Vikram Deshmukh,Neurology,2026-03-14,2026-03-15,Migraine,14053.12,B-114,1,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1125,Karan Sinha,35,Male,Dr. Sandeep Malhotra,Orthopedics,2026-03-14,2026-03-21,Arthritis,44801.45,B-152,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1128,Anika Joshi,45,Female,Dr. Rajesh Kulkarni,Cardiology,2026-03-14,2026-03-25,Heart Disease,57137.52,B-135,11,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1169,Komal Sharma,8,Female,Dr. Rohit Tiwari,Pediatrics,2026-03-14,2026-03-18,Pneumonia,45990.35,B-143,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1541,Anika Jain,79,Female,Dr. Meenakshi Iyer,Cardiology,2026-03-14,2026-03-19,Heart Disease,79519.72,B-217,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1769,Aditya Chauhan,86,Male,Dr. Vikram Deshmukh,Neurology,2026-03-15,2026-03-19,Migraine,14250.13,B-163,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1481,Shruti Kulkarni,23,Female,Dr. Pooja Deshpande,Gynecology,2026-03-16,2026-03-19,Diabetes,30097.6,B-125,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1797,Nisha Reddy,36,Female,Dr. Ritu Agarwal,Gynecology,2026-03-16,2026-03-19,Diabetes,35039.95,B-211,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1009,Atharva Sinha,35,Male,Dr. Anil Sharma,General Medicine,2026-03-17,2026-03-20,Pneumonia,46369.11,B-107,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1345,Manoj Rao,38,Male,Dr. Aditi Kapoor,Dermatology,2026-03-17,2026-03-18,Asthma,17446.34,B-180,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1412,Ananya Nair,12,Female,Dr. Sneha Chatterjee,Pediatrics,2026-03-17,2026-03-22,Pneumonia,20354.6,B-105,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1632,Rahul Singh,43,Male,Dr. Nandini Rao,Neurology,2026-03-17,2026-03-23,Heart Disease,81988.36,B-103,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1876,Varun Sinha,80,Male,Dr. Siddharth Banerjee,Oncology,2026-03-17,2026-04-02,Cancer,124750.36,B-137,16,56+ Senior,4,10+ days,4,Discharged
+PAT-1047,Suresh Mehta,26,Male,Dr. Rajesh Kulkarni,Cardiology,2026-03-18,2026-03-24,Heart Disease,89936.94,B-198,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1207,Kavya Pillai,87,Female,Dr. Suresh Gupta,General Medicine,2026-03-18,2026-03-22,Diabetes,19113.16,B-101,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1707,Divya Agarwal,10,Female,Dr. Rohit Tiwari,Pediatrics,2026-03-18,2026-03-23,Asthma,15471.96,B-151,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1225,Ira Tiwari,52,Female,Dr. Priya Nair,General Medicine,2026-03-19,2026-03-25,Diabetes,38227.52,B-172,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1421,Diya Bhat,59,Female,Dr. Vikram Deshmukh,Neurology,2026-03-19,2026-03-22,Heart Disease,55404.95,B-157,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1805,Deepak Pandey,16,Male,Dr. Suresh Gupta,General Medicine,2026-03-19,2026-03-20,Hypertension,24639.36,B-206,1,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1469,Sneha Jain,11,Female,Dr. Rohit Tiwari,Pediatrics,2026-03-20,2026-03-26,Pneumonia,29156.49,B-213,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1356,Kavya Menon,52,Female,Dr. Aditi Kapoor,Dermatology,2026-03-21,2026-03-25,Asthma,21169.03,B-173,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1630,Divya Deshmukh,74,Female,Dr. Priya Nair,General Medicine,2026-03-21,2026-03-23,Hypertension,30553.02,B-124,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1633,Atharva Sharma,35,Male,Dr. Vikram Deshmukh,Neurology,2026-03-21,2026-03-23,Migraine,28151.74,B-182,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1313,Diya Nair,46,Female,Dr. Pooja Deshpande,Gynecology,2026-03-22,2026-03-25,Diabetes,30404.51,B-101,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1496,Rajesh Malhotra,60,Male,Dr. Priya Nair,General Medicine,2026-03-22,2026-03-23,Hypertension,16113.17,B-121,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1606,Ishita Kumar,14,Female,Dr. Sneha Chatterjee,Pediatrics,2026-03-22,2026-03-26,Asthma,33526.64,B-180,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1058,Rohan Banerjee,44,Male,Dr. Nandini Rao,Neurology,2026-03-24,2026-03-26,Migraine,18729.69,B-199,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1350,Ayaan Agarwal,38,Male,Dr. Anil Sharma,General Medicine,2026-03-24,2026-03-30,Diabetes,24038.86,B-184,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1431,Rakesh Jain,56,Male,Dr. Meenakshi Iyer,Cardiology,2026-03-24,2026-03-31,Heart Disease,65111.58,B-149,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1363,Nikhil Deshmukh,80,Male,Dr. Karan Bhat,Dermatology,2026-03-25,2026-03-27,Eczema,7255.07,B-165,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1215,Siddharth Iyer,19,Male,Dr. Meenakshi Iyer,Cardiology,2026-03-26,2026-03-31,Hypertension,33408.29,B-157,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1394,Vivaan Singh,44,Male,Dr. Sandeep Malhotra,Orthopedics,2026-03-26,2026-04-01,Arthritis,61597.77,B-147,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1589,Harsh Sinha,22,Male,Dr. Rajesh Kulkarni,Cardiology,2026-03-26,2026-04-07,Heart Disease,99278.08,B-116,12,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1595,Shaurya Rao,55,Male,Dr. Kavita Joshi,Orthopedics,2026-03-26,2026-04-02,Arthritis,32515.92,B-179,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1674,Arjun Kapoor,60,Male,Dr. Karan Bhat,Dermatology,2026-03-26,2026-03-30,Asthma,12535.64,B-122,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1110,Aarohi Das,55,Female,Dr. Kavita Joshi,Orthopedics,2026-03-27,2026-04-01,Fracture Care,68389.23,B-152,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1871,Nisha Reddy,12,Female,Dr. Sneha Chatterjee,Pediatrics,2026-03-27,2026-03-30,Asthma,22994.37,B-115,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1718,Krishna Patel,27,Male,Dr. Anil Sharma,General Medicine,2026-03-28,2026-04-04,Diabetes,42980.86,B-211,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1812,Shruti Kumar,16,Female,Dr. Sneha Chatterjee,Pediatrics,2026-03-28,2026-04-04,Pneumonia,31468.39,B-137,7,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1102,Kabir Chauhan,50,Male,Dr. Sunita Verma,Oncology,2026-03-29,2026-04-04,Pneumonia,50679.79,B-176,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1089,Swati Malhotra,22,Female,Dr. Siddharth Banerjee,Oncology,2026-03-30,2026-04-09,Cancer,175958.69,B-215,10,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1243,Aditya Rao,80,Male,Dr. Nandini Rao,Neurology,2026-03-30,2026-04-02,Migraine,23523.45,B-197,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1059,Sakshi Verma,19,Female,Dr. Arvind Menon,Cardiology,2026-03-31,2026-04-05,Heart Disease,45094.97,B-115,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1105,Anita Sinha,10,Female,Dr. Rohit Tiwari,Pediatrics,2026-03-31,2026-04-03,Pneumonia,32293.28,B-198,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1733,Sai Yadav,62,Male,Dr. Suresh Gupta,General Medicine,2026-03-31,2026-04-02,Hypertension,17685.88,B-215,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1313,Diya Nair,46,Female,Dr. Siddharth Banerjee,Oncology,2026-04-01,2026-04-04,Pneumonia,29883.57,B-194,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1485,Sakshi Kumar,85,Female,Dr. Siddharth Banerjee,Oncology,2026-04-01,2026-04-09,Cancer,205752.43,B-192,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1803,Ishita Kapoor,62,Female,Dr. Suresh Gupta,General Medicine,2026-04-01,2026-04-05,Diabetes,33372.95,B-178,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1138,Geeta Iyer,65,Female,Dr. Kavita Joshi,Orthopedics,2026-04-02,2026-04-07,Arthritis,38225.72,B-214,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1255,Deepak Gupta,56,Male,Dr. Meenakshi Iyer,Cardiology,2026-04-02,2026-04-10,Heart Disease,119257.35,B-175,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1433,Gaurav Reddy,35,Male,Dr. Siddharth Banerjee,Oncology,2026-04-02,2026-04-08,Cancer,239548.88,B-114,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1506,Riya Deshmukh,4,Female,Dr. Sneha Chatterjee,Pediatrics,2026-04-02,2026-04-07,Pneumonia,42746.1,B-220,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1516,Pranav Mehta,55,Male,Dr. Rajesh Kulkarni,Cardiology,2026-04-02,2026-04-08,Hypertension,39480.23,B-196,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1096,Ayaan Sharma,52,Male,Dr. Rajesh Kulkarni,Cardiology,2026-04-03,2026-04-15,Heart Disease,125741.02,B-103,12,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1353,Diya Deshmukh,13,Female,Dr. Rohit Tiwari,Pediatrics,2026-04-03,2026-04-09,Pneumonia,30202.73,B-112,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1664,Pranav Malhotra,34,Male,Dr. Sunita Verma,Oncology,2026-04-03,2026-04-12,Cancer,246464.96,B-178,9,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1021,Navya Patel,28,Female,Dr. Arvind Menon,Cardiology,2026-04-04,2026-04-08,Hypertension,34522.35,B-168,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1493,Rajesh Yadav,29,Male,Dr. Kavita Joshi,Orthopedics,2026-04-04,2026-04-08,Fracture Care,71656.32,B-196,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1847,Ananya Kumar,71,Female,Dr. Vikram Deshmukh,Neurology,2026-04-04,2026-04-07,Hypertension,35797.1,B-189,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1321,Ananya Mehta,40,Female,Dr. Priya Nair,General Medicine,2026-04-05,2026-04-12,Pneumonia,49877.44,B-140,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1358,Sunita Bhat,33,Female,Dr. Pooja Deshpande,Gynecology,2026-04-06,2026-04-09,Anemia Care,21150.76,B-159,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1401,Navya Reddy,52,Female,Dr. Pooja Deshpande,Gynecology,2026-04-06,2026-04-11,Diabetes,33172.79,B-149,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1449,Anika Chatterjee,15,Female,Dr. Sneha Chatterjee,Pediatrics,2026-04-06,2026-04-09,Asthma,26137.58,B-113,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1338,Sai Kapoor,53,Male,Dr. Vikram Deshmukh,Neurology,2026-04-07,2026-04-10,Migraine,30201.66,B-220,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1717,Neha Agarwal,41,Female,Dr. Sunita Verma,Oncology,2026-04-07,2026-04-15,Cancer,241089.0,B-164,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1725,Myra Singh,9,Female,Dr. Rohit Tiwari,Pediatrics,2026-04-07,2026-04-11,Asthma,15046.71,B-172,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1109,Priya Tiwari,70,Female,Dr. Vikram Deshmukh,Neurology,2026-04-08,2026-04-10,Migraine,13036.93,B-165,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1369,Divya Kulkarni,54,Female,Dr. Priya Nair,General Medicine,2026-04-08,2026-04-15,Diabetes,24267.97,B-113,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1637,Diya Kulkarni,4,Female,Dr. Sneha Chatterjee,Pediatrics,2026-04-08,2026-04-11,Asthma,20389.44,B-148,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1844,Ishita Tiwari,74,Female,Dr. Sunita Verma,Oncology,2026-04-08,2026-04-24,Cancer,155033.9,B-220,16,56+ Senior,4,10+ days,4,Discharged
+PAT-1861,Atharva Banerjee,48,Male,Dr. Karan Bhat,Dermatology,2026-04-08,2026-04-12,Asthma,24833.97,B-149,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1197,Pooja Reddy,35,Female,Dr. Arvind Menon,Cardiology,2026-04-09,2026-04-19,Heart Disease,45589.26,B-174,10,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1396,Sunita Iyer,63,Female,Dr. Pooja Deshpande,Gynecology,2026-04-09,2026-04-11,Diabetes,15835.92,B-130,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1699,Shaurya Singh,65,Male,Dr. Kavita Joshi,Orthopedics,2026-04-09,2026-04-13,Arthritis,51499.96,B-135,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1611,Sneha Bhat,9,Female,Dr. Sneha Chatterjee,Pediatrics,2026-04-10,2026-04-14,Asthma,17037.16,B-170,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1217,Saanvi Menon,76,Female,Dr. Karan Bhat,Dermatology,2026-04-11,2026-04-13,Asthma,13957.46,B-212,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1239,Rahul Iyer,60,Male,Dr. Sunita Verma,Oncology,2026-04-11,2026-04-26,Cancer,242387.68,B-156,15,56+ Senior,4,10+ days,4,Discharged
+PAT-1345,Manoj Rao,38,Male,Dr. Aditi Kapoor,Dermatology,2026-04-11,2026-04-12,Asthma,10788.72,B-135,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1189,Deepak Gupta,20,Male,Dr. Sunita Verma,Oncology,2026-04-12,2026-04-19,Cancer,168338.2,B-108,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1868,Ayaan Joshi,50,Male,Dr. Sandeep Malhotra,Orthopedics,2026-04-12,2026-04-14,Arthritis,74856.1,B-180,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1870,Navya Gupta,41,Female,Dr. Rajesh Kulkarni,Cardiology,2026-04-12,2026-04-22,Heart Disease,53658.64,B-180,10,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1200,Swati Joshi,8,Female,Dr. Sneha Chatterjee,Pediatrics,2026-04-13,2026-04-16,Asthma,33537.32,B-169,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1270,Aditi Agarwal,25,Female,Dr. Vikram Deshmukh,Neurology,2026-04-13,2026-04-14,Migraine,24339.94,B-203,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1308,Ishita Tiwari,43,Female,Dr. Ritu Agarwal,Gynecology,2026-04-13,2026-04-15,Hypertension,28963.71,B-161,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1504,Komal Kulkarni,43,Female,Dr. Anil Sharma,General Medicine,2026-04-13,2026-04-14,Hypertension,23256.53,B-213,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1881,Aditi Pillai,35,Female,Dr. Pooja Deshpande,Gynecology,2026-04-13,2026-04-16,Anemia Care,27167.06,B-195,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1249,Aarohi Kumar,64,Female,Dr. Rajesh Kulkarni,Cardiology,2026-04-15,2026-04-24,Heart Disease,121701.67,B-204,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1279,Kabir Joshi,20,Male,Dr. Aditi Kapoor,Dermatology,2026-04-15,2026-04-17,Asthma,22753.85,B-136,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1573,Meera Verma,56,Female,Dr. Pooja Deshpande,Gynecology,2026-04-15,2026-04-18,Anemia Care,15903.7,B-137,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1862,Nisha Tiwari,33,Female,Dr. Suresh Gupta,General Medicine,2026-04-15,2026-04-16,Hypertension,11187.64,B-205,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1502,Aarohi Bhat,6,Female,Dr. Sneha Chatterjee,Pediatrics,2026-04-16,2026-04-19,Pneumonia,26537.9,B-170,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1585,Nisha Sinha,77,Female,Dr. Sunita Verma,Oncology,2026-04-16,2026-04-25,Cancer,223038.98,B-172,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1761,Siddharth Mehta,73,Male,Dr. Kavita Joshi,Orthopedics,2026-04-16,2026-04-21,Arthritis,56076.97,B-180,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1206,Amit Iyer,42,Male,Dr. Priya Nair,General Medicine,2026-04-17,2026-04-21,Hypertension,29821.47,B-140,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1216,Diya Mehta,64,Female,Dr. Meenakshi Iyer,Cardiology,2026-04-17,2026-04-27,Heart Disease,89791.72,B-189,10,56+ Senior,4,6-10 days,3,Discharged
+PAT-1513,Swati Mehta,21,Female,Dr. Siddharth Banerjee,Oncology,2026-04-17,2026-04-24,Pneumonia,51090.76,B-176,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1877,Anita Deshmukh,57,Female,Dr. Sandeep Malhotra,Orthopedics,2026-04-17,2026-04-22,Fracture Care,63372.34,B-138,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1105,Anita Sinha,10,Female,Dr. Rohit Tiwari,Pediatrics,2026-04-18,2026-04-22,Pneumonia,41594.44,B-132,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1706,Krishna Menon,18,Male,Dr. Sneha Chatterjee,Pediatrics,2026-04-18,2026-04-20,Asthma,12304.04,B-122,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1825,Diya Banerjee,70,Female,Dr. Suresh Gupta,General Medicine,2026-04-18,2026-04-23,Pneumonia,28794.89,B-175,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1353,Diya Deshmukh,13,Female,Dr. Rohit Tiwari,Pediatrics,2026-04-19,2026-04-24,Pneumonia,44362.95,B-121,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1402,Geeta Chatterjee,73,Female,Dr. Kavita Joshi,Orthopedics,2026-04-19,2026-04-27,Arthritis,26888.47,B-145,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1732,Ayaan Verma,37,Male,Dr. Siddharth Banerjee,Oncology,2026-04-19,2026-05-01,Cancer,140175.15,B-117,12,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1083,Karan Chatterjee,37,Male,Dr. Sandeep Malhotra,Orthopedics,2026-04-20,2026-04-30,Fracture Care,105263.98,B-161,10,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1479,Aditi Tiwari,36,Female,Dr. Sandeep Malhotra,Orthopedics,2026-04-20,2026-04-28,Fracture Care,63281.66,B-181,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1515,Neha Agarwal,38,Female,Dr. Sunita Verma,Oncology,2026-04-20,2026-05-05,Cancer,224287.36,B-124,15,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1173,Anika Reddy,51,Female,Dr. Suresh Gupta,General Medicine,2026-04-21,2026-04-23,Hypertension,28075.59,B-201,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1239,Rahul Iyer,60,Male,Dr. Sandeep Malhotra,Orthopedics,2026-04-21,2026-04-29,Fracture Care,75034.04,B-146,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1535,Meera Nair,30,Female,Dr. Sunita Verma,Oncology,2026-04-21,2026-05-02,Cancer,200959.02,B-214,11,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1650,Gaurav Pillai,50,Male,Dr. Suresh Gupta,General Medicine,2026-04-21,2026-04-26,Hypertension,38358.34,B-121,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1315,Ira Iyer,42,Female,Dr. Sunita Verma,Oncology,2026-04-22,2026-04-27,Pneumonia,66011.41,B-179,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1517,Suresh Chatterjee,36,Male,Dr. Siddharth Banerjee,Oncology,2026-04-22,2026-05-03,Cancer,185175.21,B-198,11,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1844,Ishita Tiwari,74,Female,Dr. Nandini Rao,Neurology,2026-04-22,2026-04-26,Heart Disease,60831.58,B-111,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1289,Divya Singh,32,Female,Dr. Arvind Menon,Cardiology,2026-04-23,2026-05-01,Heart Disease,56016.42,B-160,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1437,Deepak Kulkarni,47,Male,Dr. Meenakshi Iyer,Cardiology,2026-04-23,2026-04-27,Hypertension,31170.89,B-123,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1540,Pranav Sinha,48,Male,Dr. Meenakshi Iyer,Cardiology,2026-04-23,2026-04-29,Heart Disease,53972.78,B-213,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1805,Deepak Pandey,16,Male,Dr. Sneha Chatterjee,Pediatrics,2026-04-23,2026-04-27,Asthma,18188.16,B-209,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1479,Aditi Tiwari,36,Female,Dr. Suresh Gupta,General Medicine,2026-04-24,2026-04-28,Hypertension,31499.78,B-103,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1790,Shruti Kulkarni,19,Female,Dr. Arvind Menon,Cardiology,2026-04-25,2026-04-27,Hypertension,21451.47,B-189,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1876,Varun Sinha,80,Male,Dr. Siddharth Banerjee,Oncology,2026-04-25,2026-05-01,Cancer,239091.67,B-119,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1063,Karan Deshmukh,16,Male,Dr. Kavita Joshi,Orthopedics,2026-04-26,2026-04-29,Arthritis,27874.15,B-114,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1151,Anil Sharma,79,Male,Dr. Vikram Deshmukh,Neurology,2026-04-26,2026-05-04,Heart Disease,55039.8,B-203,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1157,Meera Menon,75,Female,Dr. Kavita Joshi,Orthopedics,2026-04-26,2026-05-04,Fracture Care,50928.29,B-126,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1235,Ishita Pillai,73,Female,Dr. Suresh Gupta,General Medicine,2026-04-26,2026-04-30,Diabetes,44114.19,B-119,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1326,Diya Kumar,62,Female,Dr. Kavita Joshi,Orthopedics,2026-04-26,2026-05-01,Arthritis,53398.85,B-214,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1408,Meera Chatterjee,12,Female,Dr. Rohit Tiwari,Pediatrics,2026-04-27,2026-05-03,Pneumonia,42370.07,B-132,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1463,Shruti Singh,49,Female,Dr. Priya Nair,General Medicine,2026-04-27,2026-05-02,Pneumonia,26080.55,B-149,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1054,Rohan Iyer,22,Male,Dr. Vikram Deshmukh,Neurology,2026-04-28,2026-04-29,Migraine,22671.17,B-119,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1372,Shruti Yadav,17,Female,Dr. Meenakshi Iyer,Cardiology,2026-04-28,2026-05-05,Heart Disease,60973.11,B-102,7,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1376,Rohan Verma,36,Male,Dr. Suresh Gupta,General Medicine,2026-04-28,2026-05-04,Diabetes,24429.24,B-147,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1433,Gaurav Reddy,35,Male,Dr. Kavita Joshi,Orthopedics,2026-04-28,2026-05-04,Fracture Care,98549.3,B-151,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1503,Sunita Joshi,46,Female,Dr. Sandeep Malhotra,Orthopedics,2026-04-28,2026-05-01,Arthritis,23886.0,B-115,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1695,Reyansh Banerjee,8,Male,Dr. Rohit Tiwari,Pediatrics,2026-04-28,2026-05-02,Asthma,16491.53,B-181,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1756,Sai Chatterjee,37,Male,Dr. Aditi Kapoor,Dermatology,2026-04-28,2026-05-02,Asthma,22401.75,B-181,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1329,Kavya Reddy,36,Female,Dr. Anil Sharma,General Medicine,2026-04-29,2026-05-05,Diabetes,36164.94,B-168,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1397,Ananya Kulkarni,22,Female,Dr. Pooja Deshpande,Gynecology,2026-04-29,2026-05-04,Hypertension,40084.57,B-102,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1522,Rahul Nair,38,Male,Dr. Sandeep Malhotra,Orthopedics,2026-04-30,2026-05-08,Arthritis,60454.95,B-184,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1688,Aadhya Reddy,66,Female,Dr. Vikram Deshmukh,Neurology,2026-04-30,2026-05-08,Heart Disease,47014.62,B-119,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1861,Atharva Banerjee,48,Male,Dr. Nandini Rao,Neurology,2026-04-30,2026-05-03,Migraine,21836.81,B-107,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1500,Kavya Chatterjee,78,Female,Dr. Sandeep Malhotra,Orthopedics,2026-05-01,2026-05-07,Arthritis,30820.95,B-199,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1853,Reyansh Chatterjee,25,Male,Dr. Meenakshi Iyer,Cardiology,2026-05-01,2026-05-12,Heart Disease,117153.38,B-217,11,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1440,Aditya Verma,85,Male,Dr. Aditi Kapoor,Dermatology,2026-05-02,2026-05-04,Eczema,20562.93,B-190,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1571,Pranav Sharma,44,Male,Dr. Meenakshi Iyer,Cardiology,2026-05-02,2026-05-07,Hypertension,26482.34,B-174,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1757,Rajesh Singh,67,Male,Dr. Rajesh Kulkarni,Cardiology,2026-05-02,2026-05-07,Hypertension,36198.89,B-214,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1904,Sakshi Pillai,71,Female,Dr. Arvind Menon,Cardiology,2026-05-02,2026-05-07,Heart Disease,143605.89,B-198,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1023,Pari Joshi,18,Female,Dr. Sneha Chatterjee,Pediatrics,2026-05-03,2026-05-08,Asthma,22044.74,B-127,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1105,Anita Sinha,10,Female,Dr. Sneha Chatterjee,Pediatrics,2026-05-03,2026-05-06,Asthma,30413.85,B-124,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1237,Manoj Patel,29,Male,Dr. Rajesh Kulkarni,Cardiology,2026-05-03,2026-05-13,Heart Disease,134938.34,B-183,10,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1561,Saanvi Bhat,76,Female,Dr. Kavita Joshi,Orthopedics,2026-05-03,2026-05-07,Arthritis,28007.76,B-142,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1830,Arjun Kapoor,47,Male,Dr. Sandeep Malhotra,Orthopedics,2026-05-03,2026-05-09,Arthritis,32725.72,B-128,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1074,Myra Chatterjee,83,Female,Dr. Siddharth Banerjee,Oncology,2026-05-04,2026-05-13,Cancer,108956.63,B-183,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1326,Diya Kumar,62,Female,Dr. Meenakshi Iyer,Cardiology,2026-05-04,2026-05-12,Heart Disease,63011.03,B-160,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1827,Deepak Tiwari,36,Male,Dr. Priya Nair,General Medicine,2026-05-04,2026-05-05,Hypertension,14619.03,B-115,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1521,Diya Chauhan,43,Female,Dr. Rajesh Kulkarni,Cardiology,2026-05-05,2026-05-11,Heart Disease,54148.06,B-110,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1648,Swati Kumar,55,Female,Dr. Ritu Agarwal,Gynecology,2026-05-06,2026-05-10,Hypertension,20180.54,B-122,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1717,Neha Agarwal,41,Female,Dr. Pooja Deshpande,Gynecology,2026-05-06,2026-05-08,Diabetes,18856.95,B-220,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1734,Anika Deshmukh,30,Female,Dr. Ritu Agarwal,Gynecology,2026-05-06,2026-05-10,Anemia Care,21541.7,B-197,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1746,Saanvi Gupta,34,Female,Dr. Sandeep Malhotra,Orthopedics,2026-05-06,2026-05-08,Arthritis,47971.33,B-173,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1844,Ishita Tiwari,74,Female,Dr. Sandeep Malhotra,Orthopedics,2026-05-06,2026-05-12,Arthritis,48129.67,B-188,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1867,Vikram Yadav,6,Male,Dr. Rohit Tiwari,Pediatrics,2026-05-06,2026-05-11,Asthma,27128.69,B-210,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1181,Sneha Chatterjee,31,Female,Dr. Meenakshi Iyer,Cardiology,2026-05-07,2026-05-13,Hypertension,50152.46,B-186,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1426,Atharva Tiwari,53,Male,Dr. Sandeep Malhotra,Orthopedics,2026-05-07,2026-05-11,Fracture Care,37969.89,B-161,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1600,Aditya Joshi,30,Male,Dr. Sandeep Malhotra,Orthopedics,2026-05-07,2026-05-13,Fracture Care,65506.62,B-186,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1634,Aditi Patel,5,Female,Dr. Sneha Chatterjee,Pediatrics,2026-05-07,2026-05-12,Asthma,17278.59,B-215,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1048,Rajesh Nair,60,Male,Dr. Meenakshi Iyer,Cardiology,2026-05-08,2026-05-14,Hypertension,39305.25,B-170,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1089,Swati Malhotra,22,Female,Dr. Ritu Agarwal,Gynecology,2026-05-08,2026-05-11,Hypertension,20299.14,B-159,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1147,Manoj Nair,26,Male,Dr. Suresh Gupta,General Medicine,2026-05-08,2026-05-13,Hypertension,33121.32,B-107,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1215,Siddharth Iyer,19,Male,Dr. Nandini Rao,Neurology,2026-05-09,2026-05-13,Heart Disease,79417.85,B-134,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1565,Kavya Nair,22,Female,Dr. Siddharth Banerjee,Oncology,2026-05-09,2026-05-16,Cancer,88178.14,B-121,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1041,Harsh Tiwari,57,Male,Dr. Siddharth Banerjee,Oncology,2026-05-10,2026-05-17,Pneumonia,68000.21,B-147,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1053,Ayaan Gupta,26,Male,Dr. Rajesh Kulkarni,Cardiology,2026-05-11,2026-05-17,Heart Disease,139431.41,B-210,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1170,Rekha Mehta,28,Female,Dr. Sandeep Malhotra,Orthopedics,2026-05-11,2026-05-18,Arthritis,51539.96,B-209,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1282,Aditya Jain,49,Male,Dr. Aditi Kapoor,Dermatology,2026-05-11,2026-05-13,Eczema,12678.55,B-147,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1878,Deepak Banerjee,69,Male,Dr. Suresh Gupta,General Medicine,2026-05-11,2026-05-17,Diabetes,43638.75,B-147,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1011,Diya Tiwari,29,Female,Dr. Priya Nair,General Medicine,2026-05-12,2026-05-17,Pneumonia,64749.57,B-112,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1170,Rekha Mehta,28,Female,Dr. Pooja Deshpande,Gynecology,2026-05-12,2026-05-14,Anemia Care,18965.68,B-181,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1501,Sakshi Nair,75,Female,Dr. Meenakshi Iyer,Cardiology,2026-05-12,2026-05-16,Hypertension,39348.55,B-165,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1649,Atharva Singh,80,Male,Dr. Siddharth Banerjee,Oncology,2026-05-12,2026-05-18,Cancer,192195.35,B-207,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1259,Geeta Das,21,Female,Dr. Vikram Deshmukh,Neurology,2026-05-13,2026-05-20,Heart Disease,75286.06,B-119,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1296,Priya Rao,38,Female,Dr. Nandini Rao,Neurology,2026-05-13,2026-05-22,Heart Disease,49119.0,B-148,9,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1876,Varun Sinha,80,Male,Dr. Arvind Menon,Cardiology,2026-05-13,2026-05-16,Hypertension,26954.79,B-173,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1017,Rajesh Malhotra,26,Male,Dr. Sunita Verma,Oncology,2026-05-14,2026-05-20,Cancer,155046.07,B-158,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1583,Ananya Menon,6,Female,Dr. Rohit Tiwari,Pediatrics,2026-05-14,2026-05-17,Asthma,27348.57,B-122,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1815,Shaurya Iyer,66,Male,Dr. Priya Nair,General Medicine,2026-05-14,2026-05-21,Pneumonia,41820.81,B-191,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1518,Harsh Pandey,18,Male,Dr. Sneha Chatterjee,Pediatrics,2026-05-16,2026-05-20,Pneumonia,48691.36,B-171,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1671,Varun Verma,54,Male,Dr. Kavita Joshi,Orthopedics,2026-05-16,2026-05-23,Fracture Care,35409.36,B-125,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1572,Aditya Agarwal,22,Male,Dr. Nandini Rao,Neurology,2026-05-17,2026-05-18,Migraine,19054.87,B-136,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1597,Sneha Mehta,37,Female,Dr. Suresh Gupta,General Medicine,2026-05-17,2026-05-26,Pneumonia,45301.27,B-191,9,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1791,Vivaan Mehta,46,Male,Dr. Suresh Gupta,General Medicine,2026-05-17,2026-05-20,Hypertension,33195.34,B-143,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1889,Riya Kulkarni,44,Female,Dr. Kavita Joshi,Orthopedics,2026-05-17,2026-05-25,Fracture Care,68794.73,B-208,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1093,Krishna Iyer,47,Male,Dr. Priya Nair,General Medicine,2026-05-18,2026-05-25,Pneumonia,43746.05,B-109,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1465,Komal Banerjee,33,Female,Dr. Ritu Agarwal,Gynecology,2026-05-18,2026-05-21,Anemia Care,21068.25,B-217,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1476,Ishita Sinha,46,Female,Dr. Rajesh Kulkarni,Cardiology,2026-05-18,2026-05-22,Heart Disease,134121.81,B-113,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1881,Aditi Pillai,35,Female,Dr. Pooja Deshpande,Gynecology,2026-05-18,2026-05-21,Hypertension,26676.14,B-149,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1056,Vivaan Menon,87,Male,Dr. Karan Bhat,Dermatology,2026-05-19,2026-05-23,Asthma,18560.38,B-101,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1437,Deepak Kulkarni,47,Male,Dr. Nandini Rao,Neurology,2026-05-19,2026-05-24,Hypertension,28955.19,B-103,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1537,Ayaan Gupta,2,Male,Dr. Sneha Chatterjee,Pediatrics,2026-05-19,2026-05-22,Asthma,19747.74,B-201,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1656,Shaurya Jain,31,Male,Dr. Kavita Joshi,Orthopedics,2026-05-20,2026-05-27,Arthritis,65055.16,B-139,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1689,Pooja Sharma,74,Female,Dr. Karan Bhat,Dermatology,2026-05-20,2026-05-24,Asthma,17151.7,B-135,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1751,Diya Pandey,37,Female,Dr. Siddharth Banerjee,Oncology,2026-05-20,2026-06-04,Cancer,220149.29,B-215,15,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1127,Sunita Mehta,20,Female,Dr. Vikram Deshmukh,Neurology,2026-05-21,2026-05-24,Migraine,20379.44,B-199,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1315,Ira Iyer,42,Female,Dr. Nandini Rao,Neurology,2026-05-21,2026-05-24,Hypertension,17808.2,B-215,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1607,Divya Patel,54,Female,Dr. Rajesh Kulkarni,Cardiology,2026-05-21,2026-05-26,Hypertension,31705.83,B-199,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1641,Varun Kumar,48,Male,Dr. Kavita Joshi,Orthopedics,2026-05-21,2026-05-26,Arthritis,33172.08,B-197,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1745,Shaurya Sharma,52,Male,Dr. Aditi Kapoor,Dermatology,2026-05-21,2026-05-25,Asthma,22014.08,B-158,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1470,Rohan Pandey,30,Male,Dr. Suresh Gupta,General Medicine,2026-05-22,2026-05-29,Diabetes,41905.42,B-103,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1566,Nisha Jain,27,Female,Dr. Priya Nair,General Medicine,2026-05-22,2026-05-26,Pneumonia,52435.54,B-160,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1661,Myra Kapoor,42,Female,Dr. Pooja Deshpande,Gynecology,2026-05-22,2026-05-24,Anemia Care,28172.78,B-146,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1869,Neha Chauhan,36,Female,Dr. Meenakshi Iyer,Cardiology,2026-05-22,2026-05-25,Hypertension,21338.3,B-126,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1354,Navya Malhotra,80,Female,Dr. Ritu Agarwal,Gynecology,2026-05-23,2026-05-28,Hypertension,24356.0,B-178,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1693,Vivaan Kumar,57,Male,Dr. Sandeep Malhotra,Orthopedics,2026-05-23,2026-05-26,Arthritis,33002.74,B-121,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1756,Sai Chatterjee,37,Male,Dr. Suresh Gupta,General Medicine,2026-05-23,2026-05-30,Diabetes,45756.78,B-176,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1797,Nisha Reddy,36,Female,Dr. Suresh Gupta,General Medicine,2026-05-23,2026-05-28,Diabetes,17873.3,B-158,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1197,Pooja Reddy,35,Female,Dr. Sunita Verma,Oncology,2026-05-24,2026-05-31,Pneumonia,62703.41,B-181,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1067,Manoj Patel,40,Male,Dr. Meenakshi Iyer,Cardiology,2026-05-25,2026-05-31,Heart Disease,143164.65,B-211,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1147,Manoj Nair,26,Male,Dr. Arvind Menon,Cardiology,2026-05-25,2026-05-30,Heart Disease,75297.71,B-212,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1424,Varun Singh,32,Male,Dr. Arvind Menon,Cardiology,2026-05-25,2026-05-27,Hypertension,33375.03,B-167,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1485,Sakshi Kumar,85,Female,Dr. Arvind Menon,Cardiology,2026-05-25,2026-05-28,Hypertension,35529.67,B-156,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1705,Meera Das,21,Female,Dr. Rajesh Kulkarni,Cardiology,2026-05-25,2026-05-30,Heart Disease,107262.68,B-108,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1012,Nisha Gupta,46,Female,Dr. Siddharth Banerjee,Oncology,2026-05-26,2026-06-02,Cancer,236502.21,B-146,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1720,Ishaan Agarwal,44,Male,Dr. Priya Nair,General Medicine,2026-05-26,2026-05-27,Hypertension,26223.23,B-106,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1417,Riya Kumar,64,Female,Dr. Karan Bhat,Dermatology,2026-05-27,2026-05-28,Asthma,21941.95,B-111,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1758,Kavya Chatterjee,20,Female,Dr. Ritu Agarwal,Gynecology,2026-05-27,2026-05-29,Anemia Care,16470.55,B-144,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1896,Sunita Das,38,Female,Dr. Meenakshi Iyer,Cardiology,2026-05-28,2026-06-07,Heart Disease,102319.91,B-192,10,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1395,Gaurav Kapoor,57,Male,Dr. Priya Nair,General Medicine,2026-05-29,2026-06-01,Hypertension,17955.78,B-135,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1405,Swati Jain,23,Female,Dr. Meenakshi Iyer,Cardiology,2026-05-29,2026-06-06,Heart Disease,138461.07,B-179,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1779,Komal Agarwal,39,Female,Dr. Pooja Deshpande,Gynecology,2026-05-30,2026-06-03,Anemia Care,29947.94,B-155,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1788,Aditi Pandey,12,Female,Dr. Rohit Tiwari,Pediatrics,2026-05-30,2026-06-05,Pneumonia,35798.2,B-178,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1789,Anil Gupta,86,Male,Dr. Anil Sharma,General Medicine,2026-05-30,2026-06-02,Pneumonia,22558.17,B-122,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1194,Rohan Reddy,41,Male,Dr. Siddharth Banerjee,Oncology,2026-05-31,2026-06-08,Cancer,186613.55,B-126,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1642,Priya Sharma,60,Female,Dr. Anil Sharma,General Medicine,2026-05-31,2026-06-08,Pneumonia,53170.63,B-167,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1805,Deepak Pandey,16,Male,Dr. Rohit Tiwari,Pediatrics,2026-05-31,2026-06-03,Asthma,21841.01,B-138,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1339,Anita Yadav,81,Female,Dr. Anil Sharma,General Medicine,2026-06-02,2026-06-08,Pneumonia,57187.84,B-182,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1426,Atharva Tiwari,53,Male,Dr. Anil Sharma,General Medicine,2026-06-02,2026-06-03,Hypertension,17228.12,B-129,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1176,Saanvi Jain,22,Female,Dr. Karan Bhat,Dermatology,2026-06-03,2026-06-04,Eczema,12881.91,B-113,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1423,Sakshi Kulkarni,83,Female,Dr. Anil Sharma,General Medicine,2026-06-03,2026-06-06,Hypertension,33357.24,B-163,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1854,Divya Mishra,87,Female,Dr. Karan Bhat,Dermatology,2026-06-03,2026-06-04,Eczema,9020.05,B-183,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1108,Anita Malhotra,80,Female,Dr. Meenakshi Iyer,Cardiology,2026-06-04,2026-06-07,Hypertension,28214.28,B-159,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1301,Pari Pillai,63,Female,Dr. Sunita Verma,Oncology,2026-06-04,2026-06-12,Cancer,128477.41,B-182,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1641,Varun Kumar,48,Male,Dr. Arvind Menon,Cardiology,2026-06-04,2026-06-06,Hypertension,43772.05,B-110,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1862,Nisha Tiwari,33,Female,Dr. Suresh Gupta,General Medicine,2026-06-04,2026-06-11,Diabetes,28623.93,B-158,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1260,Riya Mishra,87,Female,Dr. Priya Nair,General Medicine,2026-06-06,2026-06-12,Pneumonia,62610.86,B-176,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1548,Myra Kapoor,34,Female,Dr. Meenakshi Iyer,Cardiology,2026-06-06,2026-06-11,Hypertension,39062.32,B-208,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1088,Atharva Kapoor,44,Male,Dr. Nandini Rao,Neurology,2026-06-07,2026-06-14,Heart Disease,65637.52,B-107,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1185,Ayaan Reddy,37,Male,Dr. Arvind Menon,Cardiology,2026-06-07,2026-06-12,Heart Disease,110926.75,B-154,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1553,Vivaan Joshi,40,Male,Dr. Nandini Rao,Neurology,2026-06-07,2026-06-08,Migraine,22830.75,B-139,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1655,Rajesh Iyer,33,Male,Dr. Priya Nair,General Medicine,2026-06-07,2026-06-12,Hypertension,26847.69,B-178,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1115,Anika Bhat,19,Female,Dr. Suresh Gupta,General Medicine,2026-06-08,2026-06-12,Diabetes,35422.02,B-207,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1298,Rohan Chatterjee,74,Male,Dr. Anil Sharma,General Medicine,2026-06-08,2026-06-11,Pneumonia,30549.74,B-156,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1611,Sneha Bhat,9,Female,Dr. Sneha Chatterjee,Pediatrics,2026-06-08,2026-06-12,Asthma,32193.23,B-109,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1763,Kabir Sinha,42,Male,Dr. Anil Sharma,General Medicine,2026-06-08,2026-06-15,Pneumonia,67311.45,B-215,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1448,Pranav Singh,32,Male,Dr. Sandeep Malhotra,Orthopedics,2026-06-09,2026-06-14,Arthritis,62733.1,B-117,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1484,Kavya Reddy,54,Female,Dr. Sandeep Malhotra,Orthopedics,2026-06-09,2026-06-13,Fracture Care,37349.61,B-161,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1336,Ayaan Reddy,22,Male,Dr. Sunita Verma,Oncology,2026-06-10,2026-06-23,Cancer,218390.54,B-110,13,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1414,Meera Singh,32,Female,Dr. Sandeep Malhotra,Orthopedics,2026-06-10,2026-06-16,Arthritis,79162.84,B-115,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1794,Aarav Nair,60,Male,Dr. Karan Bhat,Dermatology,2026-06-10,2026-06-12,Asthma,15743.94,B-138,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1051,Neha Chatterjee,62,Female,Dr. Sandeep Malhotra,Orthopedics,2026-06-11,2026-06-19,Arthritis,56263.44,B-150,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1163,Ira Sharma,36,Female,Dr. Priya Nair,General Medicine,2026-06-11,2026-06-16,Hypertension,36825.97,B-106,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1659,Sneha Iyer,1,Female,Dr. Sneha Chatterjee,Pediatrics,2026-06-11,2026-06-18,Pneumonia,29206.62,B-220,7,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1295,Swati Menon,57,Female,Dr. Rajesh Kulkarni,Cardiology,2026-06-12,2026-06-23,Heart Disease,142033.07,B-217,11,56+ Senior,4,10+ days,4,Discharged
+PAT-1481,Shruti Kulkarni,23,Female,Dr. Sandeep Malhotra,Orthopedics,2026-06-12,2026-06-14,Arthritis,59952.98,B-181,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1684,Rohan Jain,23,Male,Dr. Meenakshi Iyer,Cardiology,2026-06-13,2026-06-18,Hypertension,36355.06,B-186,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1855,Suresh Bhat,23,Male,Dr. Arvind Menon,Cardiology,2026-06-13,2026-06-16,Hypertension,18016.1,B-186,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1513,Swati Mehta,21,Female,Dr. Priya Nair,General Medicine,2026-06-14,2026-06-21,Pneumonia,29881.45,B-159,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1647,Anita Sinha,41,Female,Dr. Anil Sharma,General Medicine,2026-06-14,2026-06-19,Diabetes,38141.71,B-176,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1142,Rahul Deshmukh,45,Male,Dr. Arvind Menon,Cardiology,2026-06-15,2026-06-22,Heart Disease,115075.67,B-158,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1256,Deepak Reddy,81,Male,Dr. Aditi Kapoor,Dermatology,2026-06-15,2026-06-18,Eczema,23293.62,B-205,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1354,Navya Malhotra,80,Female,Dr. Arvind Menon,Cardiology,2026-06-16,2026-06-24,Heart Disease,71886.99,B-124,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1385,Diya Reddy,76,Female,Dr. Anil Sharma,General Medicine,2026-06-16,2026-06-22,Diabetes,25619.89,B-139,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1389,Suresh Singh,17,Male,Dr. Sandeep Malhotra,Orthopedics,2026-06-16,2026-06-19,Fracture Care,49678.6,B-205,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1444,Kavya Chatterjee,2,Female,Dr. Sneha Chatterjee,Pediatrics,2026-06-16,2026-06-22,Pneumonia,33376.0,B-150,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1481,Shruti Kulkarni,23,Female,Dr. Pooja Deshpande,Gynecology,2026-06-16,2026-06-19,Diabetes,32059.57,B-111,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1539,Karan Verma,34,Male,Dr. Vikram Deshmukh,Neurology,2026-06-16,2026-06-22,Hypertension,48600.81,B-218,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1427,Manoj Chauhan,10,Male,Dr. Sneha Chatterjee,Pediatrics,2026-06-17,2026-06-23,Pneumonia,46409.13,B-107,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1565,Kavya Nair,22,Female,Dr. Kavita Joshi,Orthopedics,2026-06-17,2026-06-24,Arthritis,75036.96,B-147,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1291,Pooja Menon,62,Female,Dr. Suresh Gupta,General Medicine,2026-06-18,2026-06-19,Hypertension,26682.58,B-166,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1341,Vikram Chatterjee,58,Male,Dr. Kavita Joshi,Orthopedics,2026-06-18,2026-06-23,Fracture Care,63276.74,B-133,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1446,Swati Nair,30,Female,Dr. Siddharth Banerjee,Oncology,2026-06-18,2026-06-25,Cancer,148363.1,B-143,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1163,Ira Sharma,36,Female,Dr. Meenakshi Iyer,Cardiology,2026-06-19,2026-06-23,Hypertension,42475.56,B-206,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1401,Navya Reddy,52,Female,Dr. Pooja Deshpande,Gynecology,2026-06-20,2026-06-22,Anemia Care,13309.76,B-182,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1749,Rekha Chauhan,42,Female,Dr. Vikram Deshmukh,Neurology,2026-06-20,2026-06-22,Migraine,14433.53,B-199,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1022,Aarohi Menon,45,Female,Dr. Arvind Menon,Cardiology,2026-06-21,2026-06-25,Heart Disease,99867.72,B-153,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1119,Arjun Menon,60,Male,Dr. Siddharth Banerjee,Oncology,2026-06-21,2026-06-28,Cancer,209484.96,B-184,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1484,Kavya Reddy,54,Female,Dr. Sunita Verma,Oncology,2026-06-21,2026-07-05,Cancer,142942.56,B-193,14,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1113,Nikhil Patel,29,Male,Dr. Sunita Verma,Oncology,2026-06-22,2026-07-06,Cancer,230790.02,B-111,14,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1277,Pooja Mehta,64,Female,Dr. Pooja Deshpande,Gynecology,2026-06-22,2026-06-26,Hypertension,33147.65,B-218,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1797,Nisha Reddy,36,Female,Dr. Priya Nair,General Medicine,2026-06-22,2026-06-23,Hypertension,20484.38,B-150,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1015,Myra Singh,41,Female,Dr. Siddharth Banerjee,Oncology,2026-06-23,2026-07-08,Cancer,221019.27,B-151,15,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1373,Ishaan Patel,50,Male,Dr. Meenakshi Iyer,Cardiology,2026-06-23,2026-06-25,Hypertension,35921.02,B-175,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1472,Karan Verma,48,Male,Dr. Priya Nair,General Medicine,2026-06-23,2026-06-28,Pneumonia,41225.09,B-163,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1903,Geeta Mishra,51,Female,Dr. Aditi Kapoor,Dermatology,2026-06-23,2026-06-24,Eczema,17108.59,B-189,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1015,Myra Singh,41,Female,Dr. Sandeep Malhotra,Orthopedics,2026-06-24,2026-06-30,Fracture Care,93224.33,B-199,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1049,Anika Bhat,37,Female,Dr. Anil Sharma,General Medicine,2026-06-24,2026-06-26,Diabetes,26455.77,B-137,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1485,Sakshi Kumar,85,Female,Dr. Meenakshi Iyer,Cardiology,2026-06-24,2026-06-26,Hypertension,33808.65,B-138,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1568,Pooja Iyer,51,Female,Dr. Kavita Joshi,Orthopedics,2026-06-25,2026-07-02,Fracture Care,103302.36,B-214,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1833,Shruti Pillai,76,Female,Dr. Meenakshi Iyer,Cardiology,2026-06-25,2026-07-05,Heart Disease,146772.86,B-130,10,56+ Senior,4,6-10 days,3,Discharged
+PAT-1163,Ira Sharma,36,Female,Dr. Ritu Agarwal,Gynecology,2026-06-26,2026-06-28,Hypertension,32874.9,B-216,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1190,Ayaan Iyer,33,Male,Dr. Sunita Verma,Oncology,2026-06-26,2026-07-05,Cancer,213069.52,B-163,9,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1862,Nisha Tiwari,33,Female,Dr. Suresh Gupta,General Medicine,2026-06-26,2026-07-03,Diabetes,28151.84,B-161,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1077,Saanvi Chauhan,18,Female,Dr. Vikram Deshmukh,Neurology,2026-06-27,2026-07-01,Migraine,17133.45,B-151,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1287,Aadhya Iyer,21,Female,Dr. Suresh Gupta,General Medicine,2026-06-28,2026-06-30,Diabetes,26585.27,B-128,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1759,Sai Bhat,59,Male,Dr. Meenakshi Iyer,Cardiology,2026-06-28,2026-07-04,Heart Disease,56326.71,B-106,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1797,Nisha Reddy,36,Female,Dr. Pooja Deshpande,Gynecology,2026-06-28,2026-07-03,Hypertension,23003.46,B-169,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1799,Sunita Deshmukh,27,Female,Dr. Sandeep Malhotra,Orthopedics,2026-06-28,2026-07-05,Arthritis,72149.39,B-158,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1286,Aarav Singh,49,Male,Dr. Arvind Menon,Cardiology,2026-06-29,2026-07-03,Hypertension,31748.16,B-186,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1861,Atharva Banerjee,48,Male,Dr. Rajesh Kulkarni,Cardiology,2026-06-29,2026-07-03,Heart Disease,90108.44,B-207,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1480,Swati Banerjee,22,Female,Dr. Sunita Verma,Oncology,2026-06-30,2026-07-15,Cancer,124240.59,B-197,15,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1643,Rahul Pandey,31,Male,Dr. Rajesh Kulkarni,Cardiology,2026-06-30,2026-07-03,Hypertension,38595.9,B-164,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1652,Saanvi Iyer,33,Female,Dr. Ritu Agarwal,Gynecology,2026-06-30,2026-07-04,Hypertension,32172.07,B-129,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1750,Anil Reddy,41,Male,Dr. Arvind Menon,Cardiology,2026-06-30,2026-07-03,Hypertension,24354.16,B-130,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1010,Karan Chatterjee,45,Male,Dr. Sandeep Malhotra,Orthopedics,2026-07-01,2026-07-09,Arthritis,76320.85,B-178,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1351,Atharva Singh,73,Male,Dr. Siddharth Banerjee,Oncology,2026-07-01,2026-07-09,Pneumonia,64534.16,B-149,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1118,Siddharth Agarwal,37,Male,Dr. Siddharth Banerjee,Oncology,2026-07-02,2026-07-18,Cancer,244719.53,B-193,16,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1518,Harsh Pandey,18,Male,Dr. Sandeep Malhotra,Orthopedics,2026-07-02,2026-07-09,Arthritis,70536.45,B-155,7,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1672,Swati Tiwari,30,Female,Dr. Pooja Deshpande,Gynecology,2026-07-02,2026-07-05,Diabetes,21779.82,B-105,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1821,Kabir Pandey,38,Male,Dr. Aditi Kapoor,Dermatology,2026-07-02,2026-07-04,Eczema,8908.33,B-199,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1018,Navya Yadav,54,Female,Dr. Ritu Agarwal,Gynecology,2026-07-03,2026-07-07,Diabetes,39168.39,B-152,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1409,Navya Menon,62,Female,Dr. Suresh Gupta,General Medicine,2026-07-03,2026-07-10,Diabetes,45618.55,B-154,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1509,Kavya Pandey,46,Female,Dr. Anil Sharma,General Medicine,2026-07-03,2026-07-09,Diabetes,36993.24,B-176,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1804,Manoj Deshmukh,80,Male,Dr. Nandini Rao,Neurology,2026-07-04,2026-07-09,Hypertension,30793.45,B-149,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1364,Manoj Kumar,21,Male,Dr. Arvind Menon,Cardiology,2026-07-05,2026-07-09,Hypertension,37395.18,B-215,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1894,Pranav Kapoor,21,Male,Dr. Arvind Menon,Cardiology,2026-07-06,2026-07-12,Hypertension,42851.14,B-146,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1099,Aadhya Reddy,69,Female,Dr. Suresh Gupta,General Medicine,2026-07-07,2026-07-09,Hypertension,31620.86,B-116,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1262,Geeta Sinha,32,Female,Dr. Sandeep Malhotra,Orthopedics,2026-07-07,2026-07-10,Arthritis,54009.56,B-213,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1264,Ishita Bhat,32,Female,Dr. Anil Sharma,General Medicine,2026-07-07,2026-07-12,Pneumonia,57460.71,B-140,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1586,Ayaan Gupta,83,Male,Dr. Meenakshi Iyer,Cardiology,2026-07-07,2026-07-18,Heart Disease,147610.46,B-144,11,56+ Senior,4,10+ days,4,Discharged
+PAT-1128,Anika Joshi,45,Female,Dr. Nandini Rao,Neurology,2026-07-08,2026-07-10,Migraine,15695.03,B-212,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1144,Tanvi Patel,42,Female,Dr. Kavita Joshi,Orthopedics,2026-07-08,2026-07-13,Arthritis,47845.85,B-153,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1845,Priya Menon,40,Female,Dr. Aditi Kapoor,Dermatology,2026-07-08,2026-07-12,Asthma,19011.42,B-106,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1077,Saanvi Chauhan,18,Female,Dr. Rajesh Kulkarni,Cardiology,2026-07-09,2026-07-14,Hypertension,46027.21,B-210,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1211,Reyansh Mishra,43,Male,Dr. Vikram Deshmukh,Neurology,2026-07-09,2026-07-12,Hypertension,30749.11,B-170,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1509,Kavya Pandey,46,Female,Dr. Sandeep Malhotra,Orthopedics,2026-07-09,2026-07-14,Arthritis,48369.28,B-203,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1558,Kabir Yadav,24,Male,Dr. Anil Sharma,General Medicine,2026-07-09,2026-07-12,Diabetes,37803.16,B-104,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1648,Swati Kumar,55,Female,Dr. Nandini Rao,Neurology,2026-07-09,2026-07-17,Heart Disease,87215.99,B-110,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1684,Rohan Jain,23,Male,Dr. Arvind Menon,Cardiology,2026-07-09,2026-07-12,Hypertension,24782.77,B-204,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1687,Vivaan Reddy,59,Male,Dr. Priya Nair,General Medicine,2026-07-09,2026-07-14,Pneumonia,31048.64,B-125,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1160,Pooja Das,79,Female,Dr. Vikram Deshmukh,Neurology,2026-07-10,2026-07-13,Migraine,19257.97,B-120,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1736,Suresh Pillai,66,Male,Dr. Nandini Rao,Neurology,2026-07-10,2026-07-13,Migraine,22142.9,B-123,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1266,Anita Malhotra,55,Female,Dr. Arvind Menon,Cardiology,2026-07-11,2026-07-20,Heart Disease,135699.04,B-126,9,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1381,Swati Sharma,61,Female,Dr. Ritu Agarwal,Gynecology,2026-07-11,2026-07-15,Diabetes,30469.44,B-162,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1553,Vivaan Joshi,40,Male,Dr. Siddharth Banerjee,Oncology,2026-07-11,2026-07-24,Cancer,79160.26,B-152,13,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1636,Meera Banerjee,15,Female,Dr. Sneha Chatterjee,Pediatrics,2026-07-12,2026-07-15,Asthma,22473.26,B-190,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1796,Diya Singh,56,Female,Dr. Arvind Menon,Cardiology,2026-07-12,2026-07-16,Hypertension,21143.13,B-185,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1086,Rohan Nair,12,Male,Dr. Sneha Chatterjee,Pediatrics,2026-07-14,2026-07-20,Pneumonia,38651.19,B-128,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1513,Swati Mehta,21,Female,Dr. Priya Nair,General Medicine,2026-07-14,2026-07-17,Diabetes,14700.3,B-178,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1738,Rakesh Chatterjee,85,Male,Dr. Meenakshi Iyer,Cardiology,2026-07-14,2026-07-20,Hypertension,26473.01,B-180,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1799,Sunita Deshmukh,27,Female,Dr. Sandeep Malhotra,Orthopedics,2026-07-14,2026-07-22,Arthritis,31113.65,B-119,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1031,Saanvi Kulkarni,38,Female,Dr. Sunita Verma,Oncology,2026-07-15,2026-07-29,Cancer,156517.42,B-194,14,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1074,Myra Chatterjee,83,Female,Dr. Pooja Deshpande,Gynecology,2026-07-15,2026-07-17,Hypertension,18385.75,B-151,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1325,Shruti Agarwal,27,Female,Dr. Sunita Verma,Oncology,2026-07-15,2026-07-25,Cancer,105200.13,B-195,10,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1429,Tanvi Pandey,11,Female,Dr. Rohit Tiwari,Pediatrics,2026-07-15,2026-07-19,Asthma,22624.13,B-197,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1443,Sneha Mehta,82,Female,Dr. Vikram Deshmukh,Neurology,2026-07-15,2026-07-16,Migraine,17893.6,B-132,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1580,Pooja Pandey,30,Female,Dr. Pooja Deshpande,Gynecology,2026-07-15,2026-07-19,Hypertension,35153.45,B-178,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1611,Sneha Bhat,9,Female,Dr. Sneha Chatterjee,Pediatrics,2026-07-15,2026-07-21,Pneumonia,31678.83,B-181,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1702,Rahul Singh,56,Male,Dr. Anil Sharma,General Medicine,2026-07-15,2026-07-18,Diabetes,39247.8,B-144,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1705,Meera Das,21,Female,Dr. Pooja Deshpande,Gynecology,2026-07-15,2026-07-18,Hypertension,35706.91,B-140,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1473,Pari Jain,46,Female,Dr. Pooja Deshpande,Gynecology,2026-07-17,2026-07-22,Diabetes,20941.97,B-106,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1570,Suresh Verma,63,Male,Dr. Siddharth Banerjee,Oncology,2026-07-17,2026-07-27,Cancer,182763.14,B-115,10,56+ Senior,4,6-10 days,3,Discharged
+PAT-1614,Ira Jain,58,Female,Dr. Siddharth Banerjee,Oncology,2026-07-17,2026-07-20,Pneumonia,62778.93,B-213,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1839,Aditya Kumar,39,Male,Dr. Rajesh Kulkarni,Cardiology,2026-07-18,2026-07-23,Hypertension,28496.91,B-126,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1380,Rekha Jain,16,Female,Dr. Sandeep Malhotra,Orthopedics,2026-07-19,2026-07-28,Fracture Care,88024.61,B-173,9,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1451,Anika Sinha,87,Female,Dr. Meenakshi Iyer,Cardiology,2026-07-19,2026-07-31,Heart Disease,134167.91,B-200,12,56+ Senior,4,10+ days,4,Discharged
+PAT-1777,Aarohi Menon,77,Female,Dr. Nandini Rao,Neurology,2026-07-19,2026-07-20,Migraine,14690.7,B-162,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1045,Anil Mehta,2,Male,Dr. Rohit Tiwari,Pediatrics,2026-07-20,2026-07-24,Pneumonia,44964.62,B-136,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1720,Ishaan Agarwal,44,Male,Dr. Priya Nair,General Medicine,2026-07-20,2026-07-24,Hypertension,17862.67,B-113,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1389,Suresh Singh,17,Male,Dr. Sneha Chatterjee,Pediatrics,2026-07-21,2026-07-24,Asthma,26042.83,B-154,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1611,Sneha Bhat,9,Female,Dr. Sneha Chatterjee,Pediatrics,2026-07-21,2026-07-26,Asthma,19844.05,B-187,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1428,Rekha Malhotra,37,Female,Dr. Ritu Agarwal,Gynecology,2026-07-23,2026-07-27,Diabetes,21183.64,B-181,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1755,Pranav Kapoor,48,Male,Dr. Anil Sharma,General Medicine,2026-07-23,2026-07-28,Hypertension,23309.54,B-220,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1128,Anika Joshi,45,Female,Dr. Suresh Gupta,General Medicine,2026-07-24,2026-07-25,Hypertension,20110.4,B-214,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1276,Navya Verma,49,Female,Dr. Priya Nair,General Medicine,2026-07-24,2026-07-31,Diabetes,44502.17,B-143,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1154,Varun Pandey,51,Male,Dr. Sunita Verma,Oncology,2026-07-25,2026-07-31,Pneumonia,62331.7,B-146,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1752,Ayaan Kulkarni,24,Male,Dr. Rajesh Kulkarni,Cardiology,2026-07-25,2026-08-04,Heart Disease,144322.33,B-193,10,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1871,Nisha Reddy,12,Female,Dr. Sneha Chatterjee,Pediatrics,2026-07-25,2026-07-29,Pneumonia,28887.14,B-121,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1624,Pari Menon,23,Female,Dr. Kavita Joshi,Orthopedics,2026-07-26,2026-07-31,Arthritis,22253.79,B-151,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1086,Rohan Nair,12,Male,Dr. Rohit Tiwari,Pediatrics,2026-07-27,2026-07-29,Asthma,25788.01,B-159,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1452,Aditi Pandey,49,Female,Dr. Ritu Agarwal,Gynecology,2026-07-27,2026-07-29,Hypertension,34093.16,B-207,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1910,Manoj Verma,56,Male,Dr. Kavita Joshi,Orthopedics,2026-07-27,2026-08-04,Arthritis,27139.24,B-103,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1118,Siddharth Agarwal,37,Male,Dr. Karan Bhat,Dermatology,2026-07-28,2026-07-31,Asthma,24844.54,B-163,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1150,Pranav Jain,23,Male,Dr. Anil Sharma,General Medicine,2026-07-28,2026-08-03,Pneumonia,49324.5,B-212,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1474,Reyansh Sharma,37,Male,Dr. Sunita Verma,Oncology,2026-07-28,2026-08-11,Cancer,142714.26,B-216,14,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1082,Shaurya Kapoor,9,Male,Dr. Rohit Tiwari,Pediatrics,2026-07-29,2026-08-01,Pneumonia,28054.23,B-167,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1323,Pranav Joshi,20,Male,Dr. Sandeep Malhotra,Orthopedics,2026-07-29,2026-08-01,Fracture Care,42210.45,B-106,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1537,Ayaan Gupta,2,Male,Dr. Rohit Tiwari,Pediatrics,2026-07-29,2026-08-02,Asthma,24708.28,B-177,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1862,Nisha Tiwari,33,Female,Dr. Meenakshi Iyer,Cardiology,2026-07-29,2026-08-02,Heart Disease,91660.39,B-150,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1079,Aarohi Pillai,50,Female,Dr. Ritu Agarwal,Gynecology,2026-07-30,2026-08-02,Hypertension,23144.61,B-199,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1323,Pranav Joshi,20,Male,Dr. Sandeep Malhotra,Orthopedics,2026-07-30,2026-08-03,Arthritis,57362.35,B-122,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1469,Sneha Jain,11,Female,Dr. Sneha Chatterjee,Pediatrics,2026-07-30,2026-08-06,Pneumonia,32142.69,B-101,7,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1676,Ayaan Nair,59,Male,Dr. Aditi Kapoor,Dermatology,2026-07-30,2026-08-01,Eczema,20468.75,B-206,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1862,Nisha Tiwari,33,Female,Dr. Anil Sharma,General Medicine,2026-07-30,2026-08-04,Hypertension,29291.98,B-176,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1315,Ira Iyer,42,Female,Dr. Anil Sharma,General Medicine,2026-07-31,2026-08-05,Diabetes,21198.67,B-154,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1420,Arjun Sinha,6,Male,Dr. Sneha Chatterjee,Pediatrics,2026-07-31,2026-08-06,Pneumonia,35942.41,B-124,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1686,Anil Sinha,36,Male,Dr. Siddharth Banerjee,Oncology,2026-07-31,2026-08-12,Cancer,223233.04,B-208,12,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1878,Deepak Banerjee,69,Male,Dr. Priya Nair,General Medicine,2026-07-31,2026-08-03,Diabetes,25168.97,B-155,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1529,Meera Chauhan,44,Female,Dr. Priya Nair,General Medicine,2026-08-01,2026-08-06,Diabetes,19597.36,B-147,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1357,Manoj Agarwal,70,Male,Dr. Kavita Joshi,Orthopedics,2026-08-02,2026-08-07,Fracture Care,76484.16,B-210,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1471,Manoj Banerjee,29,Male,Dr. Arvind Menon,Cardiology,2026-08-02,2026-08-10,Heart Disease,135438.8,B-177,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1044,Ayaan Patel,40,Male,Dr. Sunita Verma,Oncology,2026-08-03,2026-08-18,Cancer,233869.79,B-111,15,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1337,Manoj Nair,56,Male,Dr. Suresh Gupta,General Medicine,2026-08-03,2026-08-09,Diabetes,15572.07,B-129,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1713,Meera Tiwari,58,Female,Dr. Ritu Agarwal,Gynecology,2026-08-03,2026-08-05,Anemia Care,22459.06,B-199,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1005,Siddharth Menon,52,Male,Dr. Suresh Gupta,General Medicine,2026-08-04,2026-08-07,Diabetes,20387.01,B-180,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1508,Krishna Kumar,23,Male,Dr. Arvind Menon,Cardiology,2026-08-04,2026-08-08,Heart Disease,108910.01,B-166,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1785,Pranav Mehta,58,Male,Dr. Kavita Joshi,Orthopedics,2026-08-04,2026-08-09,Arthritis,80031.46,B-154,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1584,Vikram Sinha,43,Male,Dr. Suresh Gupta,General Medicine,2026-08-05,2026-08-14,Pneumonia,62068.22,B-193,9,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1776,Ananya Patel,21,Female,Dr. Ritu Agarwal,Gynecology,2026-08-05,2026-08-06,Anemia Care,21805.8,B-203,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1020,Ayaan Jain,11,Male,Dr. Sneha Chatterjee,Pediatrics,2026-08-06,2026-08-09,Asthma,21856.17,B-145,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1082,Shaurya Kapoor,9,Male,Dr. Rohit Tiwari,Pediatrics,2026-08-06,2026-08-11,Asthma,32007.57,B-130,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1209,Pranav Kumar,87,Male,Dr. Karan Bhat,Dermatology,2026-08-06,2026-08-09,Eczema,9796.05,B-164,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1363,Nikhil Deshmukh,80,Male,Dr. Nandini Rao,Neurology,2026-08-06,2026-08-13,Heart Disease,89764.89,B-106,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1803,Ishita Kapoor,62,Female,Dr. Vikram Deshmukh,Neurology,2026-08-07,2026-08-12,Hypertension,44657.05,B-103,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1822,Vivaan Singh,3,Male,Dr. Rohit Tiwari,Pediatrics,2026-08-07,2026-08-11,Asthma,18050.72,B-160,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1102,Kabir Chauhan,50,Male,Dr. Priya Nair,General Medicine,2026-08-08,2026-08-12,Pneumonia,23002.86,B-155,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1038,Karan Banerjee,85,Male,Dr. Anil Sharma,General Medicine,2026-08-09,2026-08-11,Hypertension,22251.05,B-118,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1041,Harsh Tiwari,57,Male,Dr. Nandini Rao,Neurology,2026-08-09,2026-08-14,Heart Disease,101107.85,B-160,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1189,Deepak Gupta,20,Male,Dr. Rajesh Kulkarni,Cardiology,2026-08-09,2026-08-17,Heart Disease,115723.22,B-208,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1579,Navya Bhat,36,Female,Dr. Siddharth Banerjee,Oncology,2026-08-09,2026-08-20,Cancer,178850.28,B-135,11,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1628,Vihaan Kapoor,29,Male,Dr. Suresh Gupta,General Medicine,2026-08-09,2026-08-13,Hypertension,34687.52,B-172,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1686,Anil Sinha,36,Male,Dr. Kavita Joshi,Orthopedics,2026-08-09,2026-08-16,Arthritis,39842.55,B-115,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1830,Arjun Kapoor,47,Male,Dr. Rajesh Kulkarni,Cardiology,2026-08-09,2026-08-15,Hypertension,39299.04,B-147,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1074,Myra Chatterjee,83,Female,Dr. Meenakshi Iyer,Cardiology,2026-08-10,2026-08-17,Heart Disease,115596.43,B-163,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1208,Rahul Patel,24,Male,Dr. Karan Bhat,Dermatology,2026-08-10,2026-08-14,Asthma,13039.2,B-176,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1259,Geeta Das,21,Female,Dr. Rajesh Kulkarni,Cardiology,2026-08-10,2026-08-16,Hypertension,27153.89,B-160,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1605,Aditya Singh,40,Male,Dr. Sandeep Malhotra,Orthopedics,2026-08-10,2026-08-15,Arthritis,25533.61,B-139,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1654,Myra Banerjee,57,Female,Dr. Siddharth Banerjee,Oncology,2026-08-10,2026-08-19,Cancer,123713.83,B-199,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1854,Divya Mishra,87,Female,Dr. Vikram Deshmukh,Neurology,2026-08-10,2026-08-16,Heart Disease,79933.74,B-141,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1036,Sakshi Jain,68,Female,Dr. Anil Sharma,General Medicine,2026-08-11,2026-08-14,Hypertension,32038.1,B-160,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1009,Atharva Sinha,35,Male,Dr. Suresh Gupta,General Medicine,2026-08-12,2026-08-21,Pneumonia,56230.19,B-148,9,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1622,Rekha Gupta,35,Female,Dr. Nandini Rao,Neurology,2026-08-12,2026-08-20,Heart Disease,50254.65,B-143,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1275,Sunita Reddy,80,Female,Dr. Kavita Joshi,Orthopedics,2026-08-13,2026-08-21,Fracture Care,55325.55,B-187,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1359,Deepak Pillai,36,Male,Dr. Suresh Gupta,General Medicine,2026-08-13,2026-08-20,Diabetes,47003.88,B-192,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1697,Amit Das,53,Male,Dr. Aditi Kapoor,Dermatology,2026-08-13,2026-08-15,Asthma,18918.98,B-218,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1063,Karan Deshmukh,16,Male,Dr. Anil Sharma,General Medicine,2026-08-14,2026-08-19,Diabetes,29606.08,B-165,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1104,Atharva Das,11,Male,Dr. Rohit Tiwari,Pediatrics,2026-08-14,2026-08-20,Pneumonia,26453.91,B-160,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1250,Kabir Pandey,35,Male,Dr. Sandeep Malhotra,Orthopedics,2026-08-14,2026-08-17,Arthritis,33151.23,B-205,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1312,Meera Sharma,21,Female,Dr. Aditi Kapoor,Dermatology,2026-08-14,2026-08-15,Asthma,10282.14,B-201,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1844,Ishita Tiwari,74,Female,Dr. Sunita Verma,Oncology,2026-08-14,2026-08-25,Cancer,186648.9,B-166,11,56+ Senior,4,10+ days,4,Discharged
+PAT-1014,Amit Reddy,38,Male,Dr. Rajesh Kulkarni,Cardiology,2026-08-15,2026-08-18,Hypertension,31660.97,B-185,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1421,Diya Bhat,59,Female,Dr. Vikram Deshmukh,Neurology,2026-08-15,2026-08-18,Hypertension,29930.96,B-124,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1665,Saanvi Malhotra,85,Female,Dr. Kavita Joshi,Orthopedics,2026-08-15,2026-08-18,Arthritis,72502.56,B-156,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1760,Reyansh Jain,65,Male,Dr. Vikram Deshmukh,Neurology,2026-08-15,2026-08-21,Hypertension,38084.67,B-115,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1828,Meera Iyer,35,Female,Dr. Karan Bhat,Dermatology,2026-08-15,2026-08-17,Asthma,24154.31,B-206,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1314,Karan Mishra,25,Male,Dr. Rajesh Kulkarni,Cardiology,2026-08-16,2026-08-22,Hypertension,45210.14,B-127,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1318,Krishna Chatterjee,53,Male,Dr. Siddharth Banerjee,Oncology,2026-08-16,2026-09-01,Cancer,107017.12,B-101,16,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1417,Riya Kumar,64,Female,Dr. Ritu Agarwal,Gynecology,2026-08-16,2026-08-18,Diabetes,30757.28,B-113,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1666,Ishaan Sinha,75,Male,Dr. Sunita Verma,Oncology,2026-08-16,2026-08-28,Cancer,258762.72,B-194,12,56+ Senior,4,10+ days,4,Discharged
+PAT-1798,Sai Malhotra,86,Male,Dr. Meenakshi Iyer,Cardiology,2026-08-16,2026-08-21,Hypertension,30004.11,B-177,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1309,Nisha Mehta,88,Female,Dr. Nandini Rao,Neurology,2026-08-17,2026-08-18,Migraine,16872.88,B-169,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1368,Atharva Pillai,75,Male,Dr. Meenakshi Iyer,Cardiology,2026-08-17,2026-08-23,Hypertension,36971.74,B-162,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1542,Nisha Rao,59,Female,Dr. Sunita Verma,Oncology,2026-08-17,2026-09-01,Cancer,104604.31,B-187,15,56+ Senior,4,10+ days,4,Discharged
+PAT-1823,Tanvi Pillai,53,Female,Dr. Meenakshi Iyer,Cardiology,2026-08-17,2026-08-22,Hypertension,36328.01,B-123,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1011,Diya Tiwari,29,Female,Dr. Anil Sharma,General Medicine,2026-08-18,2026-08-20,Diabetes,22045.97,B-128,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1419,Rekha Yadav,67,Female,Dr. Suresh Gupta,General Medicine,2026-08-18,2026-08-21,Diabetes,38530.03,B-118,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1565,Kavya Nair,22,Female,Dr. Suresh Gupta,General Medicine,2026-08-18,2026-08-25,Pneumonia,38737.77,B-131,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1661,Myra Kapoor,42,Female,Dr. Anil Sharma,General Medicine,2026-08-18,2026-08-24,Diabetes,28228.86,B-220,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1480,Swati Banerjee,22,Female,Dr. Ritu Agarwal,Gynecology,2026-08-19,2026-08-24,Diabetes,28718.42,B-147,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1744,Rajesh Singh,57,Male,Dr. Meenakshi Iyer,Cardiology,2026-08-19,2026-08-21,Hypertension,42739.87,B-180,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1132,Priya Chauhan,57,Female,Dr. Rajesh Kulkarni,Cardiology,2026-08-20,2026-08-25,Hypertension,27251.5,B-123,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1250,Kabir Pandey,35,Male,Dr. Suresh Gupta,General Medicine,2026-08-20,2026-08-25,Pneumonia,36961.8,B-104,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1559,Priya Chatterjee,36,Female,Dr. Priya Nair,General Medicine,2026-08-20,2026-08-27,Diabetes,35050.15,B-163,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1750,Anil Reddy,41,Male,Dr. Rajesh Kulkarni,Cardiology,2026-08-20,2026-09-01,Heart Disease,112260.34,B-169,12,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1357,Manoj Agarwal,70,Male,Dr. Anil Sharma,General Medicine,2026-08-21,2026-08-26,Diabetes,44675.93,B-106,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1894,Pranav Kapoor,21,Male,Dr. Sandeep Malhotra,Orthopedics,2026-08-21,2026-08-25,Arthritis,57232.62,B-159,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1900,Siddharth Chauhan,33,Male,Dr. Arvind Menon,Cardiology,2026-08-21,2026-08-26,Heart Disease,48446.46,B-130,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1089,Swati Malhotra,22,Female,Dr. Nandini Rao,Neurology,2026-08-22,2026-08-27,Heart Disease,69172.79,B-166,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1103,Siddharth Das,18,Male,Dr. Rohit Tiwari,Pediatrics,2026-08-22,2026-08-28,Pneumonia,54588.57,B-193,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1110,Aarohi Das,55,Female,Dr. Nandini Rao,Neurology,2026-08-22,2026-08-26,Migraine,19796.18,B-120,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1654,Myra Banerjee,57,Female,Dr. Rajesh Kulkarni,Cardiology,2026-08-22,2026-08-28,Hypertension,29252.43,B-140,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1280,Diya Pillai,29,Female,Dr. Sunita Verma,Oncology,2026-08-23,2026-09-05,Cancer,186965.06,B-140,13,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1357,Manoj Agarwal,70,Male,Dr. Priya Nair,General Medicine,2026-08-23,2026-08-26,Hypertension,24593.11,B-169,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1367,Anika Tiwari,26,Female,Dr. Anil Sharma,General Medicine,2026-08-23,2026-08-28,Pneumonia,24430.97,B-218,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1480,Swati Banerjee,22,Female,Dr. Priya Nair,General Medicine,2026-08-23,2026-08-26,Pneumonia,39031.3,B-145,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1494,Sneha Menon,23,Female,Dr. Ritu Agarwal,Gynecology,2026-08-23,2026-08-26,Hypertension,29662.3,B-176,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1542,Nisha Rao,59,Female,Dr. Arvind Menon,Cardiology,2026-08-23,2026-08-29,Hypertension,24376.32,B-197,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1729,Ishita Pandey,21,Female,Dr. Vikram Deshmukh,Neurology,2026-08-23,2026-08-28,Hypertension,43290.26,B-148,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1804,Manoj Deshmukh,80,Male,Dr. Siddharth Banerjee,Oncology,2026-08-23,2026-09-01,Cancer,106366.49,B-189,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1846,Ananya Iyer,21,Female,Dr. Anil Sharma,General Medicine,2026-08-23,2026-08-30,Pneumonia,58903.12,B-157,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1127,Sunita Mehta,20,Female,Dr. Sandeep Malhotra,Orthopedics,2026-08-24,2026-09-01,Arthritis,50003.4,B-188,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1279,Kabir Joshi,20,Male,Dr. Anil Sharma,General Medicine,2026-08-24,2026-08-26,Diabetes,25132.91,B-157,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1699,Shaurya Singh,65,Male,Dr. Siddharth Banerjee,Oncology,2026-08-24,2026-08-31,Cancer,157584.75,B-209,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1403,Myra Banerjee,51,Female,Dr. Vikram Deshmukh,Neurology,2026-08-25,2026-08-30,Hypertension,37741.41,B-164,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1653,Neha Rao,13,Female,Dr. Sneha Chatterjee,Pediatrics,2026-08-25,2026-08-27,Asthma,12967.33,B-157,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1693,Vivaan Kumar,57,Male,Dr. Aditi Kapoor,Dermatology,2026-08-25,2026-08-26,Asthma,11303.93,B-114,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1263,Diya Nair,49,Female,Dr. Ritu Agarwal,Gynecology,2026-08-27,2026-08-29,Hypertension,28261.09,B-155,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1586,Ayaan Gupta,83,Male,Dr. Sunita Verma,Oncology,2026-08-27,2026-09-10,Cancer,210486.43,B-167,14,56+ Senior,4,10+ days,4,Discharged
+PAT-1671,Varun Verma,54,Male,Dr. Sunita Verma,Oncology,2026-08-27,2026-09-09,Cancer,153976.85,B-112,13,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1715,Krishna Gupta,2,Male,Dr. Sneha Chatterjee,Pediatrics,2026-08-27,2026-08-29,Asthma,23127.84,B-193,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1005,Siddharth Menon,52,Male,Dr. Vikram Deshmukh,Neurology,2026-08-28,2026-08-29,Migraine,18877.53,B-159,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1153,Vihaan Agarwal,59,Male,Dr. Anil Sharma,General Medicine,2026-08-28,2026-09-04,Diabetes,44574.58,B-139,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1221,Amit Patel,25,Male,Dr. Karan Bhat,Dermatology,2026-08-28,2026-09-01,Asthma,13062.73,B-196,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1553,Vivaan Joshi,40,Male,Dr. Sandeep Malhotra,Orthopedics,2026-08-28,2026-08-31,Fracture Care,27305.55,B-148,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1646,Atharva Deshmukh,20,Male,Dr. Anil Sharma,General Medicine,2026-08-28,2026-08-29,Hypertension,22123.21,B-114,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1688,Aadhya Reddy,66,Female,Dr. Rajesh Kulkarni,Cardiology,2026-08-28,2026-09-09,Heart Disease,75921.55,B-198,12,56+ Senior,4,10+ days,4,Discharged
+PAT-1857,Sai Gupta,67,Male,Dr. Kavita Joshi,Orthopedics,2026-08-28,2026-09-04,Arthritis,34938.12,B-119,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1160,Pooja Das,79,Female,Dr. Meenakshi Iyer,Cardiology,2026-08-29,2026-09-03,Heart Disease,70940.73,B-183,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1376,Rohan Verma,36,Male,Dr. Arvind Menon,Cardiology,2026-08-29,2026-09-01,Hypertension,36498.87,B-205,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1724,Sai Banerjee,77,Male,Dr. Sandeep Malhotra,Orthopedics,2026-08-29,2026-09-03,Arthritis,78329.3,B-137,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1829,Pooja Joshi,23,Female,Dr. Nandini Rao,Neurology,2026-08-29,2026-09-01,Migraine,21601.82,B-203,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1428,Rekha Malhotra,37,Female,Dr. Pooja Deshpande,Gynecology,2026-08-30,2026-09-03,Hypertension,24817.87,B-121,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1009,Atharva Sinha,35,Male,Dr. Priya Nair,General Medicine,2026-08-31,2026-09-09,Pneumonia,59834.63,B-159,9,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1678,Anil Menon,25,Male,Dr. Karan Bhat,Dermatology,2026-08-31,2026-09-03,Eczema,16338.59,B-194,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1685,Tanvi Kulkarni,40,Female,Dr. Priya Nair,General Medicine,2026-08-31,2026-09-02,Diabetes,30419.83,B-176,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1777,Aarohi Menon,77,Female,Dr. Pooja Deshpande,Gynecology,2026-08-31,2026-09-02,Diabetes,34232.88,B-216,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1235,Ishita Pillai,73,Female,Dr. Ritu Agarwal,Gynecology,2026-09-01,2026-09-02,Anemia Care,28140.04,B-186,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1140,Aditya Menon,44,Male,Dr. Priya Nair,General Medicine,2026-09-02,2026-09-03,Hypertension,12934.97,B-120,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1293,Rekha Yadav,45,Female,Dr. Sandeep Malhotra,Orthopedics,2026-09-02,2026-09-04,Arthritis,63204.37,B-205,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1556,Aditi Sharma,22,Female,Dr. Pooja Deshpande,Gynecology,2026-09-02,2026-09-05,Hypertension,30537.43,B-138,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1564,Krishna Tiwari,79,Male,Dr. Aditi Kapoor,Dermatology,2026-09-02,2026-09-05,Asthma,17131.88,B-126,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1658,Neha Pillai,42,Female,Dr. Priya Nair,General Medicine,2026-09-02,2026-09-09,Diabetes,45558.99,B-158,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1676,Ayaan Nair,59,Male,Dr. Anil Sharma,General Medicine,2026-09-02,2026-09-06,Pneumonia,27166.57,B-137,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1685,Tanvi Kulkarni,40,Female,Dr. Arvind Menon,Cardiology,2026-09-02,2026-09-07,Hypertension,27415.39,B-154,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1856,Pari Kapoor,79,Female,Dr. Pooja Deshpande,Gynecology,2026-09-02,2026-09-04,Diabetes,36154.65,B-186,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1115,Anika Bhat,19,Female,Dr. Anil Sharma,General Medicine,2026-09-03,2026-09-09,Pneumonia,55138.4,B-154,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1385,Diya Reddy,76,Female,Dr. Sunita Verma,Oncology,2026-09-03,2026-09-11,Cancer,152480.63,B-173,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1570,Suresh Verma,63,Male,Dr. Siddharth Banerjee,Oncology,2026-09-03,2026-09-19,Cancer,171491.63,B-150,16,56+ Senior,4,10+ days,4,Discharged
+PAT-1894,Pranav Kapoor,21,Male,Dr. Arvind Menon,Cardiology,2026-09-03,2026-09-11,Heart Disease,82851.84,B-106,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1016,Rekha Yadav,47,Female,Dr. Vikram Deshmukh,Neurology,2026-09-04,2026-09-13,Heart Disease,78771.38,B-114,9,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1433,Gaurav Reddy,35,Male,Dr. Siddharth Banerjee,Oncology,2026-09-04,2026-09-15,Cancer,222197.6,B-174,11,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1640,Shaurya Tiwari,38,Male,Dr. Siddharth Banerjee,Oncology,2026-09-04,2026-09-09,Cancer,171802.8,B-199,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1836,Varun Gupta,14,Male,Dr. Rohit Tiwari,Pediatrics,2026-09-05,2026-09-07,Asthma,19502.47,B-103,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1323,Pranav Joshi,20,Male,Dr. Priya Nair,General Medicine,2026-09-06,2026-09-10,Diabetes,40509.62,B-188,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1731,Ayaan Malhotra,31,Male,Dr. Kavita Joshi,Orthopedics,2026-09-06,2026-09-10,Arthritis,77447.72,B-182,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1762,Nikhil Kulkarni,21,Male,Dr. Sandeep Malhotra,Orthopedics,2026-09-06,2026-09-14,Arthritis,70816.83,B-154,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1406,Saanvi Patel,35,Female,Dr. Siddharth Banerjee,Oncology,2026-09-07,2026-09-18,Cancer,151298.24,B-198,11,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1699,Shaurya Singh,65,Male,Dr. Karan Bhat,Dermatology,2026-09-07,2026-09-10,Eczema,11684.29,B-204,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1412,Ananya Nair,12,Female,Dr. Sneha Chatterjee,Pediatrics,2026-09-08,2026-09-11,Asthma,13813.0,B-139,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1709,Kavya Menon,8,Female,Dr. Rohit Tiwari,Pediatrics,2026-09-08,2026-09-13,Pneumonia,22501.75,B-200,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1766,Reyansh Jain,41,Male,Dr. Suresh Gupta,General Medicine,2026-09-08,2026-09-15,Diabetes,44308.75,B-137,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1486,Ishaan Verma,30,Male,Dr. Sandeep Malhotra,Orthopedics,2026-09-09,2026-09-15,Fracture Care,81665.31,B-138,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1588,Sakshi Tiwari,31,Female,Dr. Aditi Kapoor,Dermatology,2026-09-10,2026-09-11,Eczema,11990.42,B-210,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1649,Atharva Singh,80,Male,Dr. Anil Sharma,General Medicine,2026-09-10,2026-09-12,Diabetes,24911.33,B-124,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1652,Saanvi Iyer,33,Female,Dr. Suresh Gupta,General Medicine,2026-09-10,2026-09-14,Hypertension,19908.06,B-194,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1898,Aadhya Chauhan,44,Female,Dr. Priya Nair,General Medicine,2026-09-10,2026-09-12,Diabetes,25953.19,B-209,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1132,Priya Chauhan,57,Female,Dr. Kavita Joshi,Orthopedics,2026-09-11,2026-09-17,Fracture Care,78373.39,B-209,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1194,Rohan Reddy,41,Male,Dr. Anil Sharma,General Medicine,2026-09-11,2026-09-12,Hypertension,28186.15,B-169,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1197,Pooja Reddy,35,Female,Dr. Anil Sharma,General Medicine,2026-09-11,2026-09-15,Diabetes,14782.69,B-157,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1494,Sneha Menon,23,Female,Dr. Sunita Verma,Oncology,2026-09-11,2026-09-17,Pneumonia,63090.52,B-130,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1868,Ayaan Joshi,50,Male,Dr. Suresh Gupta,General Medicine,2026-09-11,2026-09-13,Diabetes,21173.57,B-176,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1374,Sakshi Mishra,25,Female,Dr. Aditi Kapoor,Dermatology,2026-09-12,2026-09-13,Eczema,7485.1,B-114,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1670,Manoj Nair,59,Male,Dr. Sunita Verma,Oncology,2026-09-12,2026-09-22,Cancer,164037.7,B-150,10,56+ Senior,4,6-10 days,3,Discharged
+PAT-1210,Nikhil Sinha,37,Male,Dr. Aditi Kapoor,Dermatology,2026-09-13,2026-09-15,Asthma,24129.31,B-142,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1007,Siddharth Das,33,Male,Dr. Meenakshi Iyer,Cardiology,2026-09-14,2026-09-20,Hypertension,20515.51,B-211,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1387,Ishaan Das,12,Male,Dr. Sneha Chatterjee,Pediatrics,2026-09-14,2026-09-21,Pneumonia,39701.68,B-118,7,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1241,Meera Das,27,Female,Dr. Aditi Kapoor,Dermatology,2026-09-15,2026-09-17,Eczema,17477.99,B-162,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1379,Komal Nair,10,Female,Dr. Rohit Tiwari,Pediatrics,2026-09-16,2026-09-18,Asthma,14268.13,B-167,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1250,Kabir Pandey,35,Male,Dr. Sunita Verma,Oncology,2026-09-17,2026-09-27,Cancer,228488.8,B-138,10,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1423,Sakshi Kulkarni,83,Female,Dr. Pooja Deshpande,Gynecology,2026-09-17,2026-09-22,Hypertension,31358.1,B-120,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1872,Kavya Pillai,3,Female,Dr. Rohit Tiwari,Pediatrics,2026-09-17,2026-09-22,Asthma,21169.92,B-149,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1160,Pooja Das,79,Female,Dr. Siddharth Banerjee,Oncology,2026-09-18,2026-09-29,Cancer,127804.1,B-126,11,56+ Senior,4,10+ days,4,Discharged
+PAT-1249,Aarohi Kumar,64,Female,Dr. Kavita Joshi,Orthopedics,2026-09-18,2026-09-26,Fracture Care,40424.45,B-132,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1565,Kavya Nair,22,Female,Dr. Rajesh Kulkarni,Cardiology,2026-09-18,2026-09-22,Heart Disease,89085.82,B-220,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1077,Saanvi Chauhan,18,Female,Dr. Rohit Tiwari,Pediatrics,2026-09-20,2026-09-22,Asthma,17008.64,B-131,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1087,Rakesh Singh,22,Male,Dr. Rajesh Kulkarni,Cardiology,2026-09-20,2026-09-28,Heart Disease,107195.48,B-110,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1291,Pooja Menon,62,Female,Dr. Nandini Rao,Neurology,2026-09-20,2026-09-22,Hypertension,41293.8,B-135,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1437,Deepak Kulkarni,47,Male,Dr. Sunita Verma,Oncology,2026-09-20,2026-10-01,Cancer,200230.17,B-131,11,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1609,Arjun Joshi,26,Male,Dr. Nandini Rao,Neurology,2026-09-20,2026-09-23,Heart Disease,67629.21,B-150,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1648,Swati Kumar,55,Female,Dr. Sandeep Malhotra,Orthopedics,2026-09-20,2026-09-22,Arthritis,55124.56,B-183,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1753,Rekha Jain,51,Female,Dr. Vikram Deshmukh,Neurology,2026-09-20,2026-09-22,Migraine,21735.65,B-196,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1464,Riya Verma,5,Female,Dr. Sneha Chatterjee,Pediatrics,2026-09-21,2026-09-23,Asthma,17271.49,B-107,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1469,Sneha Jain,11,Female,Dr. Rohit Tiwari,Pediatrics,2026-09-21,2026-09-25,Asthma,15681.29,B-165,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1570,Suresh Verma,63,Male,Dr. Vikram Deshmukh,Neurology,2026-09-21,2026-09-30,Heart Disease,93408.18,B-179,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1135,Shruti Malhotra,58,Female,Dr. Priya Nair,General Medicine,2026-09-22,2026-09-26,Diabetes,26647.22,B-163,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1204,Sunita Jain,32,Female,Dr. Ritu Agarwal,Gynecology,2026-09-22,2026-09-26,Anemia Care,22624.87,B-200,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1528,Pranav Menon,81,Male,Dr. Nandini Rao,Neurology,2026-09-22,2026-09-26,Migraine,21721.31,B-178,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1538,Swati Pillai,46,Female,Dr. Pooja Deshpande,Gynecology,2026-09-22,2026-09-27,Diabetes,33377.53,B-219,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1713,Meera Tiwari,58,Female,Dr. Priya Nair,General Medicine,2026-09-23,2026-09-30,Pneumonia,50580.44,B-164,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1852,Navya Malhotra,41,Female,Dr. Ritu Agarwal,Gynecology,2026-09-23,2026-09-27,Hypertension,19641.85,B-184,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1854,Divya Mishra,87,Female,Dr. Kavita Joshi,Orthopedics,2026-09-23,2026-09-28,Arthritis,65513.34,B-151,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1532,Riya Nair,49,Female,Dr. Karan Bhat,Dermatology,2026-09-24,2026-09-28,Asthma,22899.33,B-194,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1038,Karan Banerjee,85,Male,Dr. Anil Sharma,General Medicine,2026-09-25,2026-09-29,Diabetes,40693.09,B-181,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1178,Krishna Verma,78,Male,Dr. Suresh Gupta,General Medicine,2026-09-25,2026-09-30,Diabetes,27915.45,B-195,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1535,Meera Nair,30,Female,Dr. Rajesh Kulkarni,Cardiology,2026-09-25,2026-09-29,Hypertension,49169.87,B-105,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1596,Divya Deshmukh,9,Female,Dr. Sneha Chatterjee,Pediatrics,2026-09-25,2026-10-01,Pneumonia,29327.23,B-117,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1699,Shaurya Singh,65,Male,Dr. Sandeep Malhotra,Orthopedics,2026-09-25,2026-09-30,Arthritis,69182.27,B-202,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1133,Amit Chauhan,52,Male,Dr. Karan Bhat,Dermatology,2026-09-26,2026-09-29,Eczema,23376.05,B-179,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1177,Myra Kulkarni,18,Female,Dr. Anil Sharma,General Medicine,2026-09-26,2026-09-29,Diabetes,37244.03,B-152,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1197,Pooja Reddy,35,Female,Dr. Pooja Deshpande,Gynecology,2026-09-26,2026-10-01,Hypertension,29357.01,B-187,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1261,Krishna Yadav,76,Male,Dr. Priya Nair,General Medicine,2026-09-26,2026-09-30,Pneumonia,54972.93,B-206,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1125,Karan Sinha,35,Male,Dr. Meenakshi Iyer,Cardiology,2026-09-27,2026-10-01,Heart Disease,133877.31,B-183,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1422,Anita Singh,54,Female,Dr. Arvind Menon,Cardiology,2026-09-27,2026-10-03,Heart Disease,87651.9,B-178,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1768,Aditya Gupta,75,Male,Dr. Meenakshi Iyer,Cardiology,2026-09-27,2026-10-08,Heart Disease,123039.49,B-196,11,56+ Senior,4,10+ days,4,Discharged
+PAT-1833,Shruti Pillai,76,Female,Dr. Karan Bhat,Dermatology,2026-09-27,2026-09-28,Eczema,12451.48,B-206,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1033,Suresh Yadav,10,Male,Dr. Rohit Tiwari,Pediatrics,2026-09-28,2026-10-01,Asthma,15430.21,B-213,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1247,Aditya Chatterjee,79,Male,Dr. Vikram Deshmukh,Neurology,2026-09-28,2026-09-29,Migraine,21387.85,B-215,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1266,Anita Malhotra,55,Female,Dr. Sandeep Malhotra,Orthopedics,2026-09-28,2026-10-06,Arthritis,34999.84,B-158,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1677,Pranav Jain,53,Male,Dr. Arvind Menon,Cardiology,2026-09-28,2026-10-05,Heart Disease,113221.61,B-117,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1743,Arjun Sharma,61,Male,Dr. Suresh Gupta,General Medicine,2026-09-28,2026-10-02,Diabetes,20483.63,B-186,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1463,Shruti Singh,49,Female,Dr. Meenakshi Iyer,Cardiology,2026-09-29,2026-10-05,Heart Disease,115879.49,B-164,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1842,Saanvi Das,28,Female,Dr. Siddharth Banerjee,Oncology,2026-09-29,2026-10-08,Cancer,181161.84,B-213,9,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1847,Ananya Kumar,71,Female,Dr. Karan Bhat,Dermatology,2026-09-29,2026-10-03,Asthma,15927.0,B-138,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1023,Pari Joshi,18,Female,Dr. Suresh Gupta,General Medicine,2026-09-30,2026-10-02,Hypertension,18191.84,B-164,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1080,Navya Chauhan,62,Female,Dr. Priya Nair,General Medicine,2026-09-30,2026-10-03,Hypertension,15683.49,B-183,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1270,Aditi Agarwal,25,Female,Dr. Pooja Deshpande,Gynecology,2026-09-30,2026-10-04,Hypertension,28759.29,B-152,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1816,Rajesh Chauhan,71,Male,Dr. Karan Bhat,Dermatology,2026-09-30,2026-10-03,Eczema,7994.04,B-147,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1256,Deepak Reddy,81,Male,Dr. Suresh Gupta,General Medicine,2026-10-01,2026-10-04,Pneumonia,45222.72,B-113,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1685,Tanvi Kulkarni,40,Female,Dr. Ritu Agarwal,Gynecology,2026-10-01,2026-10-05,Anemia Care,14079.47,B-116,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1751,Diya Pandey,37,Female,Dr. Vikram Deshmukh,Neurology,2026-10-01,2026-10-05,Migraine,15972.4,B-141,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1832,Rajesh Verma,87,Male,Dr. Karan Bhat,Dermatology,2026-10-01,2026-10-03,Eczema,15884.88,B-122,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1241,Meera Das,27,Female,Dr. Meenakshi Iyer,Cardiology,2026-10-02,2026-10-14,Heart Disease,86055.6,B-192,12,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1504,Komal Kulkarni,43,Female,Dr. Anil Sharma,General Medicine,2026-10-02,2026-10-05,Diabetes,38178.69,B-181,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1580,Pooja Pandey,30,Female,Dr. Suresh Gupta,General Medicine,2026-10-03,2026-10-08,Pneumonia,44665.12,B-214,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1220,Harsh Rao,45,Male,Dr. Meenakshi Iyer,Cardiology,2026-10-04,2026-10-14,Heart Disease,85375.55,B-194,10,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1608,Anil Mishra,25,Male,Dr. Kavita Joshi,Orthopedics,2026-10-04,2026-10-12,Arthritis,73932.46,B-169,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1296,Priya Rao,38,Female,Dr. Sandeep Malhotra,Orthopedics,2026-10-05,2026-10-11,Arthritis,69238.44,B-183,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1489,Pari Reddy,55,Female,Dr. Nandini Rao,Neurology,2026-10-05,2026-10-08,Migraine,22320.86,B-126,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1123,Divya Chauhan,44,Female,Dr. Vikram Deshmukh,Neurology,2026-10-06,2026-10-09,Migraine,25323.64,B-206,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1255,Deepak Gupta,56,Male,Dr. Suresh Gupta,General Medicine,2026-10-06,2026-10-09,Hypertension,29209.52,B-170,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1370,Myra Jain,28,Female,Dr. Sunita Verma,Oncology,2026-10-06,2026-10-16,Cancer,182160.45,B-168,10,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1508,Krishna Kumar,23,Male,Dr. Sandeep Malhotra,Orthopedics,2026-10-07,2026-10-12,Fracture Care,61374.25,B-177,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1879,Priya Kumar,55,Female,Dr. Vikram Deshmukh,Neurology,2026-10-08,2026-10-09,Migraine,16366.9,B-176,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1039,Arjun Pillai,39,Male,Dr. Karan Bhat,Dermatology,2026-10-09,2026-10-11,Asthma,23449.45,B-220,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1407,Pooja Rao,48,Female,Dr. Priya Nair,General Medicine,2026-10-09,2026-10-13,Diabetes,15584.78,B-184,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1484,Kavya Reddy,54,Female,Dr. Aditi Kapoor,Dermatology,2026-10-09,2026-10-12,Asthma,15591.1,B-169,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1162,Sakshi Chatterjee,26,Female,Dr. Siddharth Banerjee,Oncology,2026-10-10,2026-10-24,Cancer,188762.4,B-151,14,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1441,Sunita Gupta,52,Female,Dr. Pooja Deshpande,Gynecology,2026-10-10,2026-10-14,Anemia Care,16634.2,B-133,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1510,Sunita Singh,46,Female,Dr. Priya Nair,General Medicine,2026-10-10,2026-10-12,Diabetes,21705.36,B-115,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1697,Amit Das,53,Male,Dr. Arvind Menon,Cardiology,2026-10-10,2026-10-17,Heart Disease,66255.99,B-130,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1792,Aadhya Deshmukh,67,Female,Dr. Kavita Joshi,Orthopedics,2026-10-10,2026-10-15,Arthritis,67918.92,B-167,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1812,Shruti Kumar,16,Female,Dr. Sandeep Malhotra,Orthopedics,2026-10-10,2026-10-14,Arthritis,68800.73,B-107,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1888,Vikram Chauhan,20,Male,Dr. Meenakshi Iyer,Cardiology,2026-10-10,2026-10-15,Hypertension,34451.53,B-151,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1139,Harsh Kumar,56,Male,Dr. Nandini Rao,Neurology,2026-10-11,2026-10-12,Migraine,15984.35,B-196,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1389,Suresh Singh,17,Male,Dr. Nandini Rao,Neurology,2026-10-11,2026-10-15,Hypertension,40472.51,B-218,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1481,Shruti Kulkarni,23,Female,Dr. Karan Bhat,Dermatology,2026-10-11,2026-10-14,Eczema,10540.88,B-112,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1592,Anita Chauhan,37,Female,Dr. Suresh Gupta,General Medicine,2026-10-11,2026-10-15,Pneumonia,49790.28,B-136,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1031,Saanvi Kulkarni,38,Female,Dr. Rajesh Kulkarni,Cardiology,2026-10-12,2026-10-18,Hypertension,34909.65,B-141,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1253,Harsh Rao,59,Male,Dr. Sunita Verma,Oncology,2026-10-12,2026-10-26,Cancer,208735.74,B-161,14,56+ Senior,4,10+ days,4,Discharged
+PAT-1262,Geeta Sinha,32,Female,Dr. Ritu Agarwal,Gynecology,2026-10-12,2026-10-15,Hypertension,19549.5,B-137,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1288,Riya Reddy,53,Female,Dr. Ritu Agarwal,Gynecology,2026-10-12,2026-10-14,Anemia Care,25394.98,B-116,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1431,Rakesh Jain,56,Male,Dr. Aditi Kapoor,Dermatology,2026-10-12,2026-10-13,Eczema,19133.85,B-128,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1766,Reyansh Jain,41,Male,Dr. Kavita Joshi,Orthopedics,2026-10-12,2026-10-17,Arthritis,44924.17,B-189,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1579,Navya Bhat,36,Female,Dr. Meenakshi Iyer,Cardiology,2026-10-13,2026-10-22,Heart Disease,99177.34,B-178,9,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1829,Pooja Joshi,23,Female,Dr. Suresh Gupta,General Medicine,2026-10-13,2026-10-15,Diabetes,22238.51,B-113,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1214,Saanvi Sharma,80,Female,Dr. Siddharth Banerjee,Oncology,2026-10-14,2026-10-30,Cancer,232714.57,B-134,16,56+ Senior,4,10+ days,4,Discharged
+PAT-1472,Karan Verma,48,Male,Dr. Aditi Kapoor,Dermatology,2026-10-14,2026-10-17,Eczema,12464.69,B-218,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1099,Aadhya Reddy,69,Female,Dr. Ritu Agarwal,Gynecology,2026-10-15,2026-10-20,Hypertension,24108.12,B-185,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1826,Sneha Banerjee,69,Female,Dr. Sandeep Malhotra,Orthopedics,2026-10-15,2026-10-18,Arthritis,40097.71,B-132,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1873,Navya Menon,35,Female,Dr. Ritu Agarwal,Gynecology,2026-10-15,2026-10-18,Hypertension,25176.69,B-163,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1892,Vikram Deshmukh,48,Male,Dr. Priya Nair,General Medicine,2026-10-15,2026-10-17,Hypertension,29861.09,B-134,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1786,Meera Yadav,88,Female,Dr. Pooja Deshpande,Gynecology,2026-10-16,2026-10-18,Anemia Care,18367.33,B-212,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1731,Ayaan Malhotra,31,Male,Dr. Anil Sharma,General Medicine,2026-10-17,2026-10-19,Hypertension,22402.73,B-180,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1816,Rajesh Chauhan,71,Male,Dr. Suresh Gupta,General Medicine,2026-10-17,2026-10-20,Diabetes,15140.04,B-178,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1830,Arjun Kapoor,47,Male,Dr. Sunita Verma,Oncology,2026-10-17,2026-10-21,Pneumonia,65364.35,B-165,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1312,Meera Sharma,21,Female,Dr. Sunita Verma,Oncology,2026-10-18,2026-10-31,Cancer,165002.85,B-131,13,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1494,Sneha Menon,23,Female,Dr. Kavita Joshi,Orthopedics,2026-10-18,2026-10-21,Fracture Care,51612.76,B-166,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1550,Aditi Verma,37,Female,Dr. Sandeep Malhotra,Orthopedics,2026-10-18,2026-10-25,Fracture Care,63032.53,B-188,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1615,Pooja Deshmukh,44,Female,Dr. Ritu Agarwal,Gynecology,2026-10-18,2026-10-22,Anemia Care,18364.11,B-138,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1686,Anil Sinha,36,Male,Dr. Siddharth Banerjee,Oncology,2026-10-18,2026-11-02,Cancer,127111.56,B-216,15,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1043,Pooja Chauhan,32,Female,Dr. Ritu Agarwal,Gynecology,2026-10-19,2026-10-22,Diabetes,22676.47,B-217,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1205,Meera Das,41,Female,Dr. Vikram Deshmukh,Neurology,2026-10-19,2026-10-22,Migraine,22744.28,B-149,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1136,Vikram Mehta,26,Male,Dr. Anil Sharma,General Medicine,2026-10-20,2026-10-23,Hypertension,27134.26,B-166,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1231,Amit Sinha,39,Male,Dr. Aditi Kapoor,Dermatology,2026-10-20,2026-10-22,Eczema,17969.18,B-163,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1472,Karan Verma,48,Male,Dr. Karan Bhat,Dermatology,2026-10-20,2026-10-21,Asthma,17234.31,B-135,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1556,Aditi Sharma,22,Female,Dr. Siddharth Banerjee,Oncology,2026-10-20,2026-10-31,Cancer,167799.76,B-208,11,19-35 Young Adult,2,10+ days,4,Discharged
+PAT-1885,Atharva Mehta,50,Male,Dr. Sunita Verma,Oncology,2026-10-20,2026-10-28,Cancer,235062.39,B-172,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1157,Meera Menon,75,Female,Dr. Meenakshi Iyer,Cardiology,2026-10-21,2026-11-01,Heart Disease,83325.16,B-158,11,56+ Senior,4,10+ days,4,Discharged
+PAT-1050,Vihaan Reddy,51,Male,Dr. Anil Sharma,General Medicine,2026-10-22,2026-10-31,Pneumonia,53431.36,B-138,9,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1212,Sunita Chatterjee,49,Female,Dr. Sandeep Malhotra,Orthopedics,2026-10-22,2026-10-26,Arthritis,39834.28,B-131,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1526,Rajesh Verma,63,Male,Dr. Kavita Joshi,Orthopedics,2026-10-22,2026-10-25,Arthritis,55723.44,B-132,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1112,Komal Chauhan,84,Female,Dr. Aditi Kapoor,Dermatology,2026-10-23,2026-10-26,Eczema,20588.95,B-162,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1295,Swati Menon,57,Female,Dr. Pooja Deshpande,Gynecology,2026-10-23,2026-10-26,Anemia Care,30270.33,B-156,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1356,Kavya Menon,52,Female,Dr. Siddharth Banerjee,Oncology,2026-10-23,2026-11-03,Cancer,125896.92,B-163,11,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1454,Sneha Sharma,13,Female,Dr. Rohit Tiwari,Pediatrics,2026-10-23,2026-10-27,Pneumonia,30869.54,B-127,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1023,Pari Joshi,18,Female,Dr. Sneha Chatterjee,Pediatrics,2026-10-24,2026-10-28,Pneumonia,37472.97,B-146,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1364,Manoj Kumar,21,Male,Dr. Priya Nair,General Medicine,2026-10-24,2026-10-26,Hypertension,33195.71,B-127,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1669,Ishita Agarwal,52,Female,Dr. Kavita Joshi,Orthopedics,2026-10-24,2026-11-03,Fracture Care,61028.98,B-204,10,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1778,Deepak Bhat,31,Male,Dr. Kavita Joshi,Orthopedics,2026-10-24,2026-10-30,Arthritis,71682.85,B-113,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1779,Komal Agarwal,39,Female,Dr. Siddharth Banerjee,Oncology,2026-10-24,2026-11-06,Cancer,153210.6,B-141,13,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1036,Sakshi Jain,68,Female,Dr. Karan Bhat,Dermatology,2026-10-25,2026-10-27,Eczema,19159.26,B-148,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1159,Swati Bhat,85,Female,Dr. Suresh Gupta,General Medicine,2026-10-25,2026-10-29,Diabetes,32916.89,B-160,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1518,Harsh Pandey,18,Male,Dr. Sneha Chatterjee,Pediatrics,2026-10-26,2026-11-02,Pneumonia,38896.91,B-103,7,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1571,Pranav Sharma,44,Male,Dr. Siddharth Banerjee,Oncology,2026-10-26,2026-11-06,Cancer,127855.02,B-218,11,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1770,Saanvi Verma,62,Female,Dr. Ritu Agarwal,Gynecology,2026-10-26,2026-10-29,Hypertension,22834.63,B-193,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1048,Rajesh Nair,60,Male,Dr. Karan Bhat,Dermatology,2026-10-27,2026-10-30,Eczema,16427.77,B-184,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1127,Sunita Mehta,20,Female,Dr. Suresh Gupta,General Medicine,2026-10-27,2026-10-30,Diabetes,15781.77,B-111,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1218,Riya Agarwal,26,Female,Dr. Kavita Joshi,Orthopedics,2026-10-27,2026-10-29,Arthritis,40315.5,B-189,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1441,Sunita Gupta,52,Female,Dr. Sandeep Malhotra,Orthopedics,2026-10-27,2026-10-29,Arthritis,62988.85,B-209,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1517,Suresh Chatterjee,36,Male,Dr. Aditi Kapoor,Dermatology,2026-10-27,2026-10-29,Asthma,21055.33,B-157,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1598,Myra Pillai,52,Female,Dr. Vikram Deshmukh,Neurology,2026-10-27,2026-10-28,Migraine,10578.24,B-186,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1695,Reyansh Banerjee,8,Male,Dr. Sneha Chatterjee,Pediatrics,2026-10-27,2026-11-03,Pneumonia,39189.22,B-183,7,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1870,Navya Gupta,41,Female,Dr. Nandini Rao,Neurology,2026-10-27,2026-11-02,Heart Disease,44331.2,B-192,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1090,Varun Bhat,25,Male,Dr. Siddharth Banerjee,Oncology,2026-10-28,2026-11-04,Pneumonia,66153.64,B-104,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1249,Aarohi Kumar,64,Female,Dr. Pooja Deshpande,Gynecology,2026-10-28,2026-11-01,Diabetes,40350.79,B-178,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1328,Nisha Das,57,Female,Dr. Kavita Joshi,Orthopedics,2026-10-28,2026-11-04,Arthritis,55082.38,B-173,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1758,Kavya Chatterjee,20,Female,Dr. Aditi Kapoor,Dermatology,2026-10-28,2026-10-29,Asthma,21213.13,B-192,1,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1217,Saanvi Menon,76,Female,Dr. Suresh Gupta,General Medicine,2026-10-29,2026-10-30,Hypertension,10174.95,B-181,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1496,Rajesh Malhotra,60,Male,Dr. Nandini Rao,Neurology,2026-10-29,2026-11-02,Migraine,29089.92,B-137,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1745,Shaurya Sharma,52,Male,Dr. Meenakshi Iyer,Cardiology,2026-10-29,2026-11-10,Heart Disease,87148.57,B-207,12,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1858,Ayaan Verma,45,Male,Dr. Arvind Menon,Cardiology,2026-10-29,2026-10-31,Hypertension,30957.28,B-157,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1041,Harsh Tiwari,57,Male,Dr. Vikram Deshmukh,Neurology,2026-10-30,2026-10-31,Migraine,19139.3,B-204,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1455,Anika Gupta,46,Female,Dr. Ritu Agarwal,Gynecology,2026-10-30,2026-11-01,Hypertension,14675.61,B-122,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1533,Pranav Sharma,75,Male,Dr. Arvind Menon,Cardiology,2026-10-30,2026-11-08,Heart Disease,143714.21,B-172,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1688,Aadhya Reddy,66,Female,Dr. Siddharth Banerjee,Oncology,2026-10-30,2026-11-12,Cancer,220837.2,B-159,13,56+ Senior,4,10+ days,4,Discharged
+PAT-1854,Divya Mishra,87,Female,Dr. Ritu Agarwal,Gynecology,2026-10-30,2026-11-04,Hypertension,23872.08,B-189,5,56+ Senior,4,3-5 days,2,Discharged
+PAT-1468,Riya Jain,38,Female,Dr. Karan Bhat,Dermatology,2026-10-31,2026-11-02,Eczema,11397.35,B-122,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1531,Deepak Sinha,33,Male,Dr. Anil Sharma,General Medicine,2026-10-31,2026-11-06,Pneumonia,48496.67,B-209,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1333,Geeta Deshmukh,21,Female,Dr. Arvind Menon,Cardiology,2026-11-02,2026-11-07,Hypertension,22259.73,B-217,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1535,Meera Nair,30,Female,Dr. Pooja Deshpande,Gynecology,2026-11-02,2026-11-06,Diabetes,22013.16,B-189,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1768,Aditya Gupta,75,Male,Dr. Siddharth Banerjee,Oncology,2026-11-02,2026-11-14,Cancer,239931.67,B-169,12,56+ Senior,4,10+ days,4,Discharged
+PAT-1829,Pooja Joshi,23,Female,Dr. Anil Sharma,General Medicine,2026-11-02,2026-11-09,Diabetes,47133.01,B-216,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1899,Aarav Pillai,8,Male,Dr. Rohit Tiwari,Pediatrics,2026-11-02,2026-11-07,Asthma,31281.45,B-187,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1185,Ayaan Reddy,37,Male,Dr. Kavita Joshi,Orthopedics,2026-11-03,2026-11-11,Arthritis,72460.3,B-153,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1481,Shruti Kulkarni,23,Female,Dr. Arvind Menon,Cardiology,2026-11-03,2026-11-11,Heart Disease,88037.49,B-152,8,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1700,Divya Jain,48,Female,Dr. Pooja Deshpande,Gynecology,2026-11-03,2026-11-07,Anemia Care,31672.85,B-127,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1839,Aditya Kumar,39,Male,Dr. Sandeep Malhotra,Orthopedics,2026-11-03,2026-11-05,Arthritis,38176.24,B-137,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1875,Aarohi Nair,34,Female,Dr. Ritu Agarwal,Gynecology,2026-11-03,2026-11-07,Diabetes,36368.74,B-201,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1152,Priya Agarwal,28,Female,Dr. Priya Nair,General Medicine,2026-11-04,2026-11-09,Diabetes,22603.12,B-103,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1681,Pooja Banerjee,31,Female,Dr. Nandini Rao,Neurology,2026-11-04,2026-11-06,Migraine,10971.14,B-219,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1701,Aditya Mishra,40,Male,Dr. Aditi Kapoor,Dermatology,2026-11-04,2026-11-06,Eczema,14615.11,B-197,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1722,Rahul Rao,50,Male,Dr. Nandini Rao,Neurology,2026-11-04,2026-11-12,Heart Disease,88580.61,B-125,8,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1203,Aditi Joshi,28,Female,Dr. Anil Sharma,General Medicine,2026-11-05,2026-11-07,Hypertension,11540.26,B-137,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1380,Rekha Jain,16,Female,Dr. Sandeep Malhotra,Orthopedics,2026-11-05,2026-11-12,Fracture Care,39642.25,B-126,7,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1421,Diya Bhat,59,Female,Dr. Kavita Joshi,Orthopedics,2026-11-05,2026-11-15,Fracture Care,94220.36,B-122,10,56+ Senior,4,6-10 days,3,Discharged
+PAT-1729,Ishita Pandey,21,Female,Dr. Anil Sharma,General Medicine,2026-11-05,2026-11-12,Diabetes,42516.24,B-148,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1229,Priya Pillai,56,Female,Dr. Sunita Verma,Oncology,2026-11-06,2026-11-16,Cancer,199803.12,B-217,10,56+ Senior,4,6-10 days,3,Discharged
+PAT-1688,Aadhya Reddy,66,Female,Dr. Siddharth Banerjee,Oncology,2026-11-06,2026-11-21,Cancer,123930.79,B-169,15,56+ Senior,4,10+ days,4,Discharged
+PAT-1896,Sunita Das,38,Female,Dr. Meenakshi Iyer,Cardiology,2026-11-06,2026-11-17,Heart Disease,70004.3,B-148,11,36-55 Middle-Aged,3,10+ days,4,Discharged
+PAT-1014,Amit Reddy,38,Male,Dr. Suresh Gupta,General Medicine,2026-11-07,2026-11-14,Diabetes,38357.26,B-215,7,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1227,Anil Kumar,25,Male,Dr. Sandeep Malhotra,Orthopedics,2026-11-07,2026-11-13,Arthritis,56217.19,B-138,6,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1320,Atharva Das,16,Male,Dr. Sneha Chatterjee,Pediatrics,2026-11-07,2026-11-13,Pneumonia,32415.94,B-145,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1027,Deepak Iyer,52,Male,Dr. Anil Sharma,General Medicine,2026-11-08,2026-11-13,Pneumonia,63174.99,B-196,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1097,Navya Sinha,9,Female,Dr. Rohit Tiwari,Pediatrics,2026-11-08,2026-11-13,Pneumonia,22918.08,B-104,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1181,Sneha Chatterjee,31,Female,Dr. Vikram Deshmukh,Neurology,2026-11-08,2026-11-12,Migraine,29764.1,B-177,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1236,Sunita Agarwal,76,Female,Dr. Anil Sharma,General Medicine,2026-11-08,2026-11-10,Diabetes,15018.91,B-145,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1242,Nisha Pillai,48,Female,Dr. Aditi Kapoor,Dermatology,2026-11-08,2026-11-12,Asthma,15478.85,B-200,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1383,Saanvi Kapoor,23,Female,Dr. Meenakshi Iyer,Cardiology,2026-11-08,2026-11-13,Hypertension,46316.19,B-183,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1555,Vikram Gupta,71,Male,Dr. Nandini Rao,Neurology,2026-11-08,2026-11-11,Hypertension,29065.2,B-196,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1663,Divya Tiwari,72,Female,Dr. Pooja Deshpande,Gynecology,2026-11-08,2026-11-12,Anemia Care,31412.58,B-133,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1007,Siddharth Das,33,Male,Dr. Priya Nair,General Medicine,2026-11-09,2026-11-12,Diabetes,26985.95,B-162,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1263,Diya Nair,49,Female,Dr. Sunita Verma,Oncology,2026-11-09,2026-11-19,Cancer,217500.34,B-183,10,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1317,Arjun Iyer,46,Male,Dr. Anil Sharma,General Medicine,2026-11-09,2026-11-15,Diabetes,24095.11,B-214,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1583,Ananya Menon,6,Female,Dr. Sneha Chatterjee,Pediatrics,2026-11-09,2026-11-12,Asthma,22795.84,B-220,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1706,Krishna Menon,18,Male,Dr. Karan Bhat,Dermatology,2026-11-09,2026-11-11,Asthma,16941.3,B-186,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1167,Ayaan Malhotra,39,Male,Dr. Arvind Menon,Cardiology,2026-11-10,2026-11-16,Heart Disease,64815.29,B-131,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1308,Ishita Tiwari,43,Female,Dr. Pooja Deshpande,Gynecology,2026-11-10,2026-11-15,Diabetes,20782.53,B-118,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1785,Pranav Mehta,58,Male,Dr. Priya Nair,General Medicine,2026-11-10,2026-11-19,Pneumonia,34143.11,B-160,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1567,Navya Kapoor,84,Female,Dr. Kavita Joshi,Orthopedics,2026-11-11,2026-11-14,Arthritis,55511.31,B-195,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1329,Kavya Reddy,36,Female,Dr. Ritu Agarwal,Gynecology,2026-11-12,2026-11-16,Diabetes,43259.65,B-122,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1385,Diya Reddy,76,Female,Dr. Meenakshi Iyer,Cardiology,2026-11-12,2026-11-16,Heart Disease,69066.8,B-132,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1535,Meera Nair,30,Female,Dr. Rajesh Kulkarni,Cardiology,2026-11-12,2026-11-19,Heart Disease,85553.23,B-138,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1555,Vikram Gupta,71,Male,Dr. Meenakshi Iyer,Cardiology,2026-11-12,2026-11-21,Heart Disease,45438.65,B-207,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1707,Divya Agarwal,10,Female,Dr. Rohit Tiwari,Pediatrics,2026-11-12,2026-11-14,Asthma,21675.06,B-210,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1194,Rohan Reddy,41,Male,Dr. Sunita Verma,Oncology,2026-11-13,2026-11-19,Pneumonia,39732.04,B-170,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1759,Sai Bhat,59,Male,Dr. Arvind Menon,Cardiology,2026-11-13,2026-11-22,Heart Disease,114627.54,B-187,9,56+ Senior,4,6-10 days,3,Discharged
+PAT-1878,Deepak Banerjee,69,Male,Dr. Vikram Deshmukh,Neurology,2026-11-13,2026-11-16,Migraine,27198.46,B-217,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1219,Anika Chatterjee,37,Female,Dr. Sandeep Malhotra,Orthopedics,2026-11-14,2026-11-16,Arthritis,60991.89,B-122,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1291,Pooja Menon,62,Female,Dr. Sunita Verma,Oncology,2026-11-14,2026-11-30,Cancer,235602.12,B-143,16,56+ Senior,4,10+ days,4,Discharged
+PAT-1766,Reyansh Jain,41,Male,Dr. Arvind Menon,Cardiology,2026-11-14,2026-11-18,Hypertension,47528.96,B-206,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1051,Neha Chatterjee,62,Female,Dr. Karan Bhat,Dermatology,2026-11-15,2026-11-18,Eczema,16206.74,B-167,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1209,Pranav Kumar,87,Male,Dr. Anil Sharma,General Medicine,2026-11-15,2026-11-23,Pneumonia,33203.93,B-202,8,56+ Senior,4,6-10 days,3,Discharged
+PAT-1663,Divya Tiwari,72,Female,Dr. Aditi Kapoor,Dermatology,2026-11-15,2026-11-17,Eczema,18799.77,B-201,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1825,Diya Banerjee,70,Female,Dr. Pooja Deshpande,Gynecology,2026-11-15,2026-11-19,Diabetes,16919.16,B-162,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1198,Navya Mishra,38,Female,Dr. Rajesh Kulkarni,Cardiology,2026-11-16,2026-11-19,Hypertension,29236.85,B-124,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1837,Nikhil Das,29,Male,Dr. Nandini Rao,Neurology,2026-11-16,2026-11-20,Migraine,23790.64,B-176,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1125,Karan Sinha,35,Male,Dr. Rajesh Kulkarni,Cardiology,2026-11-17,2026-11-21,Heart Disease,64390.3,B-108,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1266,Anita Malhotra,55,Female,Dr. Meenakshi Iyer,Cardiology,2026-11-17,2026-11-23,Hypertension,41032.19,B-203,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1315,Ira Iyer,42,Female,Dr. Sandeep Malhotra,Orthopedics,2026-11-17,2026-11-27,Fracture Care,86839.75,B-116,10,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1444,Kavya Chatterjee,2,Female,Dr. Rohit Tiwari,Pediatrics,2026-11-18,2026-11-22,Pneumonia,44226.65,B-176,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1596,Divya Deshmukh,9,Female,Dr. Sneha Chatterjee,Pediatrics,2026-11-18,2026-11-24,Pneumonia,37217.2,B-116,6,0-18 Pediatric,1,6-10 days,3,Discharged
+PAT-1707,Divya Agarwal,10,Female,Dr. Rohit Tiwari,Pediatrics,2026-11-18,2026-11-22,Asthma,32836.03,B-189,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1756,Sai Chatterjee,37,Male,Dr. Nandini Rao,Neurology,2026-11-18,2026-11-22,Migraine,16365.57,B-131,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1515,Neha Agarwal,38,Female,Dr. Kavita Joshi,Orthopedics,2026-11-19,2026-11-21,Arthritis,32039.39,B-171,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1580,Pooja Pandey,30,Female,Dr. Pooja Deshpande,Gynecology,2026-11-19,2026-11-22,Hypertension,35883.17,B-220,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1144,Tanvi Patel,42,Female,Dr. Nandini Rao,Neurology,2026-11-20,2026-11-21,Migraine,12064.26,B-135,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1291,Pooja Menon,62,Female,Dr. Anil Sharma,General Medicine,2026-11-20,2026-11-23,Diabetes,20164.11,B-190,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1443,Sneha Mehta,82,Female,Dr. Ritu Agarwal,Gynecology,2026-11-20,2026-11-24,Diabetes,38566.95,B-155,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1770,Saanvi Verma,62,Female,Dr. Sandeep Malhotra,Orthopedics,2026-11-21,2026-11-24,Arthritis,37652.89,B-137,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1818,Manoj Chauhan,31,Male,Dr. Meenakshi Iyer,Cardiology,2026-11-21,2026-11-23,Hypertension,40314.05,B-209,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1895,Komal Kapoor,48,Female,Dr. Pooja Deshpande,Gynecology,2026-11-21,2026-11-25,Anemia Care,32905.92,B-137,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1251,Aadhya Jain,50,Female,Dr. Suresh Gupta,General Medicine,2026-11-22,2026-11-26,Diabetes,34130.0,B-218,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1868,Ayaan Joshi,50,Male,Dr. Karan Bhat,Dermatology,2026-11-22,2026-11-26,Asthma,28578.66,B-159,4,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1274,Nisha Malhotra,60,Female,Dr. Pooja Deshpande,Gynecology,2026-11-23,2026-11-26,Anemia Care,13989.38,B-136,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1294,Shaurya Rao,21,Male,Dr. Priya Nair,General Medicine,2026-11-23,2026-11-28,Diabetes,40612.97,B-167,5,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1465,Komal Banerjee,33,Female,Dr. Priya Nair,General Medicine,2026-11-23,2026-11-30,Pneumonia,65686.88,B-147,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1064,Vivaan Mishra,6,Male,Dr. Rohit Tiwari,Pediatrics,2026-11-24,2026-11-26,Asthma,19251.05,B-171,2,0-18 Pediatric,1,1-2 days,1,Discharged
+PAT-1084,Vihaan Patel,83,Male,Dr. Nandini Rao,Neurology,2026-11-24,2026-11-28,Hypertension,32806.64,B-219,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1235,Ishita Pillai,73,Female,Dr. Suresh Gupta,General Medicine,2026-11-24,2026-11-30,Diabetes,21624.81,B-203,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1345,Manoj Rao,38,Male,Dr. Suresh Gupta,General Medicine,2026-11-24,2026-11-29,Pneumonia,45051.1,B-116,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1544,Rohan Kulkarni,27,Male,Dr. Priya Nair,General Medicine,2026-11-24,2026-11-27,Diabetes,21855.79,B-216,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1557,Karan Kapoor,34,Male,Dr. Meenakshi Iyer,Cardiology,2026-11-24,2026-11-28,Hypertension,22865.51,B-178,4,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1208,Rahul Patel,24,Male,Dr. Kavita Joshi,Orthopedics,2026-11-25,2026-12-02,Arthritis,62023.88,B-139,7,19-35 Young Adult,2,6-10 days,3,Discharged
+PAT-1452,Aditi Pandey,49,Female,Dr. Anil Sharma,General Medicine,2026-11-25,2026-11-28,Diabetes,38425.36,B-209,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1804,Manoj Deshmukh,80,Male,Dr. Nandini Rao,Neurology,2026-11-25,2026-11-27,Hypertension,18224.81,B-120,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1023,Pari Joshi,18,Female,Dr. Sneha Chatterjee,Pediatrics,2026-11-26,2026-11-29,Asthma,18122.47,B-130,3,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1146,Pranav Sharma,67,Male,Dr. Aditi Kapoor,Dermatology,2026-11-27,2026-11-28,Asthma,22844.4,B-122,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1321,Ananya Mehta,40,Female,Dr. Nandini Rao,Neurology,2026-11-27,2026-11-28,Migraine,15167.56,B-201,1,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1476,Ishita Sinha,46,Female,Dr. Kavita Joshi,Orthopedics,2026-11-27,2026-12-02,Arthritis,43188.01,B-169,5,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1741,Rahul Singh,53,Male,Dr. Sandeep Malhotra,Orthopedics,2026-11-27,2026-11-30,Fracture Care,77467.62,B-218,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1764,Vihaan Chatterjee,5,Male,Dr. Rohit Tiwari,Pediatrics,2026-11-27,2026-12-01,Asthma,34280.26,B-187,4,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1467,Swati Malhotra,79,Female,Dr. Anil Sharma,General Medicine,2026-11-28,2026-12-05,Pneumonia,54479.43,B-105,7,56+ Senior,4,6-10 days,3,Discharged
+PAT-1637,Diya Kulkarni,4,Female,Dr. Rohit Tiwari,Pediatrics,2026-11-28,2026-12-03,Asthma,21395.82,B-117,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1663,Divya Tiwari,72,Female,Dr. Vikram Deshmukh,Neurology,2026-11-28,2026-12-02,Migraine,17929.11,B-118,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1007,Siddharth Das,33,Male,Dr. Meenakshi Iyer,Cardiology,2026-11-29,2026-12-02,Hypertension,31922.29,B-113,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1076,Aditi Pillai,5,Female,Dr. Sneha Chatterjee,Pediatrics,2026-11-29,2026-12-04,Asthma,36763.87,B-176,5,0-18 Pediatric,1,3-5 days,2,Discharged
+PAT-1394,Vivaan Singh,44,Male,Dr. Karan Bhat,Dermatology,2026-11-29,2026-12-01,Eczema,16205.15,B-153,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1552,Harsh Chatterjee,63,Male,Dr. Nandini Rao,Neurology,2026-11-29,2026-12-02,Migraine,15523.93,B-175,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1567,Navya Kapoor,84,Female,Dr. Ritu Agarwal,Gynecology,2026-11-29,2026-12-02,Anemia Care,31154.31,B-157,3,56+ Senior,4,3-5 days,2,Discharged
+PAT-1632,Rahul Singh,43,Male,Dr. Rajesh Kulkarni,Cardiology,2026-11-29,2026-12-02,Hypertension,18731.68,B-110,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1303,Komal Nair,40,Female,Dr. Siddharth Banerjee,Oncology,2026-12-01,2026-12-07,Pneumonia,30458.52,B-140,6,36-55 Middle-Aged,3,6-10 days,3,Discharged
+PAT-1521,Diya Chauhan,43,Female,Dr. Karan Bhat,Dermatology,2026-12-01,2026-12-03,Asthma,12893.68,B-173,2,36-55 Middle-Aged,3,1-2 days,1,Discharged
+PAT-1564,Krishna Tiwari,79,Male,Dr. Arvind Menon,Cardiology,2026-12-01,2026-12-07,Hypertension,34140.95,B-116,6,56+ Senior,4,6-10 days,3,Discharged
+PAT-1165,Navya Chauhan,60,Female,Dr. Priya Nair,General Medicine,2026-12-02,2026-12-11,Pneumonia,76585.37,B-116,9,56+ Senior,4,6-10 days,3,Admitted
+PAT-1272,Saanvi Reddy,27,Female,Dr. Kavita Joshi,Orthopedics,2026-12-02,2026-12-11,Fracture Care,55834.09,B-178,9,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1280,Diya Pillai,29,Female,Dr. Ritu Agarwal,Gynecology,2026-12-02,2026-12-04,Diabetes,26163.34,B-194,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1470,Rohan Pandey,30,Male,Dr. Meenakshi Iyer,Cardiology,2026-12-02,2026-12-09,Heart Disease,128798.36,B-181,7,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1550,Aditi Verma,37,Female,Dr. Kavita Joshi,Orthopedics,2026-12-02,2026-12-10,Arthritis,48431.44,B-172,8,36-55 Middle-Aged,3,6-10 days,3,Admitted
+PAT-1554,Amit Patel,28,Male,Dr. Kavita Joshi,Orthopedics,2026-12-02,2026-12-09,Arthritis,48202.29,B-106,7,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1591,Ishaan Iyer,40,Male,Dr. Anil Sharma,General Medicine,2026-12-02,2026-12-11,Pneumonia,60122.88,B-130,9,36-55 Middle-Aged,3,6-10 days,3,Admitted
+PAT-1825,Diya Banerjee,70,Female,Dr. Arvind Menon,Cardiology,2026-12-02,2026-12-06,Heart Disease,51381.91,B-209,4,56+ Senior,4,3-5 days,2,Discharged
+PAT-1083,Karan Chatterjee,37,Male,Dr. Arvind Menon,Cardiology,2026-12-03,2026-12-13,Heart Disease,63457.46,B-155,10,36-55 Middle-Aged,3,6-10 days,3,Admitted
+PAT-1210,Nikhil Sinha,37,Male,Dr. Siddharth Banerjee,Oncology,2026-12-03,2026-12-10,Cancer,148382.89,B-158,7,36-55 Middle-Aged,3,6-10 days,3,Admitted
+PAT-1293,Rekha Yadav,45,Female,Dr. Meenakshi Iyer,Cardiology,2026-12-03,2026-12-12,Heart Disease,116111.28,B-159,9,36-55 Middle-Aged,3,6-10 days,3,Admitted
+PAT-1299,Tanvi Chatterjee,42,Female,Dr. Anil Sharma,General Medicine,2026-12-03,2026-12-12,Pneumonia,52358.15,B-126,9,36-55 Middle-Aged,3,6-10 days,3,Admitted
+PAT-1667,Meera Sinha,75,Female,Dr. Nandini Rao,Neurology,2026-12-03,2026-12-05,Migraine,18115.13,B-156,2,56+ Senior,4,1-2 days,1,Discharged
+PAT-1718,Krishna Patel,27,Male,Dr. Priya Nair,General Medicine,2026-12-03,2026-12-10,Diabetes,45194.81,B-180,7,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1729,Ishita Pandey,21,Female,Dr. Vikram Deshmukh,Neurology,2026-12-03,2026-12-12,Heart Disease,57259.04,B-112,9,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1848,Vivaan Malhotra,35,Male,Dr. Arvind Menon,Cardiology,2026-12-03,2026-12-05,Hypertension,30661.66,B-127,2,19-35 Young Adult,2,1-2 days,1,Discharged
+PAT-1873,Navya Menon,35,Female,Dr. Siddharth Banerjee,Oncology,2026-12-03,2026-12-13,Cancer,108723.42,B-101,10,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1898,Aadhya Chauhan,44,Female,Dr. Pooja Deshpande,Gynecology,2026-12-03,2026-12-06,Diabetes,33923.67,B-169,3,36-55 Middle-Aged,3,3-5 days,2,Discharged
+PAT-1073,Sakshi Patel,72,Female,Dr. Priya Nair,General Medicine,2026-12-04,2026-12-05,Hypertension,26466.91,B-212,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1147,Manoj Nair,26,Male,Dr. Meenakshi Iyer,Cardiology,2026-12-04,2026-12-07,Hypertension,40793.99,B-166,3,19-35 Young Adult,2,3-5 days,2,Discharged
+PAT-1269,Aditi Rao,20,Female,Dr. Siddharth Banerjee,Oncology,2026-12-04,2026-12-09,Cancer,159139.63,B-103,5,19-35 Young Adult,2,3-5 days,2,Admitted
+PAT-1314,Karan Mishra,25,Male,Dr. Sunita Verma,Oncology,2026-12-04,2026-12-12,Pneumonia,50365.69,B-124,8,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1348,Rahul Reddy,87,Male,Dr. Anil Sharma,General Medicine,2026-12-04,2026-12-11,Pneumonia,62551.41,B-115,7,56+ Senior,4,6-10 days,3,Admitted
+PAT-1566,Nisha Jain,27,Female,Dr. Siddharth Banerjee,Oncology,2026-12-04,2026-12-18,Cancer,222065.6,B-135,14,19-35 Young Adult,2,10+ days,4,Admitted
+PAT-1697,Amit Das,53,Male,Dr. Meenakshi Iyer,Cardiology,2026-12-04,2026-12-09,Hypertension,36513.38,B-144,5,36-55 Middle-Aged,3,3-5 days,2,Admitted
+PAT-1773,Atharva Gupta,69,Male,Dr. Priya Nair,General Medicine,2026-12-04,2026-12-10,Diabetes,42507.06,B-153,6,56+ Senior,4,6-10 days,3,Admitted
+PAT-1841,Varun Agarwal,54,Male,Dr. Arvind Menon,Cardiology,2026-12-04,2026-12-10,Heart Disease,138802.26,B-110,6,36-55 Middle-Aged,3,6-10 days,3,Admitted
+PAT-1458,Pari Chauhan,24,Female,Dr. Arvind Menon,Cardiology,2026-12-05,2026-12-10,Hypertension,30759.57,B-157,5,19-35 Young Adult,2,3-5 days,2,Admitted
+PAT-1506,Riya Deshmukh,4,Female,Dr. Rohit Tiwari,Pediatrics,2026-12-05,2026-12-09,Pneumonia,27187.95,B-152,4,0-18 Pediatric,1,3-5 days,2,Admitted
+PAT-1587,Navya Verma,82,Female,Dr. Suresh Gupta,General Medicine,2026-12-05,2026-12-11,Diabetes,41646.86,B-145,6,56+ Senior,4,6-10 days,3,Admitted
+PAT-1688,Aadhya Reddy,66,Female,Dr. Ritu Agarwal,Gynecology,2026-12-05,2026-12-10,Diabetes,30586.6,B-123,5,56+ Senior,4,3-5 days,2,Admitted
+PAT-1689,Pooja Sharma,74,Female,Dr. Suresh Gupta,General Medicine,2026-12-05,2026-12-13,Pneumonia,27291.38,B-127,8,56+ Senior,4,6-10 days,3,Admitted
+PAT-1023,Pari Joshi,18,Female,Dr. Sneha Chatterjee,Pediatrics,2026-12-06,2026-12-09,Pneumonia,46193.47,B-131,3,0-18 Pediatric,1,3-5 days,2,Admitted
+PAT-1063,Karan Deshmukh,16,Male,Dr. Rohit Tiwari,Pediatrics,2026-12-06,2026-12-10,Asthma,34275.13,B-151,4,0-18 Pediatric,1,3-5 days,2,Admitted
+PAT-1108,Anita Malhotra,80,Female,Dr. Nandini Rao,Neurology,2026-12-06,2026-12-10,Heart Disease,69121.3,B-140,4,56+ Senior,4,3-5 days,2,Admitted
+PAT-1140,Aditya Menon,44,Male,Dr. Sunita Verma,Oncology,2026-12-06,2026-12-16,Cancer,159945.02,B-108,10,36-55 Middle-Aged,3,6-10 days,3,Admitted
+PAT-1178,Krishna Verma,78,Male,Dr. Anil Sharma,General Medicine,2026-12-06,2026-12-11,Hypertension,36244.61,B-179,5,56+ Senior,4,3-5 days,2,Admitted
+PAT-1314,Karan Mishra,25,Male,Dr. Arvind Menon,Cardiology,2026-12-06,2026-12-10,Hypertension,46143.96,B-105,4,19-35 Young Adult,2,3-5 days,2,Admitted
+PAT-1341,Vikram Chatterjee,58,Male,Dr. Vikram Deshmukh,Neurology,2026-12-06,2026-12-09,Heart Disease,60217.93,B-136,3,56+ Senior,4,3-5 days,2,Admitted
+PAT-1366,Rahul Rao,30,Male,Dr. Sandeep Malhotra,Orthopedics,2026-12-06,2026-12-12,Arthritis,59163.66,B-119,6,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1385,Diya Reddy,76,Female,Dr. Anil Sharma,General Medicine,2026-12-06,2026-12-10,Pneumonia,49151.45,B-163,4,56+ Senior,4,3-5 days,2,Admitted
+PAT-1457,Kavya Tiwari,4,Female,Dr. Sneha Chatterjee,Pediatrics,2026-12-06,2026-12-12,Pneumonia,27404.62,B-122,6,0-18 Pediatric,1,6-10 days,3,Admitted
+PAT-1521,Diya Chauhan,43,Female,Dr. Vikram Deshmukh,Neurology,2026-12-06,2026-12-14,Heart Disease,41568.97,B-176,8,36-55 Middle-Aged,3,6-10 days,3,Admitted
+PAT-1542,Nisha Rao,59,Female,Dr. Priya Nair,General Medicine,2026-12-06,2026-12-13,Diabetes,18072.93,B-114,7,56+ Senior,4,6-10 days,3,Admitted
+PAT-1575,Aadhya Sharma,35,Female,Dr. Suresh Gupta,General Medicine,2026-12-06,2026-12-13,Pneumonia,51283.6,B-175,7,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1583,Ananya Menon,6,Female,Dr. Rohit Tiwari,Pediatrics,2026-12-06,2026-12-10,Pneumonia,30317.76,B-170,4,0-18 Pediatric,1,3-5 days,2,Admitted
+PAT-1777,Aarohi Menon,77,Female,Dr. Pooja Deshpande,Gynecology,2026-12-06,2026-12-07,Anemia Care,12201.51,B-116,1,56+ Senior,4,1-2 days,1,Discharged
+PAT-1781,Navya Iyer,8,Female,Dr. Rohit Tiwari,Pediatrics,2026-12-06,2026-12-11,Asthma,22467.41,B-137,5,0-18 Pediatric,1,3-5 days,2,Admitted
+PAT-1872,Kavya Pillai,3,Female,Dr. Sneha Chatterjee,Pediatrics,2026-12-06,2026-12-11,Asthma,24057.92,B-113,5,0-18 Pediatric,1,3-5 days,2,Admitted
+PAT-1912,Saanvi Tiwari,30,Female,Dr. Vikram Deshmukh,Neurology,2026-12-06,2026-12-09,Migraine,19087.64,B-134,3,19-35 Young Adult,2,3-5 days,2,Admitted
+PAT-1912,Saanvi Tiwari,30,Female,Dr. Siddharth Banerjee,Oncology,2026-12-06,2026-12-15,Cancer,99666.82,B-165,9,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1049,Anika Bhat,37,Female,Dr. Ritu Agarwal,Gynecology,2026-12-07,2026-12-10,Anemia Care,27575.64,B-132,3,36-55 Middle-Aged,3,3-5 days,2,Admitted
+PAT-1050,Vihaan Reddy,51,Male,Dr. Rajesh Kulkarni,Cardiology,2026-12-07,2026-12-11,Hypertension,38567.81,B-173,4,36-55 Middle-Aged,3,3-5 days,2,Admitted
+PAT-1134,Aadhya Singh,25,Female,Dr. Ritu Agarwal,Gynecology,2026-12-07,2026-12-09,Hypertension,36826.2,B-141,2,19-35 Young Adult,2,1-2 days,1,Admitted
+PAT-1193,Diya Pillai,23,Female,Dr. Anil Sharma,General Medicine,2026-12-07,2026-12-12,Hypertension,42378.86,B-166,5,19-35 Young Adult,2,3-5 days,2,Admitted
+PAT-1287,Aadhya Iyer,21,Female,Dr. Ritu Agarwal,Gynecology,2026-12-07,2026-12-09,Hypertension,25913.44,B-133,2,19-35 Young Adult,2,1-2 days,1,Admitted
+PAT-1295,Swati Menon,57,Female,Dr. Ritu Agarwal,Gynecology,2026-12-07,2026-12-10,Hypertension,26152.06,B-146,3,56+ Senior,4,3-5 days,2,Admitted
+PAT-1387,Ishaan Das,12,Male,Dr. Sneha Chatterjee,Pediatrics,2026-12-07,2026-12-14,Pneumonia,32489.94,B-147,7,0-18 Pediatric,1,6-10 days,3,Admitted
+PAT-1398,Shaurya Yadav,25,Male,Dr. Vikram Deshmukh,Neurology,2026-12-07,2026-12-11,Migraine,22983.89,B-125,4,19-35 Young Adult,2,3-5 days,2,Admitted
+PAT-1404,Komal Patel,47,Female,Dr. Siddharth Banerjee,Oncology,2026-12-07,2026-12-20,Cancer,142755.13,B-111,13,36-55 Middle-Aged,3,10+ days,4,Admitted
+PAT-1407,Pooja Rao,48,Female,Dr. Meenakshi Iyer,Cardiology,2026-12-07,2026-12-13,Hypertension,27828.24,B-107,6,36-55 Middle-Aged,3,6-10 days,3,Admitted
+PAT-1557,Karan Kapoor,34,Male,Dr. Vikram Deshmukh,Neurology,2026-12-07,2026-12-09,Hypertension,19874.8,B-168,2,19-35 Young Adult,2,1-2 days,1,Admitted
+PAT-1606,Ishita Kumar,14,Female,Dr. Sneha Chatterjee,Pediatrics,2026-12-07,2026-12-09,Asthma,23749.29,B-149,2,0-18 Pediatric,1,1-2 days,1,Admitted
+PAT-1611,Sneha Bhat,9,Female,Dr. Rohit Tiwari,Pediatrics,2026-12-07,2026-12-14,Pneumonia,39356.37,B-139,7,0-18 Pediatric,1,6-10 days,3,Admitted
+PAT-1645,Anil Reddy,54,Male,Dr. Sunita Verma,Oncology,2026-12-07,2026-12-11,Pneumonia,54176.23,B-162,4,36-55 Middle-Aged,3,3-5 days,2,Admitted
+PAT-1656,Shaurya Jain,31,Male,Dr. Nandini Rao,Neurology,2026-12-07,2026-12-09,Migraine,22312.09,B-104,2,19-35 Young Adult,2,1-2 days,1,Admitted
+PAT-1736,Suresh Pillai,66,Male,Dr. Vikram Deshmukh,Neurology,2026-12-07,2026-12-11,Migraine,28057.23,B-177,4,56+ Senior,4,3-5 days,2,Admitted
+PAT-1739,Ira Patel,31,Female,Dr. Siddharth Banerjee,Oncology,2026-12-07,2026-12-13,Cancer,138572.56,B-128,6,19-35 Young Adult,2,6-10 days,3,Admitted
+PAT-1856,Pari Kapoor,79,Female,Dr. Sunita Verma,Oncology,2026-12-07,2026-12-15,Cancer,81014.17,B-102,8,56+ Senior,4,6-10 days,3,Admitted
+PAT-1056,Vivaan Menon,87,Male,Dr. Priya Nair,General Medicine,2026-12-08,2026-12-12,Diabetes,40096.22,B-174,4,56+ Senior,4,3-5 days,2,Admitted
+PAT-1184,Arjun Nair,70,Male,Dr. Kavita Joshi,Orthopedics,2026-12-08,2026-12-11,Arthritis,68252.99,B-117,3,56+ Senior,4,3-5 days,2,Admitted
+PAT-1184,Arjun Nair,70,Male,Dr. Sandeep Malhotra,Orthopedics,2026-12-08,2026-12-10,Arthritis,55309.99,B-138,2,56+ Senior,4,1-2 days,1,Admitted
+PAT-1194,Rohan Reddy,41,Male,Dr. Sandeep Malhotra,Orthopedics,2026-12-08,2026-12-11,Fracture Care,47259.05,B-161,3,36-55 Middle-Aged,3,3-5 days,2,Admitted
+PAT-1197,Pooja Reddy,35,Female,Dr. Anil Sharma,General Medicine,2026-12-08,2026-12-13,Hypertension,36940.74,B-150,5,19-35 Young Adult,2,3-5 days,2,Admitted
+PAT-1263,Diya Nair,49,Female,Dr. Suresh Gupta,General Medicine,2026-12-08,2026-12-09,Hypertension,14566.88,B-120,1,36-55 Middle-Aged,3,1-2 days,1,Admitted
+PAT-1278,Shruti Chauhan,72,Female,Dr. Pooja Deshpande,Gynecology,2026-12-08,2026-12-11,Hypertension,14709.08,B-143,3,56+ Senior,4,3-5 days,2,Admitted
+PAT-1305,Ishita Yadav,50,Female,Dr. Pooja Deshpande,Gynecology,2026-12-08,2026-12-09,Anemia Care,13704.33,B-118,1,36-55 Middle-Aged,3,1-2 days,1,Admitted
+PAT-1467,Swati Malhotra,79,Female,Dr. Ritu Agarwal,Gynecology,2026-12-08,2026-12-09,Anemia Care,22063.94,B-129,1,56+ Senior,4,1-2 days,1,Admitted
+PAT-1561,Saanvi Bhat,76,Female,Dr. Pooja Deshpande,Gynecology,2026-12-08,2026-12-11,Hypertension,33652.09,B-109,3,56+ Senior,4,3-5 days,2,Admitted
+PAT-1592,Anita Chauhan,37,Female,Dr. Karan Bhat,Dermatology,2026-12-08,2026-12-11,Eczema,20414.55,B-160,3,36-55 Middle-Aged,3,3-5 days,2,Admitted
+PAT-1622,Rekha Gupta,35,Female,Dr. Rajesh Kulkarni,Cardiology,2026-12-08,2026-12-12,Hypertension,34700.98,B-142,4,19-35 Young Adult,2,3-5 days,2,Admitted
+PAT-1718,Krishna Patel,27,Male,Dr. Nandini Rao,Neurology,2026-12-08,2026-12-12,Migraine,22779.32,B-171,4,19-35 Young Adult,2,3-5 days,2,Admitted
+PAT-1757,Rajesh Singh,67,Male,Dr. Suresh Gupta,General Medicine,2026-12-08,2026-12-15,Pneumonia,58402.31,B-169,7,56+ Senior,4,6-10 days,3,Admitted
+PAT-1779,Komal Agarwal,39,Female,Dr. Ritu Agarwal,Gynecology,2026-12-08,2026-12-09,Anemia Care,16402.16,B-167,1,36-55 Middle-Aged,3,1-2 days,1,Admitted
+PAT-1780,Meera Yadav,36,Female,Dr. Suresh Gupta,General Medicine,2026-12-08,2026-12-10,Diabetes,32542.56,B-154,2,36-55 Middle-Aged,3,1-2 days,1,Admitted
+PAT-1825,Diya Banerjee,70,Female,Dr. Karan Bhat,Dermatology,2026-12-08,2026-12-09,Asthma,20889.32,B-121,1,56+ Senior,4,1-2 days,1,Admitted
+PAT-1844,Ishita Tiwari,74,Female,Dr. Ritu Agarwal,Gynecology,2026-12-08,2026-12-10,Hypertension,31171.62,B-148,2,56+ Senior,4,1-2 days,1,Admitted
+PAT-1893,Sunita Verma,9,Female,Dr. Sneha Chatterjee,Pediatrics,2026-12-08,2026-12-13,Asthma,31366.62,B-164,5,0-18 Pediatric,1,3-5 days,2,Admitted
+PAT-1898,Aadhya Chauhan,44,Female,Dr. Pooja Deshpande,Gynecology,2026-12-08,2026-12-09,Anemia Care,23380.51,B-156,1,36-55 Middle-Aged,3,1-2 days,1,Admitted

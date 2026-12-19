@@ -1,0 +1,634 @@
+table _Measures
+	lineageTag: 470f3e4d-b19a-5403-a019-e6ad1e916f26
+
+	measure 'Total Patients' = COALESCE( DISTINCTCOUNT( Fact_Admissions[Patient_ID] ), 0 )
+		formatString: #,##,##0
+		displayFolder: 01_Core_KPIs
+		lineageTag: 33311c6f-5a1c-5ed7-8202-b15815d8dae8
+
+	measure 'Total Doctors' = COALESCE( DISTINCTCOUNT( Fact_Admissions[Doctor_ID] ), 0 )
+		formatString: #,##,##0
+		displayFolder: 01_Core_KPIs
+		lineageTag: 4a734e33-25ef-5971-b137-3d44682f57fc
+
+	measure 'Total Departments' = COALESCE( DISTINCTCOUNT( Fact_Admissions[Department_ID] ), 0 )
+		formatString: #,##,##0
+		displayFolder: 01_Core_KPIs
+		lineageTag: d57123e7-373b-512b-864e-534b2c7d41d1
+
+	measure 'Total Admissions' = COALESCE( COUNTROWS( Fact_Admissions ), 0 )
+		formatString: #,##,##0
+		displayFolder: 01_Core_KPIs
+		lineageTag: bc3eb125-7444-5a4d-9cb7-add35b9f9844
+
+	measure 'Total Discharges' = COALESCE( CALCULATE( COUNTROWS( Fact_Admissions ), Fact_Admissions[Admission_Status] = "Discharged" ), 0 )
+		formatString: #,##,##0
+		displayFolder: 01_Core_KPIs
+		lineageTag: fd791ff3-db57-55ac-9ddc-6fc6a5cda04d
+
+	measure 'Active Inpatients' = COALESCE( CALCULATE( COUNTROWS( Fact_Admissions ), Fact_Admissions[Admission_Status] = "Admitted" ), 0 )
+		formatString: #,##,##0
+		displayFolder: 01_Core_KPIs
+		lineageTag: ed9586ae-88fb-52dd-a08d-da575ab584c4
+
+	measure 'Hospital Revenue' = COALESCE( SUM( Fact_Admissions[Billing_Amount] ), 0 )
+		formatString: ₹#,##,##0.00
+		displayFolder: 01_Core_KPIs
+		lineageTag: 3e26dd0e-394d-599c-a67e-0abe2b41d02d
+
+	measure 'Hospital Revenue (Cr/L)' = ```
+		VAR Rev = [Hospital Revenue]
+		RETURN
+		    SWITCH(
+		        TRUE(),
+		        Rev >= 10000000, "₹" & FORMAT( Rev / 10000000, "0.00" ) & " Cr",
+		        Rev >= 100000,   "₹" & FORMAT( Rev / 100000, "0.00" ) & " L",
+		        "₹" & FORMAT( Rev, "#,##,##0" )
+		    )
+		```
+		displayFolder: 01_Core_KPIs
+		lineageTag: 8977f492-17ec-5306-b847-328737d58d59
+
+	measure 'Avg Patient Age' = COALESCE( AVERAGEX( Fact_Admissions, RELATED( Dim_Patient[Age] ) ), 0 )
+		formatString: 0.0
+		displayFolder: 01_Core_KPIs
+		lineageTag: a97aede0-82c5-5753-b0a6-7c6d2afaa09a
+
+	measure 'Avg Patient Age Label' = FORMAT( [Avg Patient Age], "0.0" ) & " yrs"
+		displayFolder: 01_Core_KPIs
+		lineageTag: 89ff88db-7172-5221-a855-2463bc4c7a73
+
+	measure 'Avg Length of Stay' = COALESCE( AVERAGE( Fact_Admissions[Length_of_Stay] ), 0 )
+		formatString: 0.0
+		displayFolder: 01_Core_KPIs
+		lineageTag: e61b6427-47ec-5186-bb6e-cfc7d3783273
+
+	measure 'Avg LOS Label' = FORMAT( [Avg Length of Stay], "0.0" ) & " days"
+		displayFolder: 01_Core_KPIs
+		lineageTag: a667e287-6715-5593-a3f6-ab148190481f
+
+	measure 'Discharge Completion Rate %' = DIVIDE( [Total Discharges], [Total Admissions], 0 )
+		formatString: 0.00%
+		displayFolder: 01_Core_KPIs
+		lineageTag: 8f0a66ba-41a4-56da-8b8f-9f9c971f2b4a
+
+	measure 'Avg Revenue per Admission' = COALESCE( AVERAGE( Fact_Admissions[Billing_Amount] ), 0 )
+		formatString: ₹#,##,##0.00
+		displayFolder: 01_Core_KPIs
+		lineageTag: 7527e062-d728-5448-a23a-45f882d38597
+
+	measure 'Avg Revenue per Patient' = DIVIDE( [Hospital Revenue], [Total Patients], 0 )
+		formatString: ₹#,##,##0.00
+		displayFolder: 01_Core_KPIs
+		lineageTag: a3a8eb50-f84e-52d9-9ac1-d291df53baab
+
+	measure 'Avg Cases per Doctor' = DIVIDE( [Total Admissions], [Total Doctors], 0 )
+		formatString: 0.0
+		displayFolder: 01_Core_KPIs
+		lineageTag: 5f9060b7-8243-543c-a481-c0de051d502e
+
+	measure 'Previous Month Revenue' = CALCULATE( [Hospital Revenue], DATEADD( Dim_Date[Date], -1, MONTH ) )
+		formatString: ₹#,##,##0.00
+		displayFolder: 02_Time_Intelligence
+		lineageTag: b4cc7a08-f314-56ff-b496-a903aae5cd71
+
+	measure 'MoM Revenue Growth %' = ```
+		VAR PrevRev = [Previous Month Revenue]
+		RETURN
+		    IF(
+		        ISBLANK( PrevRev ) || PrevRev = 0,
+		        BLANK(),
+		        DIVIDE( [Hospital Revenue] - PrevRev, PrevRev )
+		    )
+		```
+		formatString: 0.0%
+		displayFolder: 02_Time_Intelligence
+		lineageTag: dea2bab2-fca6-57ce-8d9c-1cf0aa0d4612
+
+	measure 'MoM Revenue Trend Label' = ```
+		VAR Growth = [MoM Revenue Growth %]
+		RETURN
+		    IF(
+		        ISBLANK( Growth ),
+		        "Full Period: ₹6.34 Cr",
+		        IF( Growth >= 0, "▲ +" & FORMAT( Growth, "0.0%" ) & " MoM", "▼ " & FORMAT( Growth, "0.0%" ) & " MoM" )
+		    )
+		```
+		displayFolder: 02_Time_Intelligence
+		lineageTag: cefb284d-36d1-5778-a0b0-17842a56c75b
+
+	measure 'Previous Month Admissions' = CALCULATE( [Total Admissions], DATEADD( Dim_Date[Date], -1, MONTH ) )
+		formatString: #,##,##0
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 9c85e734-1b55-5b28-a125-bf196dc7b65c
+
+	measure 'MoM Admissions Growth %' = ```
+		VAR PrevAdm = [Previous Month Admissions]
+		RETURN
+		    IF(
+		        ISBLANK( PrevAdm ) || PrevAdm = 0,
+		        BLANK(),
+		        DIVIDE( [Total Admissions] - PrevAdm, PrevAdm )
+		    )
+		```
+		formatString: 0.0%
+		displayFolder: 02_Time_Intelligence
+		lineageTag: bdc057d5-41e6-5954-9cf7-84e64060855d
+
+	measure 'MoM Admissions Trend Label' = ```
+		VAR Growth = [MoM Admissions Growth %]
+		RETURN
+		    IF(
+		        ISBLANK( Growth ),
+		        "12-Month Active Span",
+		        IF( Growth >= 0, "▲ +" & FORMAT( Growth, "0.0%" ) & " MoM", "▼ " & FORMAT( Growth, "0.0%" ) & " MoM" )
+		    )
+		```
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 27053eef-c08e-5775-8050-efa9db120e06
+
+	measure 'Previous Month Patients' = CALCULATE( [Total Patients], DATEADD( Dim_Date[Date], -1, MONTH ) )
+		formatString: #,##,##0
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 738770fd-cdc1-53c3-b4a3-e5b78299aaad
+
+	measure 'MoM Patients Growth %' = ```
+		VAR PrevPat = [Previous Month Patients]
+		RETURN
+		    IF(
+		        ISBLANK( PrevPat ) || PrevPat = 0,
+		        BLANK(),
+		        DIVIDE( [Total Patients] - PrevPat, PrevPat )
+		    )
+		```
+		formatString: 0.0%
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 4708e89d-3f19-5bba-a22e-70fa3f6997b8
+
+	measure 'MoM Patients Trend Label' = ```
+		VAR Growth = [MoM Patients Growth %]
+		RETURN
+		    IF(
+		        ISBLANK( Growth ),
+		        "651 Unique Registry",
+		        IF( Growth >= 0, "▲ +" & FORMAT( Growth, "0.0%" ) & " MoM", "▼ " & FORMAT( Growth, "0.0%" ) & " MoM" )
+		    )
+		```
+		displayFolder: 02_Time_Intelligence
+		lineageTag: b5956b10-843c-5458-acfc-cd12bf9ab783
+
+	measure 'Cumulative Revenue' = ```
+		CALCULATE(
+		    [Hospital Revenue],
+		    FILTER(
+		        ALLSELECTED( Dim_Date[Date] ),
+		        Dim_Date[Date] <= MAX( Dim_Date[Date] )
+		    )
+		)
+		```
+		formatString: ₹#,##,##0.00
+		displayFolder: 02_Time_Intelligence
+		lineageTag: dc870470-0668-5e92-9ef7-3fea40eeb2b2
+
+	measure 'Revenue 3M Moving Avg' = ```
+		AVERAGEX(
+		    DATESINPERIOD(
+		        Dim_Date[Date],
+		        LASTDATE( Dim_Date[Date] ),
+		        -3,
+		        MONTH
+		    ),
+		    [Hospital Revenue]
+		)
+		```
+		formatString: ₹#,##,##0.00
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 9efd8617-2da5-58d6-834c-0a8fb0583c09
+
+	measure 'Monthly Discharges (By Discharge Date)' = ```
+		COALESCE(
+		    CALCULATE(
+		        COUNTROWS( Fact_Admissions ),
+		        Fact_Admissions[Admission_Status] = "Discharged",
+		        USERELATIONSHIP( Fact_Admissions[Discharge_Date], Dim_Date[Date] )
+		    ),
+		    0
+		)
+		```
+		formatString: #,##,##0
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 27c06725-c506-5aff-874b-ed08e768a7aa
+
+	measure 'Net Inpatient Variance' = [Total Admissions] - [Monthly Discharges (By Discharge Date)]
+		formatString: #,##,##0
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 51109ee6-7c0b-5726-9c9e-50a99d670ea1
+
+	measure 'Peak Revenue Month' = ```
+		VAR MonthTbl = SUMMARIZE( ALLSELECTED( Dim_Date ), Dim_Date[Month_Year], "Rev", [Hospital Revenue] )
+		RETURN COALESCE( MAXX( TOPN( 1, MonthTbl, [Rev], DESC ), Dim_Date[Month_Year] ), "N/A" )
+		```
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 01a412d3-07b6-5960-adbb-495f788bc0ff
+
+	measure 'Peak Admission Weekday' = ```
+		VAR DayTbl = SUMMARIZE( ALLSELECTED( Dim_Date ), Dim_Date[Weekday], "Cases", [Total Admissions] )
+		RETURN COALESCE( MAXX( TOPN( 1, DayTbl, [Cases], DESC ), Dim_Date[Weekday] ), "N/A" )
+		```
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 637a2d0a-9ee9-51b8-a298-42e792c83fc6
+
+	measure 'Weekend vs Weekday Admission %' = ```
+		VAR WkndAdm = CALCULATE( [Total Admissions], Dim_Date[Is_Weekend] = "Weekend" )
+		VAR WkdyAdm = CALCULATE( [Total Admissions], Dim_Date[Is_Weekend] = "Weekday" )
+		RETURN FORMAT( DIVIDE( WkdyAdm, [Total Admissions], 0 ), "0%" ) & " Wkdy / " & FORMAT( DIVIDE( WkndAdm, [Total Admissions], 0 ), "0%" ) & " Wknd"
+		```
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 1270da31-5ac6-524f-8ea2-7fa1f2003717
+
+	measure 'Avg Daily Admissions' = ```
+		VAR ActiveDays = CALCULATE( DISTINCTCOUNT( Fact_Admissions[Admission_Date] ) )
+		RETURN DIVIDE( [Total Admissions], ActiveDays, 0 )
+		```
+		formatString: 0.0
+		displayFolder: 02_Time_Intelligence
+		lineageTag: 9934427e-a307-560b-a070-1ef575ba66f5
+
+	measure 'Returning Patients' = COALESCE( CALCULATE( DISTINCTCOUNT( Fact_Admissions[Patient_ID] ), Dim_Patient[Patient_Loyalty] = "Returning" ), 0 )
+		formatString: #,##,##0
+		displayFolder: 03_Patient_Analytics
+		lineageTag: 8b62294d-5710-5816-8514-3ed80b015201
+
+	measure 'Single-Visit Patients' = COALESCE( CALCULATE( DISTINCTCOUNT( Fact_Admissions[Patient_ID] ), Dim_Patient[Patient_Loyalty] = "Single-Visit" ), 0 )
+		formatString: #,##,##0
+		displayFolder: 03_Patient_Analytics
+		lineageTag: cd0d85eb-e7d0-55c7-9c0f-1fb6cf561ec8
+
+	measure 'Returning Patient Ratio %' = DIVIDE( [Returning Patients], [Total Patients], 0 )
+		formatString: 0.0%
+		displayFolder: 03_Patient_Analytics
+		lineageTag: b76bc34d-eea1-5ea6-8a73-6aa7f7cecdd9
+
+	measure 'New vs Returning Ratio Label' = ```
+		VAR RetPct = [Returning Patient Ratio %]
+		VAR NewPct = 1 - RetPct
+		RETURN
+		    FORMAT( NewPct, "0%" ) & " New / " & FORMAT( RetPct, "0%" ) & " Repeat"
+		```
+		displayFolder: 03_Patient_Analytics
+		lineageTag: 7d3569c1-646c-59ba-9c3b-6f71df7b8943
+
+	measure 'Top 10 Patient Revenue' = ```
+		VAR CurPat = SELECTEDVALUE( Dim_Patient[Patient_Name] )
+		VAR Top10Tbl = TOPN( 10, ALLSELECTED( Dim_Patient[Patient_Name] ), [Hospital Revenue], DESC )
+		RETURN
+		    IF(
+		        CurPat IN Top10Tbl,
+		        [Hospital Revenue],
+		        BLANK()
+		    )
+		```
+		formatString: ₹#,##,##0.00
+		displayFolder: 03_Patient_Analytics
+		lineageTag: 76890f5e-3cad-55c3-915e-087e0e010518
+
+	measure 'Department Revenue Share %' = DIVIDE( [Hospital Revenue], CALCULATE( [Hospital Revenue], ALLSELECTED( Dim_Department ) ), 0 )
+		formatString: 0.0%
+		displayFolder: 04_Dept_&_Doctor
+		lineageTag: 47829ef1-59e5-5bda-bf8f-8d18c9691b55
+
+	measure 'Highest Revenue Department' = ```
+		VAR DeptTbl = SUMMARIZE( ALLSELECTED( Dim_Department ), Dim_Department[Department_Name], "Rev", [Hospital Revenue] )
+		RETURN MAXX( TOPN( 1, DeptTbl, [Rev], DESC ), Dim_Department[Department_Name] )
+		```
+		displayFolder: 04_Dept_&_Doctor
+		lineageTag: bd1eee30-389b-5134-8c9b-1954d2bb7b7e
+
+	measure 'Highest Occupancy Department' = ```
+		VAR DeptOccTbl = SUMMARIZE( ALLSELECTED( Dim_Department ), Dim_Department[Department_Name], "Occ", [Bed Occupancy Rate] )
+		RETURN MAXX( TOPN( 1, DeptOccTbl, [Occ], DESC ), Dim_Department[Department_Name] )
+		```
+		displayFolder: 04_Dept_&_Doctor
+		lineageTag: ad0bd88c-cfca-5dfc-bb20-09e362d06fa8
+
+	measure 'Top Revenue Doctor' = ```
+		VAR DocTbl = SUMMARIZE( ALLSELECTED( Dim_Doctor ), Dim_Doctor[Doctor_Name], "Rev", [Hospital Revenue] )
+		RETURN MAXX( TOPN( 1, DocTbl, [Rev], DESC ), Dim_Doctor[Doctor_Name] )
+		```
+		displayFolder: 04_Dept_&_Doctor
+		lineageTag: 74e44379-60a8-5ffd-a1be-d5b7a5dcce52
+
+	measure 'Doctor Revenue Rank' = RANKX( ALLSELECTED( Dim_Doctor[Doctor_Name] ), [Hospital Revenue], , DESC, DENSE )
+		formatString: 0
+		displayFolder: 04_Dept_&_Doctor
+		lineageTag: 83b183d6-8132-5989-9442-ac0211412dbb
+
+	measure 'Doctor Utilization Status' = ```
+		VAR Cases = [Total Admissions]
+		VAR TotalAdmAllDocs = CALCULATE( [Total Admissions], ALLSELECTED( Dim_Doctor[Doctor_Name] ) )
+		VAR TotalDocsAll = CALCULATE( [Total Doctors], ALLSELECTED( Dim_Doctor[Doctor_Name] ) )
+		VAR AvgCases = DIVIDE( TotalAdmAllDocs, TotalDocsAll, 0 )
+		RETURN
+		    SWITCH(
+		        TRUE(),
+		        Cases = 0, "Available",
+		        Cases >= AvgCases * 1.15, "High Load",
+		        Cases >= AvgCases * 0.85, "Optimal",
+		        "Available"
+		    )
+		```
+		displayFolder: 04_Dept_&_Doctor
+		lineageTag: 1bed348e-493d-55b2-af38-4ea9d3464de6
+
+	measure 'Active Inpatient Billing Estimate' = COALESCE( CALCULATE( SUM( Fact_Admissions[Billing_Amount] ), Fact_Admissions[Admission_Status] = "Admitted" ), 0 )
+		formatString: ₹#,##,##0.00
+		displayFolder: 05_Revenue_Analytics
+		lineageTag: 7a663adf-a186-51e4-9d39-4d1084a431bd
+
+	measure 'Discharged Realized Revenue' = COALESCE( CALCULATE( SUM( Fact_Admissions[Billing_Amount] ), Fact_Admissions[Admission_Status] = "Discharged" ), 0 )
+		formatString: ₹#,##,##0.00
+		displayFolder: 05_Revenue_Analytics
+		lineageTag: 01365e34-1ace-5760-a4f2-c43872497dc8
+
+	measure 'Total Distinct Diseases' = COALESCE( DISTINCTCOUNT( Fact_Admissions[Disease_ID] ), 0 )
+		formatString: #,##,##0
+		displayFolder: 06_Clinical_&_Disease
+		lineageTag: 2c526851-5ba2-5b39-9280-8f094f7f4a00
+
+	measure 'Most Prevalent Disease' = ```
+		VAR DisTbl = SUMMARIZE( ALLSELECTED( Dim_Disease ), Dim_Disease[Disease_Name], "Cases", [Total Admissions] )
+		RETURN MAXX( TOPN( 1, DisTbl, [Cases], DESC ), Dim_Disease[Disease_Name] )
+		```
+		displayFolder: 06_Clinical_&_Disease
+		lineageTag: 46dd604d-ca77-53a4-b044-5a1951514d09
+
+	measure 'Highest Treatment Cost Disease' = ```
+		VAR DisCostTbl = SUMMARIZE( ALLSELECTED( Dim_Disease ), Dim_Disease[Disease_Name], "AvgCost", [Avg Revenue per Admission] )
+		RETURN MAXX( TOPN( 1, DisCostTbl, [AvgCost], DESC ), Dim_Disease[Disease_Name] )
+		```
+		displayFolder: 06_Clinical_&_Disease
+		lineageTag: 6cb687ef-2051-53a3-ba53-715783b33469
+
+	measure 'Longest Avg Stay Condition' = ```
+		VAR DisLosTbl = SUMMARIZE( ALLSELECTED( Dim_Disease ), Dim_Disease[Disease_Name], "AvgStay", [Avg Length of Stay] )
+		RETURN MAXX( TOPN( 1, DisLosTbl, [AvgStay], DESC ), Dim_Disease[Disease_Name] )
+		```
+		displayFolder: 06_Clinical_&_Disease
+		lineageTag: c707d7e1-82d9-5db3-a363-26c5a6229cfc
+
+	measure 'Disease Admission Share %' = DIVIDE( [Total Admissions], CALCULATE( [Total Admissions], ALLSELECTED( Dim_Disease ) ), 0 )
+		formatString: 0.0%
+		displayFolder: 06_Clinical_&_Disease
+		lineageTag: 372295df-f3a0-5f2d-bf89-12074f435f3f
+
+	measure 'Top 5 Disease Share %' = ```
+		VAR CurrentDisease = SELECTEDVALUE( Dim_Disease[Disease_Name] )
+		VAR Top5Tbl = TOPN( 5, ALLSELECTED( Dim_Disease[Disease_Name] ), [Total Admissions], DESC )
+		RETURN
+		    IF(
+		        CurrentDisease IN Top5Tbl,
+		        [Disease Admission Share %],
+		        BLANK()
+		    )
+		```
+		formatString: 0.0%
+		displayFolder: 06_Clinical_&_Disease
+		lineageTag: 9ac90ea5-9d7a-55a3-a0e3-a5d837a5197d
+
+	measure 'Total Beds' = COALESCE( SUM( Dim_Department[Bed_Capacity] ), MAX( Hospital_Capacity[Total_Beds] ) )
+		formatString: #,##,##0
+		displayFolder: 07_Bed_Occupancy
+		lineageTag: 996b95ab-7653-5c3a-9630-c8d28811505d
+
+	measure 'Occupied Beds' = ```
+		VAR ActiveBedCount =
+		    CALCULATE(
+		        DISTINCTCOUNT( Fact_Admissions[Bed_Number] ),
+		        Fact_Admissions[Admission_Status] = "Admitted"
+		    )
+		RETURN
+		    MIN( ActiveBedCount, [Total Beds] )
+		```
+		formatString: #,##,##0
+		displayFolder: 07_Bed_Occupancy
+		lineageTag: cff3b04f-e2d7-5ac2-9b38-5f2076c36c56
+
+	measure 'Available Beds' = MAX( 0, [Total Beds] - [Occupied Beds] )
+		formatString: #,##,##0
+		displayFolder: 07_Bed_Occupancy
+		lineageTag: 15495951-783c-5aaa-b7eb-02832edd4423
+
+	measure 'Occupied vs Total Beds Label' = FORMAT( [Occupied Beds], "#,0" ) & " / " & FORMAT( [Total Beds], "#,0" )
+		displayFolder: 07_Bed_Occupancy
+		lineageTag: 47122b3d-9b28-548e-92c2-94c30fdf127d
+
+	measure 'Bed Occupancy Rate' = DIVIDE( [Occupied Beds], [Total Beds], 0 )
+		formatString: 0.0%
+		displayFolder: 07_Bed_Occupancy
+		lineageTag: 8504bbbe-bffa-58b2-a3d8-7bd01ef13272
+
+	measure 'Target Occupancy Rate' = 0.80
+		formatString: 0.0%
+		displayFolder: 07_Bed_Occupancy
+		lineageTag: bd09d809-8228-52f2-94f8-fd06c904e13f
+
+	measure 'Bed Turnover Rate' = DIVIDE( [Total Discharges], [Total Beds], 0 )
+		formatString: 0.00
+		displayFolder: 07_Bed_Occupancy
+		lineageTag: 58d73231-dbfc-5a07-ad73-746fa6fb1ac1
+
+	measure 'Capacity Status' = ```
+		VAR Occ = [Bed Occupancy Rate]
+		RETURN
+		    SWITCH(
+		        TRUE(),
+		        Occ >= 0.80, "Near Capacity",
+		        Occ >= 0.45, "Optimal",
+		        "Underutilized"
+		    )
+		```
+		displayFolder: 07_Bed_Occupancy
+		lineageTag: c97b2e45-8730-5204-9e14-04054eca022f
+
+	measure 'Avg Daily Occupied Beds' = ```
+		AVERAGEX(
+		    VALUES( Dim_Date[Date] ),
+		    VAR CurDate = Dim_Date[Date]
+		    RETURN
+		        MIN(
+		            [Total Beds],
+		            CALCULATE(
+		                DISTINCTCOUNT( Fact_Admissions[Bed_Number] ),
+		                REMOVEFILTERS( Dim_Date ),
+		                Fact_Admissions[Admission_Date] <= CurDate,
+		                Fact_Admissions[Discharge_Date] > CurDate
+		            )
+		        )
+		)
+		```
+		formatString: 0.0
+		displayFolder: 07_Bed_Occupancy
+		lineageTag: 6f2c2ca6-e0e6-573a-b687-c0162021b04f
+
+	measure 'Avg Daily Available Beds' = MAX( 0, [Total Beds] - [Avg Daily Occupied Beds] )
+		formatString: 0.0
+		displayFolder: 07_Bed_Occupancy
+		lineageTag: 92e3aafb-c5c1-5e68-a6a6-05bdc9eedd24
+
+	measure 'CF Occupancy Color' = ```
+		VAR Occ = [Bed Occupancy Rate]
+		RETURN
+		    SWITCH(
+		        TRUE(),
+		        Occ >= 0.80, "#E11D48",
+		        Occ >= 0.45, "#0D9488",
+		        "#F59E0B"
+		    )
+		```
+		displayFolder: 08_Conditional_Formatting
+		lineageTag: ce756276-1b82-5d78-9eb6-968e648a2dab
+
+	measure 'CF MoM Growth Color' = ```
+		VAR G = [MoM Revenue Growth %]
+		RETURN
+		    IF(
+		        ISBLANK( G ),
+		        "#64748B",
+		        IF( G >= 0, "#10B981", "#E11D48" )
+		    )
+		```
+		displayFolder: 08_Conditional_Formatting
+		lineageTag: 3874d3c4-8075-5ef4-93bf-12130f95b268
+
+	measure 'CF Capacity Badge Color' = ```
+		SWITCH(
+		    [Capacity Status],
+		    "Near Capacity", "#E11D48",
+		    "Optimal", "#10B981",
+		    "#F59E0B"
+		)
+		```
+		displayFolder: 08_Conditional_Formatting
+		lineageTag: 40358335-7c89-5d99-a152-1f570226ab41
+
+	measure 'CF Utilization Status Color' = ```
+		SWITCH(
+		    [Doctor Utilization Status],
+		    "High Load", "#F59E0B",
+		    "Optimal", "#10B981",
+		    "#0284C7"
+		)
+		```
+		displayFolder: 08_Conditional_Formatting
+		lineageTag: 469b6e6d-8efa-5695-8276-87f778b5d80f
+
+	measure 'Additional Beds' = SELECTEDVALUE( Param_Additional_Beds[Value], 0 )
+		formatString: +#,0;-#,0;0
+		displayFolder: 09_WhatIf_Simulation
+		lineageTag: fd1bc7a5-c481-5b56-9c06-4ee0d1bd98b7
+
+	measure 'Simulated Total Beds' = MAX( 1, [Total Beds] + [Additional Beds] )
+		formatString: #,##,##0
+		displayFolder: 09_WhatIf_Simulation
+		lineageTag: cde49d85-4fac-5970-8ac8-5fcd82917e7e
+
+	measure 'Simulated Occupancy Rate' = DIVIDE( [Occupied Beds], [Simulated Total Beds], 0 )
+		formatString: 0.0%
+		displayFolder: 09_WhatIf_Simulation
+		lineageTag: 18cd0739-7be9-548a-888b-8a9a11f91b57
+
+	measure 'Cost Sensitivity %' = DIVIDE( SELECTEDVALUE( Param_Cost_Sensitivity[Value], 0 ), 100, 0 )
+		formatString: +0%;-0%;0%
+		displayFolder: 09_WhatIf_Simulation
+		lineageTag: 68bb5d75-ac3f-55cf-af24-59ff34379682
+
+	measure 'Projected Revenue' = [Hospital Revenue] * ( 1 + [Cost Sensitivity %] )
+		formatString: ₹#,##,##0.00
+		displayFolder: 09_WhatIf_Simulation
+		lineageTag: 27cbde09-77ee-52ba-9ed4-5dc77c646508
+
+	measure 'Projected Revenue (Cr/L)' = ```
+		VAR Rev = [Projected Revenue]
+		RETURN
+		    SWITCH(
+		        TRUE(),
+		        Rev >= 10000000, "₹" & FORMAT( Rev / 10000000, "0.00" ) & " Cr",
+		        Rev >= 100000,   "₹" & FORMAT( Rev / 100000, "0.00" ) & " L",
+		        "₹" & FORMAT( Rev, "#,##,##0" )
+		    )
+		```
+		displayFolder: 09_WhatIf_Simulation
+		lineageTag: eb427396-9473-5555-a739-a16519602573
+
+	measure 'Executive Smart Narrative' = ```
+		VAR TopDept = [Highest Revenue Department]
+		VAR TopDeptRev = CALCULATE( [Hospital Revenue (Cr/L)], FILTER( ALLSELECTED( Dim_Department ), Dim_Department[Department_Name] = TopDept ) )
+		VAR TopDis = [Most Prevalent Disease]
+		VAR HighOccDept = [Highest Occupancy Department]
+		VAR HighOccVal = CALCULATE( [Bed Occupancy Rate], FILTER( ALLSELECTED( Dim_Department ), Dim_Department[Department_Name] = HighOccDept ) )
+		RETURN
+		    "AI Insight: " & TopDept & " leads revenue at " & TopDeptRev & " | Most prevalent diagnosis: " & TopDis & " | Highest ward load: " & HighOccDept & " (" & FORMAT( HighOccVal, "0.0%" ) & " occupancy)."
+		```
+		displayFolder: 10_Smart_Narratives
+		lineageTag: 5726b506-1ffa-53b5-ac0d-063a1f2769ab
+
+	measure 'Patient Smart Narrative' = ```
+		VAR RetPct = FORMAT( [Returning Patient Ratio %], "0.0%" )
+		RETURN
+		    "Patient Cohort Insight: " & FORMAT( [Total Patients], "#,##,##0" ) & " unique patients generated " & FORMAT( [Total Admissions], "#,##,##0" ) & " admissions (" & RetPct & " repeat-visit loyalty) with avg age " & [Avg Patient Age Label] & "."
+		```
+		displayFolder: 10_Smart_Narratives
+		lineageTag: 600c8f9b-a81a-50e1-9c4e-7f84e3b6eeb0
+
+	measure 'Revenue Smart Narrative' = ```
+		VAR PeakM = [Peak Revenue Month]
+		VAR DeltaPct = FORMAT( [Cost Sensitivity %], "+0%;-0%;0%" )
+		RETURN
+		    "Financial Insight: Peak billing month is " & PeakM & " | Avg bill per case: ₹" & FORMAT( [Avg Revenue per Admission], "#,##,##0" ) & " | What-If adjustment (" & DeltaPct & ") projects " & [Projected Revenue (Cr/L)] & "."
+		```
+		displayFolder: 10_Smart_Narratives
+		lineageTag: c87586b4-dd44-5ca2-8922-1f204c73576c
+
+	measure 'Operations Peak Summary' = "Flow Insight: Peak intake day is " & [Peak Admission Weekday] & " | Split: " & [Weekend vs Weekday Admission %] & " | Avg daily intake: " & FORMAT( [Avg Daily Admissions], "0.0" ) & " cases/day | Completion: " & FORMAT( [Discharge Completion Rate %], "0.0%" ) & "."
+		displayFolder: 10_Smart_Narratives
+		lineageTag: b6f65445-fa47-566f-b01b-57c1e26f8d64
+
+	measure 'Disease Smart Narrative' = "Clinical Insight: " & [Most Prevalent Disease] & " drives highest volume, while " & [Highest Treatment Cost Disease] & " carries highest avg treatment cost and " & [Longest Avg Stay Condition] & " requires the longest avg stay."
+		displayFolder: 10_Smart_Narratives
+		lineageTag: 4e670aa5-d3b8-5359-a68a-d7b5df45a3d5
+
+	measure 'Capacity Smart Narrative' = ```
+		VAR DeltaBeds = [Additional Beds]
+		VAR BedSign = IF( DeltaBeds >= 0, "+" & FORMAT( DeltaBeds, "0" ), FORMAT( DeltaBeds, "0" ) )
+		RETURN
+		    "Capacity Insight: " & [Highest Occupancy Department] & " has peak ward pressure | Simulating " & BedSign & " beds adjusts hospital occupancy from " & FORMAT( [Bed Occupancy Rate], "0.0%" ) & " to " & FORMAT( [Simulated Occupancy Rate], "0.0%" ) & "."
+		```
+		displayFolder: 10_Smart_Narratives
+		lineageTag: 1ac6a77c-19b2-538e-aaa9-8dc55f00739b
+
+	measure 'DrillThrough Context Title' = ```
+		VAR DeptSel = SELECTEDVALUE( Dim_Department[Department_Name] )
+		VAR DocSel = SELECTEDVALUE( Dim_Doctor[Doctor_Name] )
+		VAR DisSel = SELECTEDVALUE( Dim_Disease[Disease_Name] )
+		VAR ContextText = COALESCE( DeptSel, COALESCE( DocSel, COALESCE( DisSel, "All Clinical Cases" ) ) )
+		RETURN
+		    "Clinical Case Audit — " & ContextText
+		```
+		displayFolder: 10_Smart_Narratives
+		lineageTag: 9e48921d-04de-508b-9d73-72b898f9808c
+
+	column _Placeholder
+		dataType: string
+		isHidden
+		lineageTag: a9199865-2e03-5569-9ba4-6d06bcff9d0e
+		summarizeBy: none
+		sourceColumn: _Placeholder
+
+	partition _Measures = m
+		mode: import
+		source =
+			let
+				Source = #table({"_Placeholder"}, {{"1"}}),
+				Typed = Table.TransformColumnTypes(Source, {{"_Placeholder", type text}})
+			in
+				Typed

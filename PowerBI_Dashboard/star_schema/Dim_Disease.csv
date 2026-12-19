@@ -1,0 +1,12 @@
+Disease_ID,Disease_Name,Primary_Department,Clinical_Category
+DIS-01,Anemia Care,Gynecology,Hematological
+DIS-02,Arthritis,Orthopedics,Musculoskeletal
+DIS-03,Asthma,Pediatrics,Respiratory
+DIS-04,Cancer,Oncology,Oncology
+DIS-05,Diabetes,General Medicine,Metabolic & Endocrine
+DIS-06,Eczema,Dermatology,Dermatological
+DIS-07,Fracture Care,Orthopedics,Musculoskeletal
+DIS-08,Heart Disease,Cardiology,Cardiovascular
+DIS-09,Hypertension,Cardiology,Cardiovascular
+DIS-10,Migraine,Neurology,Neurological
+DIS-11,Pneumonia,General Medicine,Respiratory

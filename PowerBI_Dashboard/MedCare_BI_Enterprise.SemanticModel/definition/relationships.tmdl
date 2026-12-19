@@ -1,0 +1,24 @@
+relationship 60926560-3369-54a5-b97d-89a0520d7758
+	fromColumn: Fact_Admissions.Patient_ID
+	toColumn: Dim_Patient.Patient_ID
+
+relationship 48823894-6c44-5628-9e5e-1473b4d42adc
+	fromColumn: Fact_Admissions.Doctor_ID
+	toColumn: Dim_Doctor.Doctor_ID
+
+relationship d3cd1018-4621-5e3d-8aff-0cefe8138712
+	fromColumn: Fact_Admissions.Department_ID
+	toColumn: Dim_Department.Department_ID
+
+relationship 717d2312-e578-528b-a678-aaca8a7136ca
+	fromColumn: Fact_Admissions.Disease_ID
+	toColumn: Dim_Disease.Disease_ID
+
+relationship b22bb070-5226-5c5c-97e9-57dbf39ea7cd
+	fromColumn: Fact_Admissions.Admission_Date
+	toColumn: Dim_Date.Date
+
+relationship 182bde77-0c1b-5280-91a0-4214c8b69a9b
+	isActive: false
+	fromColumn: Fact_Admissions.Discharge_Date
+	toColumn: Dim_Date.Date

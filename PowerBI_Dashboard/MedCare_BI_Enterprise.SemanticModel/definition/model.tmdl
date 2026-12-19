@@ -1,0 +1,24 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+	annotation PBI_QueryOrder = ["Fact_Admissions","Dim_Patient","Dim_Doctor","Dim_Department","Dim_Disease","Dim_Date","Hospital_Capacity","_Measures"]
+
+	annotation __PBI_TimeIntelligenceEnabled = 0
+
+	annotation PBI_ProTooling = ["DevMode"]
+
+ref table Fact_Admissions
+ref table Dim_Patient
+ref table Dim_Doctor
+ref table Dim_Department
+ref table Dim_Disease
+ref table Dim_Date
+ref table Hospital_Capacity
+ref table _Measures
+ref table Param_Additional_Beds
+ref table Param_Cost_Sensitivity

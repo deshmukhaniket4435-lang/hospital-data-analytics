@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-3 mb-4">
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Total Revenue</div>
+      <div class="kpi-value" id="revTotal">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Avg Billing Amount</div>
+      <div class="kpi-value" id="revAvgBilling">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Highest Revenue Month</div>
+      <div class="kpi-value fs-6" id="revHighMonth">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Lowest Revenue Month</div>
+      <div class="kpi-value fs-6" id="revLowMonth">--</div>
+    </div>
+  </div>
+</div>
+
+<div class="card-analytics p-3 mb-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h6 class="fw-bold mb-0"><i class="fa-solid fa-chart-line text-primary me-2"></i>Monthly Revenue Trend</h6>
+    <span class="badge bg-info-subtle text-primary-emphasis small">Click month</span>
+  </div>
+  <div class="chart-container"><canvas id="revMonthlyLineChart" class="interactive-canvas"></canvas></div>
+</div>
+
+<div class="row g-3">
+  <div class="col-lg-7">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-chart-bar text-teal me-2"></i>Department-wise Revenue</h6>
+        <span class="badge bg-info-subtle text-primary-emphasis small">Click bar</span>
+      </div>
+      <div class="chart-container"><canvas id="revDeptBarChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-chart-pie text-primary me-2"></i>Revenue Distribution</h6>
+        <span class="badge bg-info-subtle text-primary-emphasis small">Click slice</span>
+      </div>
+      <div class="chart-container"><canvas id="revDistPieChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+</div>
+
+{% include "_patient_table.html" %}
+{% endblock %}

@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-3 mb-4">
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Distinct Diseases</div>
+      <div class="kpi-value" id="disDistinct">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Most Common Disease</div>
+      <div class="kpi-value fs-5" id="disMostCommon">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Top Revenue Disease</div>
+      <div class="kpi-value fs-5" id="disHighestRev">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Top Disease Avg Bill</div>
+      <div class="kpi-value" id="disTopAvgBill">--</div>
+    </div>
+  </div>
+</div>
+
+<div class="card-analytics p-3 mb-4 no-print">
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+    <span class="fw-bold small text-primary"><i class="fa-solid fa-hand-pointer me-1"></i>Click Any Disease to View Gender Split, Age Distribution, Departments &amp; Patient List</span>
+  </div>
+  <div class="d-flex flex-wrap gap-2" id="diseaseQuickPills"></div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-7">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-chart-bar text-primary me-2"></i>Most Common Diseases</h6>
+        <span class="badge bg-info-subtle text-primary-emphasis small">Click bar</span>
+      </div>
+      <div class="chart-container"><canvas id="disCommonBarChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-chart-pie text-teal me-2"></i>Disease Distribution</h6>
+        <span class="badge bg-info-subtle text-primary-emphasis small">Click slice</span>
+      </div>
+      <div class="chart-container"><canvas id="disDistPieChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+</div>
+
+<div class="card-analytics p-3">
+  <h6 class="fw-bold mb-3"><i class="fa-solid fa-notes-medical text-primary me-2"></i>Disease &amp; Department Burden Summary <small class="text-muted fw-normal">(Click a row to filter)</small></h6>
+  <div class="table-responsive">
+    <table class="table table-hover table-analytics mb-0">
+      <thead>
+        <tr>
+          <th>Diagnosis</th>
+          <th>Primary Department</th>
+          <th>Unique Patients</th>
+          <th>Total Cases</th>
+          <th>Total Revenue</th>
+          <th>Avg Billing</th>
+          <th>Avg Stay</th>
+        </tr>
+      </thead>
+      <tbody id="diseaseTableBody"></tbody>
+    </table>
+  </div>
+</div>
+
+{% include "_patient_table.html" %}
+{% endblock %}

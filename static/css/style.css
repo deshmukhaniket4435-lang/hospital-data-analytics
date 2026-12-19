@@ -1,0 +1,469 @@
+/* ==========================================================================
+   Hospital Data Analytics Dashboard - Theme & Layout Styles
+   Theme: Clean White + Medical Blue (#0284c7 / #0f3d5e) & Teal (#0d9488)
+   ========================================================================== */
+
+:root {
+  --bg-body: #f4f8fb;
+  --bg-surface: #ffffff;
+  --navy-deep: #0f3d5e;
+  --blue-primary: #0284c7;
+  --blue-soft: #e0f2fe;
+  --teal-primary: #0d9488;
+  --teal-accent: #14b8a6;
+  --teal-soft: #ccfbf1;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border-light: #e2e8f0;
+  --sidebar-width: 265px;
+  --shadow-sm: 0 2px 10px rgba(15, 61, 94, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 61, 94, 0.08);
+  --radius-md: 14px;
+  --radius-sm: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* ==================== LOGIN PAGE ==================== */
+.login-body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f3d5e 0%, #0284c7 52%, #0d9488 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.login-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 25px 55px rgba(15, 23, 42, 0.25);
+  overflow: hidden;
+  max-width: 920px;
+  width: 100%;
+}
+
+.login-brand-pane {
+  background: linear-gradient(160deg, #0f3d5e 0%, #0d9488 100%);
+  color: #ffffff;
+  padding: 2.75rem;
+}
+
+.login-form-pane {
+  padding: 2.75rem;
+}
+
+/* ==================== APP SHELL & SIDEBAR ==================== */
+.app-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  background: linear-gradient(180deg, #0f3d5e 0%, #0b2d47 100%);
+  color: #e2e8f0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1040;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.28s ease;
+  box-shadow: 4px 0 20px rgba(15, 23, 42, 0.08);
+}
+
+.sidebar-header {
+  padding: 1.25rem 1.35rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, var(--teal-accent), var(--blue-primary));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.85rem 0.75rem;
+}
+
+.sidebar-section-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+  padding: 0.65rem 0.85rem 0.35rem;
+  font-weight: 600;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.62rem 0.9rem;
+  margin-bottom: 0.2rem;
+  border-radius: 10px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.sidebar-link i {
+  width: 20px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #7dd3fc;
+  transition: color 0.2s ease;
+}
+
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.sidebar-link.active {
+  background: linear-gradient(90deg, rgba(20, 184, 166, 0.95), rgba(2, 132, 199, 0.95));
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.35);
+}
+
+.sidebar-link.active i {
+  color: #ffffff;
+}
+
+.sidebar-footer {
+  padding: 0.9rem 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ==================== MAIN CONTENT AREA ==================== */
+.main-content {
+  margin-left: var(--sidebar-width);
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  transition: margin-left 0.28s ease;
+}
+
+.topbar {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-light);
+  padding: 0.85rem 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+
+.page-body {
+  padding: 1.5rem 1.75rem 2.5rem;
+}
+
+/* ==================== CARDS & KPI WIDGETS ==================== */
+.card-analytics {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.card-analytics:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.2rem;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  height: 100%;
+}
+
+.kpi-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.kpi-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3.5px;
+  background: linear-gradient(90deg, var(--blue-primary), var(--teal-accent));
+}
+
+.kpi-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.kpi-icon.blue { background: #e0f2fe; color: #0284c7; }
+.kpi-icon.teal { background: #ccfbf1; color: #0d9488; }
+.kpi-icon.navy { background: #e2e8f0; color: #0f3d5e; }
+.kpi-icon.cyan { background: #cffafe; color: #0891b2; }
+.kpi-icon.emerald { background: #d1fae5; color: #059669; }
+.kpi-icon.amber { background: #fef3c7; color: #d97706; }
+
+.kpi-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.25rem;
+}
+
+.kpi-value {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+  line-height: 1.2;
+}
+
+/* ==================== FILTER PANEL ==================== */
+.filter-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.35rem;
+}
+
+.filter-panel .form-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.btn-teal {
+  background: linear-gradient(135deg, var(--teal-primary), var(--teal-accent));
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-teal:hover {
+  background: linear-gradient(135deg, #0f766e, #0d9488);
+  color: #ffffff;
+}
+
+.btn-medical {
+  background: linear-gradient(135deg, var(--navy-deep), var(--blue-primary));
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-medical:hover {
+  background: linear-gradient(135deg, #0a2a42, #0369a1);
+  color: #ffffff;
+}
+
+/* ==================== CHARTS & TABLES ==================== */
+.chart-container {
+  position: relative;
+  height: 310px;
+  width: 100%;
+}
+
+.chart-container-lg {
+  position: relative;
+  height: 360px;
+  width: 100%;
+}
+
+.table-analytics thead th {
+  background-color: #f1f7fb;
+  color: var(--navy-deep);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-weight: 700;
+  border-bottom: 2px solid var(--border-light);
+  white-space: nowrap;
+}
+
+.table-analytics tbody td {
+  font-size: 0.87rem;
+  vertical-align: middle;
+}
+
+/* ==================== AI INSIGHTS ==================== */
+.insight-card {
+  border-left: 4px solid var(--teal-primary);
+  background: #f8fcfd;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  transition: transform 0.18s ease;
+}
+
+.insight-card:hover {
+  transform: translateY(-2px);
+}
+
+/* ==================== DROPZONE ==================== */
+.upload-dropzone {
+  border: 2px dashed #7dd3fc;
+  border-radius: 14px;
+  background: #f8fcff;
+  padding: 2.2rem 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.upload-dropzone:hover,
+.upload-dropzone.dragover {
+  border-color: var(--teal-primary);
+  background: #f0fdfa;
+}
+
+/* ==================== INTERACTIVE DRILL-DOWN STYLES ==================== */
+html {
+  scroll-behavior: smooth;
+}
+
+.interactive-card {
+  cursor: pointer;
+  border: 1.5px solid var(--border-light);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.interactive-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--blue-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.interactive-card.selected-card {
+  border-color: var(--teal-primary);
+  background: linear-gradient(135deg, #ffffff 0%, #f0fdfa 100%);
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.16);
+}
+
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.68rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: var(--navy-deep);
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.filter-chip:hover {
+  border-color: var(--blue-primary);
+  background: #e0f2fe;
+}
+
+.filter-chip.active {
+  background: linear-gradient(135deg, var(--blue-primary), var(--teal-primary));
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.sortable-col {
+  cursor: pointer;
+  user-select: none;
+}
+
+.sortable-col:hover {
+  background-color: #e2eef7 !important;
+}
+
+.clickable-row {
+  cursor: pointer;
+}
+
+.clickable-row.table-active-row {
+  background-color: #e0f2fe !important;
+}
+
+canvas.interactive-canvas {
+  cursor: pointer;
+}
+
+/* ==================== RESPONSIVE SIDEBAR ==================== */
+@media (max-width: 991.98px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+  .sidebar.show {
+    transform: translateX(0);
+  }
+  .main-content {
+    margin-left: 0;
+  }
+}
+
+/* ==================== PRINT STYLES ==================== */
+@media print {
+  .sidebar,
+  .topbar,
+  .filter-panel,
+  .no-print {
+    display: none !important;
+  }
+  .main-content {
+    margin-left: 0 !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .card-analytics,
+  .kpi-card {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}

@@ -1,0 +1,43 @@
+table Hospital_Capacity
+	lineageTag: e8e2f527-c068-52be-ab95-b6176debbc40
+
+	column Hospital_Name
+		dataType: string
+		lineageTag: 0c31c87b-c6f0-5183-ad06-df0e9ba873e4
+		summarizeBy: none
+		sourceColumn: Hospital_Name
+
+	column Total_Beds
+		dataType: int64
+		formatString: #,0
+		lineageTag: 849d0055-73bb-5b35-8841-448bc9ef6a48
+		summarizeBy: max
+		sourceColumn: Total_Beds
+
+	column Snapshot_Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: f10e84ca-eb01-5623-a110-b0cb70248c83
+		summarizeBy: none
+		sourceColumn: Snapshot_Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Target_Occupancy_Pct
+		dataType: double
+		formatString: 0.0%
+		lineageTag: d93549d3-8a1e-5a11-8de3-57c6db2240fa
+		summarizeBy: none
+		sourceColumn: Target_Occupancy_Pct
+
+	partition Hospital_Capacity = m
+		mode: import
+		source =
+			let
+			    RawCap = #table(
+			        {"Hospital_Name", "Total_Beds", "Snapshot_Date", "Target_Occupancy_Pct"},
+			        {{"MedCare Analytics Hospital", 120, #date(2026, 12, 8), 0.80}}
+			    ),
+			    CapTable = Table.TransformColumnTypes(RawCap, {{"Hospital_Name", type text}, {"Total_Beds", Int64.Type}, {"Snapshot_Date", type date}, {"Target_Occupancy_Pct", type number}})
+			in
+			    CapTable

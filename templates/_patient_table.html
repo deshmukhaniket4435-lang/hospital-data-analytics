@@ -1,0 +1,150 @@
+<!-- Reusable Interactive Breakdown Summary & Detailed Patient Table -->
+<section class="card-analytics p-3 mt-4 breakdown-section" id="patientBreakdownSection">
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 border-bottom">
+    <div>
+      <h6 class="fw-bold mb-1">
+        <i class="fa-solid fa-table-list text-primary me-2"></i>
+        <span id="bdPanelTitle">Detailed Patient Breakdown</span>
+      </h6>
+      <div class="d-flex flex-wrap align-items-center gap-2 small text-muted" id="bdSelectionSubtitle">
+        Click any chart bar, pie slice, or category chip above to filter patients dynamically.
+      </div>
+    </div>
+    <div class="d-flex flex-wrap align-items-center gap-2 no-print">
+      <button type="button" class="btn btn-sm btn-outline-primary" id="btnBdClearSelection">
+        <i class="fa-solid fa-eraser me-1"></i>Clear Selection
+      </button>
+      <button type="button" class="btn btn-sm btn-outline-secondary" id="btnBdResetFilters">
+        <i class="fa-solid fa-rotate-left me-1"></i>Reset Filters
+      </button>
+      <a href="/api/reports/csv" class="btn btn-sm btn-teal" id="bdExportCsvBtn">
+        <i class="fa-solid fa-file-csv me-1"></i>Export Filtered CSV
+      </a>
+    </div>
+  </div>
+
+  <!-- Dynamic Summary KPIs for Active Selection -->
+  <div class="row g-2 mb-3">
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="p-2 rounded-3 bg-light border h-100">
+        <div class="text-muted" style="font-size:0.72rem;font-weight:600;">MATCHING PATIENTS</div>
+        <div class="fs-5 fw-bold text-primary" id="bdUniquePatients">--</div>
+        <div class="small text-teal fw-semibold" id="bdPatientPct">--% of total</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="p-2 rounded-3 bg-light border h-100">
+        <div class="text-muted" style="font-size:0.72rem;font-weight:600;">TOTAL ADMISSIONS</div>
+        <div class="fs-5 fw-bold text-dark" id="bdTotalAdmissions">--</div>
+        <div class="small text-muted" id="bdAdmPct">--% of visits</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="p-2 rounded-3 bg-light border h-100">
+        <div class="text-muted" style="font-size:0.72rem;font-weight:600;">GENDER SPLIT</div>
+        <div class="fw-bold text-dark mt-1" style="font-size:0.95rem;" id="bdGenderSplit">--</div>
+        <div class="small text-muted">Male / Female</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="p-2 rounded-3 bg-light border h-100">
+        <div class="text-muted" style="font-size:0.72rem;font-weight:600;">TOTAL REVENUE</div>
+        <div class="fs-6 fw-bold text-teal mt-1" id="bdTotalRevenue">--</div>
+        <div class="small text-muted" id="bdAvgBilling">Avg: --</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="p-2 rounded-3 bg-light border h-100">
+        <div class="text-muted" style="font-size:0.72rem;font-weight:600;">AVG AGE / STAY</div>
+        <div class="fw-bold text-dark mt-1" style="font-size:0.95rem;" id="bdAvgAgeLos">--</div>
+        <div class="small text-muted">Demographics</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="p-2 rounded-3 bg-light border h-100">
+        <div class="text-muted" style="font-size:0.72rem;font-weight:600;">AGE BREAKDOWN</div>
+        <div class="small fw-medium text-dark mt-1" id="bdAgeMiniSummary">--</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sub-distributions (Departments, Diseases, Doctors) -->
+  <div class="row g-2 mb-3" id="bdMiniDistributions">
+    <div class="col-lg-4">
+      <div class="p-2 rounded-3 border bg-white h-100">
+        <div class="small fw-bold text-primary mb-1"><i class="fa-solid fa-hospital me-1"></i>Departments in Selection</div>
+        <div class="d-flex flex-wrap gap-1" id="bdDeptChips"></div>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="p-2 rounded-3 border bg-white h-100">
+        <div class="small fw-bold text-teal mb-1"><i class="fa-solid fa-virus me-1"></i>Diseases in Selection</div>
+        <div class="d-flex flex-wrap gap-1" id="bdDiseaseChips"></div>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="p-2 rounded-3 border bg-white h-100">
+        <div class="small fw-bold text-dark mb-1"><i class="fa-solid fa-user-doctor me-1"></i>Doctors in Selection</div>
+        <div class="d-flex flex-wrap gap-1" id="bdDoctorChips"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Table Controls -->
+  <div class="row g-2 align-items-center mb-2 no-print">
+    <div class="col-md-5">
+      <div class="input-group input-group-sm">
+        <span class="input-group-text bg-light"><i class="fa-solid fa-magnifying-glass text-primary"></i></span>
+        <input type="text" id="bdTableSearch" class="form-control" placeholder="Search by Patient ID, Name, Doctor, Department, or Disease..." />
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <select id="bdViewModeSelect" class="form-select form-select-sm" title="Record Display Mode">
+        <option value="patients" selected>Unique Patients (No Duplicates)</option>
+        <option value="admissions">All Admission Visits</option>
+      </select>
+    </div>
+    <div class="col-6 col-md-2">
+      <select id="bdPerPageSelect" class="form-select form-select-sm" title="Rows per page">
+        <option value="10">10 / page</option>
+        <option value="15" selected>15 / page</option>
+        <option value="25">25 / page</option>
+        <option value="50">50 / page</option>
+      </select>
+    </div>
+    <div class="col-md-2 text-md-end small fw-semibold text-primary" id="bdTotalRecordsBadge">
+      0 records
+    </div>
+  </div>
+
+  <!-- Responsive Sortable Table -->
+  <div class="table-responsive">
+    <table class="table table-sm table-hover table-analytics mb-0" id="bdPatientTable">
+      <thead>
+        <tr>
+          <th class="sortable-col" data-sort="patient_id">Patient ID <i class="fa-solid fa-sort ms-1"></i></th>
+          <th class="sortable-col" data-sort="patient_name">Patient Name <i class="fa-solid fa-sort ms-1"></i></th>
+          <th class="sortable-col" data-sort="age">Age <i class="fa-solid fa-sort ms-1"></i></th>
+          <th class="sortable-col" data-sort="gender">Gender <i class="fa-solid fa-sort ms-1"></i></th>
+          <th class="sortable-col" data-sort="department">Department <i class="fa-solid fa-sort ms-1"></i></th>
+          <th class="sortable-col" data-sort="doctor">Doctor <i class="fa-solid fa-sort ms-1"></i></th>
+          <th class="sortable-col" data-sort="diagnosis">Disease <i class="fa-solid fa-sort ms-1"></i></th>
+          <th class="sortable-col" data-sort="admission_date">Admission Date <i class="fa-solid fa-sort ms-1"></i></th>
+          <th class="sortable-col" data-sort="discharge_date">Discharge Date <i class="fa-solid fa-sort ms-1"></i></th>
+          <th class="sortable-col" data-sort="billing_amount">Billing <i class="fa-solid fa-sort ms-1"></i></th>
+        </tr>
+      </thead>
+      <tbody id="bdTableBody">
+        <tr><td colspan="10" class="text-center text-muted py-4">Loading patient records...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Pagination Footer -->
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-3 no-print">
+    <div class="small text-muted" id="bdPaginationInfo">Page 1 of 1</div>
+    <nav aria-label="Patient table pagination">
+      <ul class="pagination pagination-sm mb-0" id="bdPaginationControls"></ul>
+    </nav>
+  </div>
+</section>

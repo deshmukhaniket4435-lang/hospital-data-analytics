@@ -1,0 +1,19 @@
+Doctor_ID,Doctor_Name,Department_ID,Department_Name,Specialization
+DOC-001,Dr. Aditi Kapoor,DEPT-02,Dermatology,Clinical Dermatology
+DOC-002,Dr. Anil Sharma,DEPT-03,General Medicine,Internal Medicine
+DOC-003,Dr. Arvind Menon,DEPT-01,Cardiology,Cardiac Electrophysiology
+DOC-004,Dr. Karan Bhat,DEPT-02,Dermatology,Allergy & Skin Care
+DOC-005,Dr. Kavita Joshi,DEPT-07,Orthopedics,Spine & Arthritis Surgery
+DOC-006,Dr. Meenakshi Iyer,DEPT-01,Cardiology,Clinical Cardiology
+DOC-007,Dr. Nandini Rao,DEPT-05,Neurology,Headache & Epilepsy Specialist
+DOC-008,Dr. Pooja Deshpande,DEPT-04,Gynecology,Obstetrics & Gynecology
+DOC-009,Dr. Priya Nair,DEPT-03,General Medicine,Critical & General Care
+DOC-010,Dr. Rajesh Kulkarni,DEPT-01,Cardiology,Interventional Cardiology
+DOC-011,Dr. Ritu Agarwal,DEPT-04,Gynecology,Reproductive Medicine
+DOC-012,Dr. Rohit Tiwari,DEPT-08,Pediatrics,General Pediatrics
+DOC-013,Dr. Sandeep Malhotra,DEPT-07,Orthopedics,Joint Replacement & Trauma
+DOC-014,Dr. Siddharth Banerjee,DEPT-06,Oncology,Medical Oncology
+DOC-015,Dr. Sneha Chatterjee,DEPT-08,Pediatrics,Pediatric Pulmonology
+DOC-016,Dr. Sunita Verma,DEPT-06,Oncology,Radiation Oncology
+DOC-017,Dr. Suresh Gupta,DEPT-03,General Medicine,Diabetology & Internal Medicine
+DOC-018,Dr. Vikram Deshmukh,DEPT-05,Neurology,Neurology & Stroke Care

@@ -1,0 +1,145 @@
+{% extends "base.html" %}
+{% block content %}
+<!-- 8 Dynamic KPI Cards -->
+<div class="row g-3 mb-4">
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="kpi-card d-flex align-items-center justify-content-between">
+      <div>
+        <div class="kpi-label">Total Patients</div>
+        <div class="kpi-value" id="kpiTotalPatients">--</div>
+      </div>
+      <div class="kpi-icon blue"><i class="fa-solid fa-users"></i></div>
+    </div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="kpi-card d-flex align-items-center justify-content-between">
+      <div>
+        <div class="kpi-label">Total Doctors</div>
+        <div class="kpi-value" id="kpiTotalDoctors">--</div>
+      </div>
+      <div class="kpi-icon teal"><i class="fa-solid fa-user-doctor"></i></div>
+    </div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="kpi-card d-flex align-items-center justify-content-between">
+      <div>
+        <div class="kpi-label">Total Departments</div>
+        <div class="kpi-value" id="kpiTotalDepartments">--</div>
+      </div>
+      <div class="kpi-icon navy"><i class="fa-solid fa-hospital"></i></div>
+    </div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="kpi-card d-flex align-items-center justify-content-between">
+      <div>
+        <div class="kpi-label">Total Admissions</div>
+        <div class="kpi-value" id="kpiTotalAdmissions">--</div>
+      </div>
+      <div class="kpi-icon cyan"><i class="fa-solid fa-procedures"></i></div>
+    </div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="kpi-card d-flex align-items-center justify-content-between">
+      <div>
+        <div class="kpi-label">Total Discharges</div>
+        <div class="kpi-value" id="kpiTotalDischarges">--</div>
+      </div>
+      <div class="kpi-icon emerald"><i class="fa-solid fa-house-medical-circle-check"></i></div>
+    </div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="kpi-card d-flex align-items-center justify-content-between">
+      <div>
+        <div class="kpi-label">Hospital Revenue</div>
+        <div class="kpi-value" id="kpiTotalRevenue">--</div>
+      </div>
+      <div class="kpi-icon teal"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+    </div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="kpi-card d-flex align-items-center justify-content-between">
+      <div>
+        <div class="kpi-label">Avg Patient Age</div>
+        <div class="kpi-value" id="kpiAvgAge">--</div>
+      </div>
+      <div class="kpi-icon blue"><i class="fa-solid fa-cake-candles"></i></div>
+    </div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="kpi-card d-flex align-items-center justify-content-between">
+      <div>
+        <div class="kpi-label">Avg Length of Stay</div>
+        <div class="kpi-value" id="kpiAvgLos">--</div>
+      </div>
+      <div class="kpi-icon amber"><i class="fa-solid fa-clock"></i></div>
+    </div>
+  </div>
+</div>
+
+<!-- Overview Charts -->
+<div class="row g-3 mb-4">
+  <div class="col-lg-7">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-chart-line text-primary me-2"></i>Monthly Revenue Trend</h6>
+        <a href="{{ url_for('revenue') }}" class="small text-decoration-none">Details &rarr;</a>
+      </div>
+      <div class="chart-container"><canvas id="dashMonthlyRevenueChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-bed text-info me-2"></i>Bed Occupancy Snapshot</h6>
+        <a href="{{ url_for('bed_occupancy') }}" class="small text-decoration-none">Details &rarr;</a>
+      </div>
+      <div class="row align-items-center">
+        <div class="col-7">
+          <div class="chart-container" style="height:240px;"><canvas id="dashBedChart"></canvas></div>
+        </div>
+        <div class="col-5 text-center">
+          <div class="small text-muted">Occupancy Rate</div>
+          <div class="fs-2 fw-bold text-primary" id="dashBedOccRate">--%</div>
+          <div class="small text-muted mt-2">Occupied / Total</div>
+          <div class="fw-semibold" id="dashBedOccupied">-- / --</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-7">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-hospital text-primary me-2"></i>Department-wise Patient Admissions</h6>
+        <a href="{{ url_for('departments') }}" class="small text-decoration-none">Details &rarr;</a>
+      </div>
+      <div class="chart-container"><canvas id="dashDeptPatientsChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-virus text-teal me-2"></i>Disease Distribution</h6>
+        <a href="{{ url_for('diseases') }}" class="small text-decoration-none">Details &rarr;</a>
+      </div>
+      <div class="chart-container"><canvas id="dashDiseaseChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+</div>
+
+<!-- AI-Based Insights Module -->
+<div class="card-analytics p-3">
+  <div class="d-flex align-items-center justify-content-between mb-3">
+    <div>
+      <h6 class="fw-bold mb-0"><i class="fa-solid fa-wand-magic-sparkles text-primary me-2"></i>AI-Based Automated Hospital Insights</h6>
+      <small class="text-muted">Dynamically calculated using Python &amp; Pandas from the active dataset</small>
+    </div>
+    <span class="badge bg-primary-subtle text-primary-emphasis">Live Analytics</span>
+  </div>
+  <div class="row g-3" id="aiInsightsContainer"></div>
+</div>
+
+{% include "_patient_table.html" %}
+{% endblock %}

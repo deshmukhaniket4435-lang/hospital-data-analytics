@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "MedCare_BI_Enterprise"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "075c6a75-2186-5c97-b60f-7e80889a77e6"
+  }
+}

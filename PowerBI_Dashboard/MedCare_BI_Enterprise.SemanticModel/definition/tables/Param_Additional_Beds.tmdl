@@ -1,0 +1,16 @@
+table Param_Additional_Beds
+	lineageTag: 6caa8d3b-ec32-540a-9424-095f57d9d307
+
+	column Value
+		dataType: int64
+		isNameInferred
+		formatString: +#,0;-#,0;0
+		lineageTag: 7684ee90-5cb9-5821-a3a6-47600ff8c14e
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = User
+
+	partition Param_Additional_Beds = calculated
+		mode: import
+		source = GENERATESERIES(-20, 50, 1)

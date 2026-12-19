@@ -1,0 +1,266 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-3 mb-4">
+  <div class="col-6 col-md-3 col-xl">
+    <div class="kpi-card interactive-card" id="genderCardAll" onclick="selectInteractiveFilter('gender', 'all', true)">
+      <div class="kpi-label">Total Patients</div>
+      <div class="kpi-value" id="patTotal">--</div>
+      <div class="small text-muted">Click to view all</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3 col-xl">
+    <div class="kpi-card interactive-card" id="genderCardMale" onclick="selectInteractiveFilter('gender', 'Male', true)">
+      <div class="kpi-label">Male Patients</div>
+      <div class="kpi-value text-primary" id="patMale">--</div>
+      <div class="small text-teal fw-semibold" id="patMalePct">--% of total</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3 col-xl">
+    <div class="kpi-card interactive-card" id="genderCardFemale" onclick="selectInteractiveFilter('gender', 'Female', true)">
+      <div class="kpi-label">Female Patients</div>
+      <div class="kpi-value text-teal" id="patFemale">--</div>
+      <div class="small text-primary fw-semibold" id="patFemalePct">--% of total</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3 col-xl">
+    <div class="kpi-card">
+      <div class="kpi-label">Average Age</div>
+      <div class="kpi-value" id="patAvgAge">--</div>
+    </div>
+  </div>
+  <div class="col-12 col-md-4 col-xl">
+    <div class="kpi-card">
+      <div class="kpi-label">Top Age Group</div>
+      <div class="kpi-value" id="patTopAgeGroup">--</div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-5">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-venus-mars text-primary me-2"></i>Male vs Female Patients</h6>
+        <span class="badge bg-info-subtle text-primary-emphasis small">Click slice</span>
+      </div>
+      <div class="chart-container"><canvas id="patGenderPieChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-7">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-chart-column text-teal me-2"></i>Age Group Distribution</h6>
+        <span class="badge bg-info-subtle text-primary-emphasis small">Click bar</span>
+      </div>
+      <div class="chart-container"><canvas id="patAgeGroupBarChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3">
+  <div class="col-lg-7">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-chart-line text-primary me-2"></i>Monthly Patient &amp; Admission Trends</h6>
+        <span class="badge bg-info-subtle text-primary-emphasis small">Click month</span>
+      </div>
+      <div class="chart-container"><canvas id="patMonthlyTrendChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="card-analytics p-3 h-100">
+      <h6 class="fw-bold mb-3"><i class="fa-solid fa-table text-primary me-2"></i>Demographic Breakdown</h6>
+      <div class="table-responsive">
+        <table class="table table-hover table-analytics mb-0">
+          <thead>
+            <tr>
+              <th>Age Group</th>
+              <th>Male</th>
+              <th>Female</th>
+              <th>Other</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody id="ageGenderTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% include "_patient_table.html" %}
+
+<!-- Patient Records & Management Section -->
+<div class="card-analytics p-3 mt-4">
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+    <div>
+      <h6 class="fw-bold mb-0"><i class="fa-solid fa-folder-open text-primary me-2"></i>Patient Records &amp; Management</h6>
+      <small class="text-muted">Search SQLite patient records or register a new patient admission</small>
+    </div>
+    <div class="d-flex gap-2">
+      <input type="text" id="patientSearchInput" class="form-control form-control-sm" style="width: 240px;" placeholder="Search ID, name, doctor, diagnosis..." />
+      <button type="button" class="btn btn-sm btn-medical" data-bs-toggle="modal" data-bs-target="#addPatientModal">
+        <i class="fa-solid fa-user-plus me-1"></i>Add Patient Record
+      </button>
+    </div>
+  </div>
+  <div class="table-responsive" style="max-height: 360px;">
+    <table class="table table-sm table-hover table-analytics mb-0">
+      <thead>
+        <tr>
+          <th>Patient ID</th>
+          <th>Name</th>
+          <th>Age / Gender</th>
+          <th>Contact</th>
+          <th>Department</th>
+          <th>Doctor</th>
+          <th>Diagnosis</th>
+          <th>Admission &rarr; Discharge</th>
+          <th>Bed</th>
+          <th>Billing</th>
+        </tr>
+      </thead>
+      <tbody id="patientRecordsTableBody"></tbody>
+    </table>
+  </div>
+  <div class="small text-muted mt-2" id="patientRecordsCountLabel">Loading patient records...</div>
+</div>
+
+<!-- Add Patient Record Modal -->
+<div class="modal fade" id="addPatientModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <form id="addPatientForm">
+        <div class="modal-header">
+          <h6 class="modal-title fw-bold"><i class="fa-solid fa-user-plus text-primary me-2"></i>Register Patient &amp; Admission Record</h6>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-4">
+              <label class="form-label small fw-semibold">Patient ID *</label>
+              <input type="text" name="patient_id" class="form-control form-control-sm" placeholder="e.g. PAT-9901" required />
+            </div>
+            <div class="col-md-5">
+              <label class="form-label small fw-semibold">Patient Name *</label>
+              <input type="text" name="patient_name" class="form-control form-control-sm" placeholder="Full Name" required />
+            </div>
+            <div class="col-md-3">
+              <label class="form-label small fw-semibold">Age *</label>
+              <input type="number" name="age" class="form-control form-control-sm" min="0" max="120" required />
+            </div>
+            <div class="col-md-4">
+              <label class="form-label small fw-semibold">Gender *</label>
+              <select name="gender" class="form-select form-select-sm" required>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label small fw-semibold">Contact</label>
+              <input type="text" name="contact" class="form-control form-control-sm" placeholder="+91-9876543210" />
+            </div>
+            <div class="col-md-4">
+              <label class="form-label small fw-semibold">Address</label>
+              <input type="text" name="address" class="form-control form-control-sm" placeholder="City, State" />
+            </div>
+            <div class="col-md-4">
+              <label class="form-label small fw-semibold">Department *</label>
+              <input type="text" name="department" list="departmentSuggestions" class="form-control form-control-sm" placeholder="e.g. Cardiology" required />
+              <datalist id="departmentSuggestions"></datalist>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label small fw-semibold">Doctor *</label>
+              <input type="text" name="doctor" list="doctorSuggestions" class="form-control form-control-sm" placeholder="e.g. Dr. Anil Sharma" required />
+              <datalist id="doctorSuggestions"></datalist>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label small fw-semibold">Diagnosis *</label>
+              <input type="text" name="diagnosis" class="form-control form-control-sm" placeholder="e.g. Hypertension" required />
+            </div>
+            <div class="col-md-3">
+              <label class="form-label small fw-semibold">Admission Date *</label>
+              <input type="date" name="admission_date" class="form-control form-control-sm" required />
+            </div>
+            <div class="col-md-3">
+              <label class="form-label small fw-semibold">Discharge Date *</label>
+              <input type="date" name="discharge_date" class="form-control form-control-sm" required />
+            </div>
+            <div class="col-md-3">
+              <label class="form-label small fw-semibold">Billing Amount *</label>
+              <input type="number" step="0.01" min="0" name="billing_amount" class="form-control form-control-sm" required />
+            </div>
+            <div class="col-md-3">
+              <label class="form-label small fw-semibold">Bed Number *</label>
+              <input type="text" name="bed_number" class="form-control form-control-sm" value="B-105" required />
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn btn-sm btn-medical">Save Record</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+async function loadPatientRecords(search = "") {
+  const qs = search ? `?search=${encodeURIComponent(search)}` : "";
+  const res = await fetch(`/api/records${qs}`);
+  const data = await res.json();
+  if (data.status !== "ok") return;
+  const tbody = document.getElementById("patientRecordsTableBody");
+  const label = document.getElementById("patientRecordsCountLabel");
+  const sym = (latestDashboardData && latestDashboardData.settings && latestDashboardData.settings.currency_symbol) || "{{ app_settings.currency_symbol }}";
+  label.textContent = `Showing ${data.records.length} of ${data.total.toLocaleString()} matching record(s)`;
+  tbody.innerHTML = data.records.length
+    ? data.records.map(r => `
+      <tr>
+        <td><code>${escapeHtml(r.patient_id)}</code></td>
+        <td class="fw-semibold">${escapeHtml(r.patient_name)}</td>
+        <td>${Number(r.age)} / ${escapeHtml(r.gender)}</td>
+        <td class="small text-muted">${escapeHtml(r.contact)}</td>
+        <td>${escapeHtml(r.department)}</td>
+        <td>${escapeHtml(r.doctor)}</td>
+        <td>${escapeHtml(r.diagnosis)}</td>
+        <td class="small">${escapeHtml(r.admission_date)} &rarr; ${escapeHtml(r.discharge_date)}</td>
+        <td><span class="badge bg-light text-dark border">${escapeHtml(r.bed_number)}</span></td>
+        <td class="fw-semibold">${formatCurrency(r.billing_amount, sym)}</td>
+      </tr>`).join("")
+    : `<tr><td colspan="10" class="text-center text-muted py-3">No matching patient records found.</td></tr>`;
+}
+
+let searchTimer = null;
+document.getElementById("patientSearchInput").addEventListener("input", (e) => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => loadPatientRecords(e.target.value), 250);
+});
+
+document.getElementById("addPatientForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const payload = Object.fromEntries(new FormData(e.target).entries());
+  const res = await fetch("/api/records", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  const data = await res.json();
+  if (!res.ok) {
+    showToast(data.message || "Failed to save record.", "danger");
+    return;
+  }
+  showToast(data.message, "success");
+  bootstrap.Modal.getInstance(document.getElementById("addPatientModal")).hide();
+  e.target.reset();
+  loadPatientRecords();
+  loadAnalyticsData();
+});
+
+document.addEventListener("DOMContentLoaded", () => loadPatientRecords());
+</script>
+{% endblock %}

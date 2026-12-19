@@ -1,0 +1,203 @@
+{% extends "base.html" %}
+{% block filter_bar %}{% endblock %}
+{% block content %}
+<div class="row g-3 mb-4">
+  <div class="col-lg-6">
+    <div class="card-analytics p-4 h-100">
+      <h5 class="fw-bold mb-1"><i class="fa-solid fa-cloud-arrow-up text-primary me-2"></i>Upload Hospital Dataset</h5>
+      <p class="text-muted small mb-3">Upload a <code>.csv</code> or Excel (<code>.xlsx</code>, <code>.xls</code>) file for Pandas validation, cleaning, and SQLite ingestion.</p>
+
+      <div class="upload-dropzone mb-3" id="dropzoneArea">
+        <i class="fa-solid fa-file-excel fa-2x text-primary mb-2"></i>
+        <div class="fw-semibold">Drag &amp; drop CSV/Excel file here, or click to browse</div>
+        <div class="text-muted small mt-1" id="selectedFileName">Required columns: Patient_ID, Patient_Name, Age, Gender, Doctor, Department, Admission_Date, Discharge_Date, Diagnosis, Billing_Amount, Bed_Number</div>
+        <input type="file" id="datasetFileInput" accept=".csv,.xlsx,.xls" class="d-none" />
+      </div>
+
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox" id="autoCleanCheck" />
+        <label class="form-check-label small" for="autoCleanCheck">
+          Automatically clean missing values &amp; duplicates and activate immediately on upload
+        </label>
+      </div>
+
+      <div class="d-flex flex-wrap gap-2">
+        <button type="button" id="btnUploadDataset" class="btn btn-medical">
+          <i class="fa-solid fa-upload me-1"></i>Upload &amp; Validate
+        </button>
+        <button type="button" id="btnCleanDataset" class="btn btn-teal">
+          <i class="fa-solid fa-broom me-1"></i>Clean &amp; Activate Dataset
+        </button>
+        <a href="/api/dataset/download-cleaned" class="btn btn-outline-primary">
+          <i class="fa-solid fa-download me-1"></i>Download Cleaned CSV
+        </a>
+        <button type="button" id="btnResetSample" class="btn btn-outline-secondary">
+          <i class="fa-solid fa-rotate me-1"></i>Restore 1,200 Sample Records
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-6">
+    <div class="card-analytics p-4 h-100">
+      <h5 class="fw-bold mb-3"><i class="fa-solid fa-clipboard-check text-teal me-2"></i>Dataset Validation &amp; Health Statistics</h5>
+      <div class="row g-2 mb-3">
+        <div class="col-6 col-sm-3">
+          <div class="p-2 rounded bg-light text-center">
+            <div class="small text-muted">Total Rows</div>
+            <div class="fs-5 fw-bold text-primary" id="dsRows">--</div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-3">
+          <div class="p-2 rounded bg-light text-center">
+            <div class="small text-muted">Columns</div>
+            <div class="fs-5 fw-bold text-primary" id="dsCols">--</div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-3">
+          <div class="p-2 rounded bg-light text-center">
+            <div class="small text-muted">Missing Cells</div>
+            <div class="fs-5 fw-bold text-warning" id="dsMissing">--</div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-3">
+          <div class="p-2 rounded bg-light text-center">
+            <div class="small text-muted">Duplicates</div>
+            <div class="fs-5 fw-bold text-danger" id="dsDuplicates">--</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="dsStatusBanner" class="alert alert-info small py-2 mb-2">Loading dataset diagnostics...</div>
+      <div id="dsWarningsBox" class="small"></div>
+    </div>
+  </div>
+</div>
+
+<div class="card-analytics p-3">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h6 class="fw-bold mb-0"><i class="fa-solid fa-table text-primary me-2"></i>Dataset Preview (Top 50 Rows)</h6>
+    <span class="badge bg-secondary-subtle text-dark" id="dsSourceBadge">Active SQLite Dataset</span>
+  </div>
+  <div class="table-responsive" style="max-height: 430px;">
+    <table class="table table-sm table-striped table-hover table-analytics mb-0" id="datasetPreviewTable">
+      <thead id="datasetPreviewHead"></thead>
+      <tbody id="datasetPreviewBody"></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const fileInput = document.getElementById("datasetFileInput");
+const dropzone = document.getElementById("dropzoneArea");
+const selectedLabel = document.getElementById("selectedFileName");
+
+dropzone.addEventListener("click", () => fileInput.click());
+dropzone.addEventListener("dragover", (e) => { e.preventDefault(); dropzone.classList.add("dragover"); });
+dropzone.addEventListener("dragleave", () => dropzone.classList.remove("dragover"));
+dropzone.addEventListener("drop", (e) => {
+  e.preventDefault();
+  dropzone.classList.remove("dragover");
+  if (e.dataTransfer.files.length) {
+    fileInput.files = e.dataTransfer.files;
+    selectedLabel.textContent = `Selected: ${e.dataTransfer.files[0].name}`;
+  }
+});
+fileInput.addEventListener("change", () => {
+  if (fileInput.files.length) {
+    selectedLabel.textContent = `Selected: ${fileInput.files[0].name}`;
+  }
+});
+
+function renderInspection(inspection, sourceLabel = "Active SQLite Dataset") {
+  if (!inspection) return;
+  const stats = inspection.stats || {};
+  document.getElementById("dsRows").textContent = (stats.rows || 0).toLocaleString();
+  document.getElementById("dsCols").textContent = stats.columns || 0;
+  document.getElementById("dsMissing").textContent = stats.missing_values || 0;
+  document.getElementById("dsDuplicates").textContent = stats.duplicate_records || 0;
+  document.getElementById("dsSourceBadge").textContent = sourceLabel;
+
+  const banner = document.getElementById("dsStatusBanner");
+  const warnBox = document.getElementById("dsWarningsBox");
+
+  if (!inspection.valid) {
+    banner.className = "alert alert-danger small py-2 mb-2";
+    banner.innerHTML = `<i class="fa-solid fa-circle-xmark me-1"></i>${escapeHtml((inspection.errors || []).join(" "))}`;
+  } else if ((inspection.warnings || []).length > 0) {
+    banner.className = "alert alert-warning small py-2 mb-2";
+    banner.innerHTML = `<i class="fa-solid fa-triangle-exclamation me-1"></i>Schema valid, but data quality issues were detected. Click <strong>Clean &amp; Activate Dataset</strong>.`;
+  } else {
+    banner.className = "alert alert-success small py-2 mb-2";
+    banner.innerHTML = `<i class="fa-solid fa-circle-check me-1"></i>Dataset is clean, validated, and ready for analytics.`;
+  }
+
+  warnBox.innerHTML = (inspection.warnings || []).length
+    ? `<ul class="mb-0 ps-3 text-warning-emphasis">${inspection.warnings.map(w => `<li>${escapeHtml(w)}</li>`).join("")}</ul>`
+    : `<span class="text-muted">No missing values, duplicate rows, or date format issues detected.</span>`;
+
+  const cols = inspection.columns || [];
+  const rows = inspection.preview || [];
+  const thead = document.getElementById("datasetPreviewHead");
+  const tbody = document.getElementById("datasetPreviewBody");
+  thead.innerHTML = `<tr>${cols.map(c => `<th>${escapeHtml(c)}</th>`).join("")}</tr>`;
+  tbody.innerHTML = rows.length
+    ? rows.map(r => `<tr>${cols.map(c => `<td>${escapeHtml(r[c] ?? "")}</td>`).join("")}</tr>`).join("")
+    : `<tr><td colspan="${Math.max(1, cols.length)}" class="text-center text-muted py-3">No preview rows available.</td></tr>`;
+}
+
+async function fetchDatasetStatus() {
+  const res = await fetch("/api/dataset/status");
+  const data = await res.json();
+  if (data.status === "ok") {
+    renderInspection(data.inspection, data.has_staged ? "Staged Upload Pending" : "Active SQLite Dataset");
+  }
+}
+
+document.getElementById("btnUploadDataset").addEventListener("click", async () => {
+  if (!fileInput.files.length) {
+    showToast("Please select a CSV or Excel file first.", "warning");
+    return;
+  }
+  const fd = new FormData();
+  fd.append("file", fileInput.files[0]);
+  fd.append("auto_clean", document.getElementById("autoCleanCheck").checked ? "true" : "false");
+
+  const res = await fetch("/api/dataset/upload", { method: "POST", body: fd });
+  const data = await res.json();
+  if (!res.ok) {
+    showToast(data.message || "Upload failed.", "danger");
+    if (data.inspection) renderInspection(data.inspection, "Validation Failed");
+    return;
+  }
+  showToast(data.message, data.status === "activated" ? "success" : "info");
+  renderInspection(data.inspection, data.status === "activated" ? "Active SQLite Dataset" : "Staged Upload (Click Clean & Activate)");
+});
+
+document.getElementById("btnCleanDataset").addEventListener("click", async () => {
+  const res = await fetch("/api/dataset/clean", { method: "POST" });
+  const data = await res.json();
+  if (!res.ok) {
+    showToast(data.message || "Cleaning failed.", "danger");
+    return;
+  }
+  showToast(data.message, "success");
+  renderInspection(data.inspection, "Active SQLite Dataset (Cleaned)");
+});
+
+document.getElementById("btnResetSample").addEventListener("click", async () => {
+  const res = await fetch("/api/dataset/reset-sample", { method: "POST" });
+  const data = await res.json();
+  if (!res.ok) {
+    showToast(data.message || "Reset failed.", "danger");
+    return;
+  }
+  showToast(data.message, "success");
+  fetchDatasetStatus();
+});
+
+document.addEventListener("DOMContentLoaded", fetchDatasetStatus);
+</script>
+{% endblock %}

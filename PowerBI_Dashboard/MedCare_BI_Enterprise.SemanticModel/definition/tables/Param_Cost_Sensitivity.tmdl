@@ -1,0 +1,16 @@
+table Param_Cost_Sensitivity
+	lineageTag: ef5310a3-e9ef-5f5a-8482-841cddb0f851
+
+	column Value
+		dataType: int64
+		isNameInferred
+		formatString: +0"%";-0"%";0"%"
+		lineageTag: 818436aa-bb42-5822-a63b-7a25b3141d89
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = User
+
+	partition Param_Cost_Sensitivity = calculated
+		mode: import
+		source = GENERATESERIES(-15, 25, 1)

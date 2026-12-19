@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-3 mb-4">
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Total Admissions</div>
+      <div class="kpi-value" id="admTotal">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Total Discharges</div>
+      <div class="kpi-value" id="admDischarges">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Active Inpatients</div>
+      <div class="kpi-value" id="admActive">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Avg Length of Stay</div>
+      <div class="kpi-value" id="admAvgLos">--</div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-8">
+    <div class="card-analytics p-3 h-100">
+      <h6 class="fw-bold mb-3"><i class="fa-solid fa-chart-line text-primary me-2"></i>Monthly Admissions vs Discharges</h6>
+      <div class="chart-container"><canvas id="admVsDiscLineChart"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-4">
+    <div class="card-analytics p-3 h-100">
+      <h6 class="fw-bold mb-3"><i class="fa-solid fa-clock-rotate-left text-teal me-2"></i>Length of Stay Breakdown</h6>
+      <div class="chart-container"><canvas id="admLosDistChart"></canvas></div>
+    </div>
+  </div>
+</div>
+
+<div class="card-analytics p-3 mb-4">
+  <h6 class="fw-bold mb-3"><i class="fa-solid fa-chart-column text-primary me-2"></i>Monthly Admission Trends</h6>
+  <div class="chart-container"><canvas id="admTrendsBarChart"></canvas></div>
+</div>
+
+<div class="card-analytics p-3">
+  <h6 class="fw-bold mb-3"><i class="fa-solid fa-list-check text-primary me-2"></i>Recent Admissions &amp; Discharges</h6>
+  <div class="table-responsive">
+    <table class="table table-hover table-analytics mb-0">
+      <thead>
+        <tr>
+          <th>Patient ID</th>
+          <th>Patient Name</th>
+          <th>Department</th>
+          <th>Doctor</th>
+          <th>Diagnosis</th>
+          <th>Admission Date</th>
+          <th>Discharge Date</th>
+          <th>Stay</th>
+          <th>Billing</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="recentAdmissionsBody"></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

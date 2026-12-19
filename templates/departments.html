@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-3 mb-4">
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Active Departments</div>
+      <div class="kpi-value" id="deptTotal">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Most Visited Dept</div>
+      <div class="kpi-value fs-5" id="deptMostVisited">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Least Visited Dept</div>
+      <div class="kpi-value fs-5" id="deptLeastVisited">--</div>
+    </div>
+  </div>
+  <div class="col-6 col-md-3">
+    <div class="kpi-card">
+      <div class="kpi-label">Highest Revenue Dept</div>
+      <div class="kpi-value fs-5" id="deptTopRevenue">--</div>
+    </div>
+  </div>
+</div>
+
+<div class="card-analytics p-3 mb-4 no-print">
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+    <span class="fw-bold small text-primary"><i class="fa-solid fa-hand-pointer me-1"></i>Click a Department to Inspect Patients, Doctors, Diseases &amp; Revenue</span>
+  </div>
+  <div class="d-flex flex-wrap gap-2" id="deptQuickPills"></div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-lg-7">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-chart-bar text-primary me-2"></i>Department-wise Patients</h6>
+        <span class="badge bg-info-subtle text-primary-emphasis small">Click bar</span>
+      </div>
+      <div class="chart-container"><canvas id="deptPatientsBarChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-chart-pie text-teal me-2"></i>Department-wise Revenue</h6>
+        <span class="badge bg-info-subtle text-primary-emphasis small">Click slice</span>
+      </div>
+      <div class="chart-container"><canvas id="deptRevenueDoughnutChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3">
+  <div class="col-lg-6">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-bars-staggered text-primary me-2"></i>Department Performance Comparison</h6>
+        <span class="badge bg-info-subtle text-primary-emphasis small">Click bar</span>
+      </div>
+      <div class="chart-container-lg"><canvas id="deptPerformanceHorizontalChart" class="interactive-canvas"></canvas></div>
+    </div>
+  </div>
+  <div class="col-lg-6">
+    <div class="card-analytics p-3 h-100">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h6 class="fw-bold mb-0"><i class="fa-solid fa-table-list text-primary me-2"></i>Department Summary Metrics</h6>
+        <button type="button" class="btn btn-sm btn-medical" data-bs-toggle="modal" data-bs-target="#addDeptModal">
+          <i class="fa-solid fa-plus me-1"></i>Add Department
+        </button>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-hover table-analytics mb-0">
+          <thead>
+            <tr>
+              <th>Department</th>
+              <th>Doctors</th>
+              <th>Patients</th>
+              <th>Admissions</th>
+              <th>Revenue</th>
+              <th>Avg Bill</th>
+              <th>Avg Stay</th>
+            </tr>
+          </thead>
+          <tbody id="deptTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% include "_patient_table.html" %}
+
+<!-- Add Department Modal -->
+<div class="modal fade" id="addDeptModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-sm">
+    <div class="modal-content">
+      <form id="addDeptForm">
+        <div class="modal-header">
+          <h6 class="modal-title fw-bold"><i class="fa-solid fa-hospital text-primary me-2"></i>Add Department</h6>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <label class="form-label small fw-semibold">Department Name *</label>
+          <input type="text" name="department_name" class="form-control form-control-sm" placeholder="e.g. Urology" required />
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn btn-sm btn-medical">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.getElementById("addDeptForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const payload = Object.fromEntries(new FormData(e.target).entries());
+  const res = await fetch("/api/departments", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  const data = await res.json();
+  if (!res.ok) {
+    showToast(data.message || "Failed to add department.", "danger");
+    return;
+  }
+  showToast(data.message, "success");
+  bootstrap.Modal.getInstance(document.getElementById("addDeptModal")).hide();
+  e.target.reset();
+});
+</script>
+{% endblock %}
